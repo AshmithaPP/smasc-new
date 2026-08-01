@@ -1,0 +1,212 @@
+/* ==========================================================================
+   16. Recent Blogs Section Scoped Styles (Bootstrap-compatible)
+   ========================================================================== */
+.blogs-section {
+  padding: 32px 0 88px;
+  background-color: #ffffff;
+}
+
+.blogs-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.eyebrow-capsule {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffb900;
+  /* Gold */
+  color: #001c45;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  padding: 6px 14px;
+  border-radius: var(--radius-r-pill, 999px);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-family: var(--font-ui);
+}
+
+.star-icon {
+  font-size: 12px;
+}
+
+.blogs-main-title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: clamp(28px, 4vw, 42px);
+  color: #001c45;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.blogs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.blog-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.blog-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.blog-banner-box {
+  background-color: #EFE6CE;
+  padding: 28px;
+  text-align: center;
+  border-bottom: 1px solid #D8C9A3;
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.blog-card:hover .blog-banner-box {
+  background-color: #EAE0C5;
+}
+
+.blog-crest-logo {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 6px;
+}
+
+.blog-banner-title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 12px;
+  color: #261E0F;
+  line-height: 1.35;
+  max-width: 280px;
+  text-transform: uppercase;
+  margin: 8px 0;
+}
+
+.blog-url {
+  font-family: monospace;
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #7A6946;
+  letter-spacing: 0.05em;
+  margin-top: 4px;
+}
+
+.blog-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.blog-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.blog-category {
+  color: #001c45;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.blog-title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 15.5px;
+  color: #001c45;
+  line-height: 1.4;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.blog-excerpt {
+  font-size: 12.5px;
+  color: #475569;
+  line-height: 1.6;
+  text-align: left;
+  margin-bottom: 0;
+}
+
+.blog-footer {
+  border-top: 1px solid #f1f5f9;
+  padding: 16px 24px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11.5px;
+}
+
+.blog-readtime {
+  color: #64748b;
+  font-weight: 700;
+}
+
+.blog-read-btn {
+  background: transparent;
+  border: none;
+  color: #001c45;
+  font-weight: 800;
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 0;
+}
+
+.blog-read-btn:hover {
+  color: #ffb900;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .blogs-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .blogs-grid {
+    display: flex !important;
+    flex-direction: row !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory !important;
+    gap: 16px !important;
+    padding-bottom: 8px;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .blogs-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .blog-card {
+    width: 100% !important;
+    flex-shrink: 0 !important;
+    scroll-snap-align: center !important;
+    margin-bottom: 0 !important;
+  }
+}

@@ -1,0 +1,261 @@
+/* ==========================================================================
+   14. Placement Achievers Section Scoped Styles (Bootstrap-compatible)
+   ========================================================================== */
+.achievers-section {
+  background-color: #001c45;
+  /* Dark Corporate Navy */
+  color: #ffffff;
+  padding: 88px 0;
+  position: relative;
+}
+
+.achievers-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 44px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.achievers-main-title {
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 4.4vw, 46px);
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 14px;
+  margin-bottom: 0;
+}
+
+.slider-controls {
+  display: flex;
+  gap: 12px;
+}
+
+.slider-arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.25s, border-color 0.25s, transform 0.2s;
+}
+
+.slider-arrow:hover {
+  background-color: #ffb900;
+  border-color: #ffb900;
+  color: #001c45;
+  transform: scale(1.05);
+}
+
+.achievers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.achiever-card {
+  position: relative;
+  height: 520px;
+  border-radius: 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 32px 28px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  isolation: isolate;
+  background-color: #001c45;
+}
+
+.achiever-card:hover {
+  transform: translateY(-4px);
+  border-color: #ffb900;
+  /* Gold/yellow border on hover! */
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+}
+
+.achiever-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  transition: transform 0.5s ease;
+}
+
+.achiever-card:hover .achiever-photo {
+  transform: scale(1.05);
+}
+
+.achiever-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.98) 0%, rgba(0, 0, 0, 0.5) 50%, transparent 100%);
+  z-index: -1;
+}
+
+.achiever-details {
+  position: relative;
+  z-index: 2;
+  text-align: left;
+}
+
+.achiever-name {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 26px;
+  color: #ffffff;
+  margin-bottom: 6px;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+.achiever-role {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 14.5px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 8px;
+  line-height: 1.35;
+}
+
+.achiever-dept {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+}
+
+.achiever-college {
+  font-family: var(--font-heading);
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 24px;
+}
+
+.achiever-cta-wrap {
+  display: flex;
+}
+
+.achiever-cta {
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-heading);
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0;
+  cursor: pointer;
+  transition: color 0.25s;
+  text-decoration: none;
+}
+
+.achiever-cta .icon-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.25s, color 0.25s, transform 0.25s;
+}
+
+.achiever-cta:hover {
+  color: #ffb900;
+}
+
+.achiever-cta:hover .icon-circle {
+  border-color: #ffb900;
+  color: #ffb900;
+  transform: rotate(15deg);
+}
+
+.achievers-dots {
+  display: none;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .achievers-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .achievers-grid {
+    display: flex !important;
+    flex-direction: row !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory !important;
+    gap: 16px !important;
+    padding-bottom: 8px;
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+  }
+
+  .achievers-grid::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+  }
+
+  .achiever-card {
+    width: 100% !important;
+    height: 490px !important;
+    flex-shrink: 0 !important;
+    scroll-snap-align: center !important;
+    padding: 24px 20px !important;
+  }
+
+  .achievers-main-title {
+    font-size: 26px !important;
+    margin-top: 8px;
+  }
+
+  .achievers-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+  }
+
+  .achiever-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: all 0.3s ease;
+  }
+
+  .achiever-dot.active {
+    width: 24px;
+    height: 8px;
+    border-radius: 4px;
+    background-color: #ffb900;
+  }
+}

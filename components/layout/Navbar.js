@@ -1,0 +1,181 @@
+"use client";
+
+import { useState, useEffect } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import "./Navbar.css";
+
+export default function Navbar() {
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY > 20) {
+        setIsScrolled(true);
+      } else {
+        setIsScrolled(false);
+      }
+    };
+    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  return (
+    <header className={`smasc-header ${isScrolled ? "is-scrolled" : ""}`} id="main-header">
+
+      {/* A. Top Utility Bar (Desktop: lg-block, Mobile/Tablet: simplified) */}
+      <div className="top-utility-bar">
+        
+        {/* Desktop Split Utility Bar */}
+        <div className="utility-desktop-grid">
+          {/* Left Utility Section */}
+          <div className="utility-left">
+            {/* Left side utility links removed as requested */}
+          </div>
+
+          {/* Center Shield Spacer (matches badge width: 350px) */}
+          <div className="utility-center-spacer"></div>
+
+          {/* Right Utility Section */}
+          <div className="utility-right">
+            <div className="utility-nav-links" style={{ gap: "12px" }}>
+              <Link href="#placement-achievers" className="utility-link">Training &amp; Placement Cell</Link>
+              <Link href="#about" className="utility-link">Committees</Link>
+              <Link href="#admissions" className="nav-yellow-btn">Admission Enquiry</Link>
+            </div>
+          </div>
+        </div>
+
+        {/* Mobile / Tablet Utility Bar (Shown on smaller screens) */}
+        <div className="utility-mobile-flex">
+          <div className="utility-mobile-left">
+            {/* Left side mobile utility links removed as requested */}
+          </div>
+          <div className="utility-mobile-right">
+            <Link href="#contact" className="utility-mobile-link">CONTACT US</Link>
+          </div>
+        </div>
+
+      </div>
+
+      {/* B. Curvy Shield Badge (Centers logo overlapping utility bar and main nav) */}
+      <div className="shield-badge-container">
+        <Link href="/" className="shield-link-group">
+          {/* SVG Shield Background Shape */}
+          <div className="shield-svg-shape">
+            <svg viewBox="0 0 350 114" className="shield-svg" preserveAspectRatio="none">
+              <path d="M 0 0 L 350 0 L 350 66 C 350 90 305 102 175 114 C 45 102 0 90 0 66 Z" />
+            </svg>
+          </div>
+          {/* Logo Image Overlay */}
+          <div className="shield-logo-wrap">
+            <Image
+              src="/images/logo/logo.png"
+              alt="Sri Muthukumaran Arts and Science College Official Logo"
+              className="shield-logo-img"
+              width={350}
+              height={114}
+              priority
+            />
+          </div>
+        </Link>
+      </div>
+
+      {/* C. Main Navbar Row */}
+      <div className="main-navbar-row" id="navbar-row">
+        <div className="navbar-container">
+          
+          {/* Desktop Layout */}
+          <div className="navbar-desktop-flex">
+            
+            {/* Left Nav Menu */}
+            <nav className="nav-menu-col nav-col-left">
+              <Link href="/" className="main-nav-link">HOME</Link>
+              <Link href="#about" className="main-nav-link">ABOUT US</Link>
+              <Link href="#courses" className="main-nav-link">DEPARTMENT</Link>
+              <Link href="#courses" className="main-nav-link">ACADEMIC</Link>
+            </nav>
+
+            {/* Centered Logo Placeholder Spacer (width matches shield badge) */}
+            <div className="nav-logo-spacer"></div>
+
+            {/* Right Nav Menu */}
+            <nav className="nav-menu-col nav-col-right">
+              <Link href="#campus" className="main-nav-link">CAMPUS</Link>
+              <Link href="#admissions" className="main-nav-link">ADMISSION</Link>
+              <Link href="#placement-achievers" className="main-nav-link">CAREERS</Link>
+              <Link href="#blogs" className="main-nav-link">BLOGS</Link>
+              <Link href="#campus" className="main-nav-link">GALLERY</Link>
+              <Link href="#contact" className="cta-apply-btn" id="cta-apply-desktop">CONTACT US</Link>
+            </nav>
+
+          </div>
+
+          {/* Mobile Layout Header */}
+          <div className="navbar-mobile-flex">
+            {/* Left Search Toggle */}
+            <button className="mobile-nav-toggle-btn" id="search-toggle-mobile" title="Open Search">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="lucide icon-sz-md">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+            </button>
+
+            {/* Center Spacer for Shield Badge Overlay */}
+            <div className="mobile-logo-spacer"></div>
+
+            {/* Right Menu Burger Toggle */}
+            <button 
+              className="mobile-nav-toggle-btn" 
+              id="menu-toggle-mobile" 
+              title="Toggle Menu"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              style={{ color: isMenuOpen ? "var(--color-gold)" : "var(--color-primary)" }}
+            >
+              {isMenuOpen ? (
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="lucide icon-sz-lg">
+                  <path d="M18 6 6 18" />
+                  <path d="m6 6 12 12" />
+                </svg>
+              ) : (
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="lucide icon-sz-lg">
+                  <line x1="4" x2="20" y1="12" y2="12" />
+                  <line x1="4" x2="20" y1="6" y2="6" />
+                  <line x1="4" x2="20" y1="18" y2="18" />
+                </svg>
+              )}
+            </button>
+          </div>
+
+        </div>
+
+        {/* D. Mobile Drawer Menu (Hidden by default, slides down) */}
+        <div className={`mobile-drawer-menu ${isMenuOpen ? "is-open" : ""}`} id="mobile-drawer">
+          <div className="mobile-drawer-content">
+            <div className="mobile-drawer-grid">
+              <Link href="/" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>HOME</Link>
+              <Link href="#about" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ABOUT US</Link>
+              <Link href="#courses" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>DEPARTMENT</Link>
+              <Link href="#courses" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ACADEMIC</Link>
+              <Link href="#campus" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAMPUS</Link>
+              <Link href="#admissions" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ADMISSION</Link>
+              <Link href="#placement-achievers" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAREERS</Link>
+              <Link href="#blogs" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>BLOGS</Link>
+              <Link href="#campus" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>GALLERY</Link>
+              <Link href="#placement-achievers" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>TRAINING &amp; PLACEMENT</Link>
+              <Link href="#about" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>COMMITTEES</Link>
+              <Link href="#contact" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CONTACT US</Link>
+            </div>
+            <div className="mobile-drawer-cta-wrap">
+              <Link href="#apply" className="mobile-drawer-cta-btn" onClick={() => setIsMenuOpen(false)}>APPLY ONLINE FOR ADMISSIONS</Link>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </header>
+  );
+}

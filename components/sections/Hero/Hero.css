@@ -1,0 +1,388 @@
+/* ==========================================================================
+   Hero Section — exact replication of smasc-new-design3
+   All CSS variables reference globals.css @theme tokens
+   ========================================================================== */
+
+.hero-section {
+  position: relative;
+  background-color: var(--color-primary);
+  width: 100%;
+  overflow: hidden;
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+@media (min-width: 1024px) {
+  .hero-section {
+    min-height: 90vh;
+  }
+}
+
+/* Video Control Button */
+.video-control-btn {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  z-index: 30;
+  padding: 10px;
+  background-color: rgba(0, 28, 69, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: var(--transition-smooth);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-control-btn:hover {
+  background-color: var(--color-primary);
+  transform: scale(1.05);
+}
+
+.video-control-btn:active {
+  transform: scale(0.95);
+}
+
+/* Video Background Elements */
+.hero-video-bg-container {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-video-el {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.03);
+}
+
+/* Cinematic Brand Overlay */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 28, 69, 0.75);
+  z-index: 10;
+}
+
+/* Inner Hero Content Container */
+.hero-content-container {
+  position: relative;
+  z-index: 20;
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px 16px 48px 16px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 48px;
+}
+@media (min-width: 640px) {
+  .hero-content-container { padding: 32px 24px 64px 24px; }
+}
+@media (min-width: 1024px) {
+  .hero-content-container { padding: 40px 32px 80px 32px; gap: 64px; }
+}
+
+.hero-text-aligner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  max-width: 896px;
+  margin-top: 8%;
+  padding-left: 0;
+  user-select: none;
+}
+
+@media (min-width: 640px) {
+  .hero-text-aligner { padding-left: 80px; }
+}
+
+/* Brand Subtitle */
+.hero-brand-subtitle {
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  display: block;
+  opacity: 0.95;
+  font-family: var(--font-ui);
+}
+@media (min-width: 640px) {
+  .hero-brand-subtitle { font-size: 12px; }
+}
+
+/* Main Headlines */
+.hero-headlines {
+  margin-bottom: 24px;
+  width: 100%;
+  font-family: var(--font-heading);
+}
+
+.hero-lead-title {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.85);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+@media (min-width: 640px) {
+  .hero-lead-title { font-size: 26px; }
+}
+@media (min-width: 1024px) {
+  .hero-lead-title { font-size: 32px; }
+}
+
+.hero-main-title {
+  font-size: 42px;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-family: var(--font-bebas);
+}
+@media (min-width: 480px) {
+  .hero-main-title { font-size: 54px; }
+}
+@media (min-width: 640px) {
+  .hero-main-title { font-size: 68px; }
+}
+@media (min-width: 1024px) {
+  .hero-main-title { font-size: 76px; }
+}
+@media (min-width: 1280px) {
+  .hero-main-title { font-size: 88px; }
+}
+
+.text-gradient {
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  background-image: linear-gradient(to right, #ffffff, #ffffff, #e2e8f0);
+}
+
+.hero-desc-and-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  max-width: 768px;
+}
+
+.hero-description {
+  font-size: 14px;
+  color: #e2e8f0;
+  font-weight: 500;
+  line-height: 1.6;
+  font-family: var(--font-sans);
+}
+@media (min-width: 640px) {
+  .hero-description { font-size: 16px; }
+}
+@media (min-width: 1024px) {
+  .hero-description { font-size: 18px; }
+}
+
+.hero-buttons-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* Filled Gold CTA Button */
+.hero-btn-filled {
+  background-color: var(--color-gold);
+  color: var(--color-primary);
+  font-family: var(--font-ui);
+  font-weight: 900;
+  padding: 14px 32px;
+  border-radius: 9999px;
+  border: none;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.hero-btn-filled:hover {
+  background-color: var(--color-gold-hover);
+  transform: scale(1.05);
+}
+
+.hero-btn-filled:active {
+  transform: scale(0.95);
+}
+
+/* Outline White Button */
+.hero-btn-outline {
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  color: #ffffff;
+  font-family: var(--font-ui);
+  font-weight: 900;
+  padding: 12px 30px;
+  border-radius: 9999px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  transition: var(--transition-smooth);
+  cursor: pointer;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.hero-btn-outline:hover {
+  background-color: #ffffff;
+  color: var(--color-primary);
+  transform: scale(1.05);
+}
+
+.hero-btn-outline:active {
+  transform: scale(0.95);
+}
+
+/* ==========================================================================
+   4-Column Category Grid (Bottom of Hero)
+   ========================================================================== */
+.hero-grid-border-top {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 32px;
+  width: 100%;
+}
+
+.hero-grid-row {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 1024px) {
+  .hero-grid-row {
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+.hero-grid-spacer-left {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .hero-grid-spacer-left {
+    display: block;
+    grid-column: span 1;
+  }
+}
+
+.hero-grid-spacer-right {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .hero-grid-spacer-right {
+    display: block;
+    grid-column: span 1;
+  }
+}
+
+.hero-grid-cols {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+@media (min-width: 640px) {
+  .hero-grid-cols {
+    gap: 24px;
+  }
+}
+@media (min-width: 1024px) {
+  .hero-grid-cols {
+    grid-template-columns: repeat(4, 1fr);
+    grid-column: span 10;
+    border-left: 1px solid rgba(255, 255, 255, 0.15);
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+  }
+}
+
+.hero-grid-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  padding: 16px 16px 0 16px;
+  position: relative;
+}
+@media (min-width: 1024px) {
+  .hero-grid-item {
+    padding: 0 16px 0 32px;
+  }
+}
+
+/* Divide borders on desktop */
+@media (min-width: 1024px) {
+  .hero-grid-item:not(:first-child) {
+    border-left: 1px solid rgba(255, 255, 255, 0.15);
+  }
+}
+
+/* Vertical Gold Accent line */
+.hero-grid-marker {
+  width: 2px;
+  height: 24px;
+  background-color: var(--color-gold);
+  margin-bottom: 12px;
+  flex-shrink: 0;
+}
+@media (min-width: 1024px) {
+  .hero-grid-marker {
+    position: absolute;
+    top: -32px;
+    left: 0;
+    margin-bottom: 0;
+  }
+}
+
+.hero-grid-item-title {
+  font-size: 14px;
+  font-weight: 900;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-family: var(--font-ui);
+}
+@media (min-width: 640px) {
+  .hero-grid-item-title { font-size: 16px; }
+}
+
+.hero-grid-item-desc {
+  font-size: 13px;
+  font-weight: 400;
+  color: #e2e8f0;
+  line-height: 1.65;
+  margin-top: 10px;
+  font-family: var(--font-sans);
+}
+@media (min-width: 640px) {
+  .hero-grid-item-desc { font-size: 14px; }
+}

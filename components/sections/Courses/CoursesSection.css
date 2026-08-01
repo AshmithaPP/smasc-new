@@ -1,0 +1,341 @@
+/* ==========================================================================
+   Courses Section — exact replication of smasc-new-design3 courses section
+   ========================================================================== */
+
+.courses-section {
+  padding: 88px 0;
+  background-color: var(--color-white);
+}
+
+.courses-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "head tabs"
+    "grid grid"
+    "band band";
+  align-items: flex-end;
+}
+
+.courses-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-maroon-800);
+  background-color: var(--color-eyebrow-bg);
+  padding: 7px 16px;
+  border-radius: var(--radius-r-pill);
+}
+
+.courses-section-head {
+  grid-area: head;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 44px;
+  flex-wrap: wrap;
+}
+
+.courses-main-title {
+  font-size: clamp(24px, 3.6vw, 38px);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--color-maroon-950);
+  margin-top: 14px;
+}
+
+.courses-lead-text {
+  max-width: 480px;
+  font-family: var(--font-sans);
+  color: var(--color-ink-soft);
+  font-size: 15px;
+  margin-top: 14px;
+  line-height: 1.65;
+}
+
+/* Shift Tabs navigation */
+.courses-tabs {
+  grid-area: tabs;
+  display: inline-flex;
+  gap: 8px;
+  background-color: var(--color-cream);
+  padding: 6px;
+  border-radius: var(--radius-r-pill);
+  margin-bottom: 44px;
+}
+
+.courses-tab-btn {
+  border: none;
+  background: transparent;
+  padding: 11px 24px;
+  border-radius: var(--radius-r-pill);
+  font-family: var(--font-ui);
+  font-size: 13.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-ink-soft);
+  transition: var(--transition-smooth);
+  cursor: pointer;
+}
+
+.courses-tab-btn:hover {
+  color: var(--color-maroon-950);
+}
+
+.courses-tab-btn.active {
+  background-color: var(--color-maroon-950);
+  color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Course Grid */
+.course-grid {
+  grid-area: grid;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+/* Course Card */
+.course-card {
+  position: relative;
+  border-radius: var(--radius-r-lg);
+  overflow: hidden;
+  min-height: 250px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+  isolation: isolate;
+  transition: box-shadow 0.25s ease;
+}
+
+.course-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+/* Image background using Next.js Image fill layout */
+.course-card-img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.course-card:hover .course-card-img {
+  transform: scale(1.08);
+}
+
+/* Cinematic overlay gradient */
+.course-card-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to top,
+      var(--color-card-overlay-start) 0%,
+      var(--color-card-overlay-mid) 60%,
+      transparent 100%);
+}
+
+/* Degree Label tag */
+.course-degree-tag {
+  position: absolute;
+  top: 20px;
+  right: 16px;
+  background-color: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  padding: 5px 12px;
+  border-radius: var(--radius-r-pill);
+}
+
+/* Course Card Title */
+.course-card-title {
+  font-size: 17px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  text-transform: none;
+  line-height: 1.28;
+  position: relative;
+  z-index: 1;
+  padding-right: 38px;
+}
+
+/* Action Corner Button */
+.course-corner-btn {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--color-gold);
+  color: var(--color-maroon-950);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.course-card:hover .course-corner-btn {
+  transform: rotate(45deg);
+  background-color: var(--color-gold-hover);
+}
+
+/* Departments Band */
+.courses-dept-band {
+  grid-area: band;
+  margin-top: 44px;
+  padding-top: 36px;
+  border-top: 1px solid var(--color-line);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.courses-dept-lbl {
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-ink-soft);
+  flex-shrink: 0;
+}
+
+.courses-dept-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.courses-dept-chip {
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--color-maroon-800);
+  background-color: var(--color-eyebrow-bg);
+  border: 1px solid var(--color-eyebrow-border);
+  padding: 8px 16px;
+  border-radius: var(--radius-r-pill);
+  display: inline-block;
+}
+
+/* ==========================================================================
+   Mobile Responsive Styles (max-width: 1024px) & (max-width: 640px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .course-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .courses-container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "head"
+      "tabs"
+      "grid"
+      "band";
+  }
+
+  .courses-tabs {
+    justify-self: start;
+    margin-bottom: 24px;
+  }
+
+  .courses-section-head {
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .courses-section {
+    padding-bottom: 24px !important;
+    padding-top: 48px !important;
+  }
+
+  .courses-container {
+    padding: 0 16px;
+  }
+
+  .courses-section-head {
+    margin-bottom: 24px;
+    gap: 16px;
+  }
+
+  .course-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .course-card {
+    min-height: 160px;
+    padding: 12px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Hide badges & layout modifiers on mobile for focus on typography */
+  .course-degree-tag,
+  .course-corner-btn {
+    display: none !important;
+  }
+
+  .course-card-title {
+    font-size: 14px;
+    padding-right: 0 !important;
+    margin: 0;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+  }
+
+  .courses-dept-band {
+    margin-top: 24px;
+    padding-top: 24px;
+    gap: 12px;
+  }
+
+  .courses-dept-chips {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 8px !important;
+    width: 100%;
+  }
+
+  .courses-dept-chip {
+    padding: 6px 2px !important;
+    font-size: 10.5px !important;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+    text-align: center;
+  }
+}

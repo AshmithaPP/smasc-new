@@ -1,0 +1,247 @@
+/* ==========================================================================
+   About Trust Section Scoped Styles (matching design3 style.css)
+   ========================================================================== */
+
+#about {
+  padding: 58px 0;
+  background-color: #ffffff;
+  font-family: var(--font-poppins), var(--font-sans), sans-serif;
+}
+
+#about h2,
+#about h3 {
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 800;
+}
+
+.about-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.about-head {
+  display: block;
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.about-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-poppins), var(--font-sans), sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #002d6e;
+  background: rgba(0, 45, 110, 0.08);
+  padding: 7px 16px;
+  border-radius: 999px;
+}
+
+.about-head h2 {
+  margin-top: 14px;
+  text-transform: uppercase;
+  font-size: clamp(26px, 4vw, 40px);
+  color: #001c45;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.about-head .lead-text {
+  margin: 14px auto 0;
+  max-width: 480px;
+  font-family: var(--font-lato), sans-serif;
+  color: #6b5952;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.about-photo {
+  position: relative;
+}
+
+.about-photo .frame {
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: 0 18px 36px -12px rgba(0, 28, 69, 0.18);
+  aspect-ratio: 1 / 1.05;
+  position: relative;
+}
+
+.about-photo .frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.seal {
+  position: absolute;
+  top: -18px;
+  right: -18px;
+  width: 118px;
+  height: 118px;
+  border-radius: 50%;
+  background: #ffb900;
+  /* Yellow */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 18px 36px -12px rgba(0, 28, 69, 0.18);
+  border: 4px solid #ffffff;
+  /* Separation */
+  z-index: 10;
+}
+
+.seal strong {
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  color: #001c45;
+  line-height: 1.1;
+}
+
+.seal span {
+  font-size: 9px;
+  font-weight: 800;
+  color: #001c45;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.about-photo .mini-card {
+  position: absolute;
+  bottom: -20px;
+  left: -20px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 18px 36px -12px rgba(0, 28, 69, 0.18);
+  padding: 14px 16px;
+  max-width: 230px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  z-index: 10;
+}
+
+.about-photo .mini-card .icon-wrap {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #001c45;
+  /* Corporate Navy */
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.about-photo .mini-card p {
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #001c45;
+  margin: 0;
+}
+
+.about-photo .mini-card span {
+  font-size: 10.5px;
+  color: #6b5952;
+}
+
+.about-features {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.feature-row {
+  display: flex;
+  gap: 18px;
+  padding: 22px;
+  border-radius: 24px;
+  align-items: flex-start;
+  background-color: transparent;
+  transition: transform 0.2s ease;
+}
+
+.feature-row .icon-wrap {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(0, 28, 69, 0.06);
+  /* Soft Navy Tint */
+  color: #001c45;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.feature-row h3 {
+  font-size: 16.5px;
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 700;
+  text-transform: none;
+  margin-bottom: 6px;
+  color: #001c45;
+}
+
+.feature-row p {
+  font-size: 14px;
+  color: #6b5952;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Highlighted Row: Our Mission */
+.feature-row.highlight {
+  background: #001c45;
+  /* Navy */
+  color: #ffffff;
+  box-shadow: 0 18px 36px -12px rgba(0, 28, 69, 0.18);
+}
+
+.feature-row.highlight .icon-wrap {
+  background: #ffb900;
+  /* Yellow */
+  color: #001c45;
+}
+
+.feature-row.highlight h3 {
+  color: #ffffff;
+}
+
+.feature-row.highlight p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .about-photo {
+    max-width: 340px;
+    margin: 0 auto 40px;
+  }
+
+  .about-photo .mini-card {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -30px;
+  }
+}

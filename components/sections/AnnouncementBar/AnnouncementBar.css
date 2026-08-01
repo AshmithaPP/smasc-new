@@ -1,0 +1,127 @@
+/* ==========================================================================
+   AnnouncementBar — Scrolling ticker
+   Reusable for notices, admissions, holidays, and alerts.
+   ========================================================================== */
+
+.announcement-bar {
+  background-color: var(--color-amber);
+  overflow: hidden;
+  position: relative;
+  padding: 14px 0;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.05);
+  margin-top: 32px;
+}
+
+/* Pause on hover — pure CSS, no JS */
+.announcement-bar:hover .announcement-track {
+  animation-play-state: paused;
+}
+
+/* Label pill */
+.announcement-tag {
+  flex-shrink: 0;
+  background-color: var(--color-dark-tag);
+  color: var(--color-white);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 8px 20px;
+  border-radius: var(--radius-r-pill);
+  margin-left: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 2;
+  position: relative;
+  white-space: nowrap;
+}
+
+.announcement-icon {
+  width: 14px;
+  height: 14px;
+  color: var(--color-white);
+  flex-shrink: 0;
+}
+
+/* Scrolling area */
+.announcement-viewport {
+  overflow: hidden;
+  flex: 1;
+  min-width: 0;
+}
+
+.announcement-track {
+  display: flex;
+  width: max-content;
+  animation: announcement-scroll 28s linear infinite;
+}
+
+.announcement-track span {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  font-weight: 800;
+  font-size: 14px;
+  color: var(--color-dark-tag);
+  padding: 0 28px;
+}
+
+/* Separator bullet between items */
+.announcement-track span::before {
+  content: "●";
+  margin-right: 28px;
+  font-size: 8px;
+  vertical-align: middle;
+  color: var(--color-dark-tag);
+  opacity: 0.5;
+}
+
+@keyframes announcement-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ==========================================================================
+   Mobile Responsive
+   ========================================================================== */
+@media (max-width: 640px) {
+  .announcement-bar {
+    padding: 10px 0;
+    margin-top: 20px;
+  }
+
+  .announcement-tag {
+    margin-left: 12px;
+    padding: 6px 12px;
+    font-size: 10px;
+    gap: 5px;
+  }
+
+  .announcement-icon {
+    width: 12px;
+    height: 12px;
+  }
+
+  .announcement-track span {
+    font-size: 12px;
+    padding: 0 16px;
+    font-weight: 700;
+  }
+
+  .announcement-track span::before {
+    margin-right: 16px;
+    font-size: 6px;
+  }
+
+  .announcement-track {
+    animation-duration: 20s;
+  }
+}

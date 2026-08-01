@@ -1,0 +1,107 @@
+/* ==========================================================================
+   StatsBar — Floating 4-stat card overlapping bottom of Hero
+   ========================================================================== */
+
+.stats-deck-section {
+  max-width: 1280px;
+  margin: -40px auto 0 auto;
+  padding: 0 16px;
+  position: relative;
+  z-index: 30;
+}
+@media (min-width: 640px) {
+  .stats-deck-section { padding: 0 24px; }
+}
+@media (min-width: 1024px) {
+  .stats-deck-section { padding: 0 32px; }
+}
+
+.stats-container {
+  width: 100%;
+}
+
+.stats-card-grid {
+  background-color: var(--color-surface);
+  border-radius: 12px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  border: 1px solid var(--color-slate-200);
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+@media (min-width: 768px) {
+  .stats-card-grid {
+    grid-template-columns: repeat(4, 1fr);
+    padding: 32px;
+    gap: 16px;
+  }
+}
+
+.stats-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 8px;
+}
+
+/* Dividers: vertical on desktop, horizontal on 2-col mobile */
+@media (min-width: 768px) {
+  .stats-card:not(:first-child) {
+    border-left: 1px solid var(--color-slate-200);
+  }
+}
+@media (max-width: 767px) {
+  .stats-card:nth-child(n + 3) {
+    border-top: 1px solid var(--color-slate-200);
+    padding-top: 24px;
+  }
+}
+
+.stats-card-icon {
+  width: 32px;
+  height: 32px;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.stats-count-number {
+  font-size: 30px;
+  font-weight: 900;
+  color: var(--color-primary);
+  letter-spacing: -0.02em;
+  font-family: var(--font-heading);
+  line-height: 1.1;
+}
+@media (min-width: 640px) {
+  .stats-count-number { font-size: 40px; }
+}
+@media (min-width: 1024px) {
+  .stats-count-number { font-size: 48px; }
+}
+
+.stats-card-title {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--color-slate-800);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 6px;
+  font-family: var(--font-ui);
+}
+@media (min-width: 480px) {
+  .stats-card-title { font-size: 12px; }
+}
+
+.stats-card-subtitle {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--color-slate-500);
+  margin-top: 2px;
+}
+@media (min-width: 480px) {
+  .stats-card-subtitle { font-size: 11px; }
+}

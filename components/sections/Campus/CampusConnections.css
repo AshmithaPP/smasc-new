@@ -1,0 +1,374 @@
+/* ==========================================================================
+   15. Campus Connections Carousel Scoped Styles
+   ========================================================================== */
+.connections-section {
+  padding: 88px 0;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.connections-title-wrap {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.connections-title {
+  font-family: var(--font-heading);
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 900;
+  color: #001c45;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  margin: 0;
+}
+
+.connections-title .serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 800;
+  text-transform: lowercase;
+  font-size: clamp(24px, 4vw, 52px);
+  margin-left: 10px;
+}
+
+.connections-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  position: relative;
+}
+
+.peek-card {
+  width: 22%;
+  height: 540px;
+  border-radius: 24px;
+  overflow: hidden;
+  opacity: 0.35;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+  flex-shrink: 0;
+  position: relative;
+  border: 1px solid #e2e8f0;
+}
+
+.peek-card:hover {
+  opacity: 0.7;
+}
+
+.peek-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.peek-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.active-card {
+  width: 60%;
+  max-width: 1100px;
+  height: 560px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  flex-shrink: 0;
+}
+
+.connection-slide {
+  display: none;
+  width: 100%;
+  height: 100%;
+  grid-template-columns: 5fr 7fr;
+}
+
+.connection-slide.active {
+  display: grid;
+}
+
+.slide-left {
+  background-color: #001c45;
+  color: #ffffff;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.quote-mark {
+  font-family: var(--font-serif);
+  font-size: 64px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 0.6;
+  margin-bottom: -10px;
+}
+
+.slide-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: #f1f5f9;
+  margin: 16px 0;
+}
+
+.slide-student-info {
+  margin-bottom: 24px;
+}
+
+.student-name {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 16px;
+  color: #ffffff;
+  margin-bottom: 2px;
+}
+
+.student-program {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffb900;
+  margin-bottom: 2px;
+}
+
+.student-college {
+  font-size: 11px;
+  color: #cbd5e1;
+}
+
+.watch-tour-btn {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 0;
+}
+
+.watch-tour-btn:hover {
+  color: #ffb900;
+}
+
+.play-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  transition: border-color 0.2s, color 0.2s, transform 0.2s;
+  padding-left: 2px;
+}
+
+.watch-tour-btn:hover .play-circle {
+  border-color: #ffb900;
+  transform: scale(1.08);
+}
+
+.slide-right {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+.slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.active-card:hover .slide-img {
+  transform: scale(1.03);
+}
+
+.connections-nav-row {
+  max-width: 1100px;
+  margin: 24px auto 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.arrow-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.connections-section .slider-arrow {
+  background-color: #001c45;
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.25s, border-color 0.25s, transform 0.2s;
+}
+
+.connections-section .slider-arrow:hover {
+  background-color: #ffb900;
+  color: #001c45;
+  border: none;
+  transform: scale(1.05);
+}
+
+.dots-indicators {
+  display: flex;
+  gap: 12px;
+}
+
+.dot-btn {
+  background: transparent;
+  border: none;
+  font-family: var(--font-heading);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #94a3b8;
+  cursor: pointer;
+  padding: 4px 8px;
+  position: relative;
+}
+
+.dot-btn.active {
+  color: #001c45;
+  font-weight: 800;
+}
+
+.dot-btn.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #001c45;
+}
+
+/* Modal Popup Styles */
+.video-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  padding: 24px;
+}
+
+.video-modal-container {
+  width: 100%;
+  max-width: 900px;
+  background-color: #000;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+  position: relative;
+  aspect-ratio: 16/9;
+}
+
+.video-modal-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255,255,255,0.25);
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-modal-close-btn:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+.video-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .connections-slider {
+    gap: 16px;
+  }
+  .peek-card {
+    width: 15%;
+    height: 480px;
+  }
+  .active-card {
+    width: 70%;
+    height: 500px;
+  }
+  .slide-left {
+    padding: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .connections-section {
+    padding: 60px 0;
+  }
+  .connections-slider {
+    flex-direction: column;
+    gap: 0;
+  }
+  .peek-card {
+    display: none;
+  }
+  .active-card {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  }
+  .connection-slide {
+    grid-template-columns: 1fr;
+  }
+  .slide-left {
+    padding: 32px 24px;
+    gap: 24px;
+  }
+  .slide-right {
+    height: 250px;
+  }
+  .connections-nav-row {
+    margin-top: 16px;
+    justify-content: center;
+    gap: 24px;
+  }
+}

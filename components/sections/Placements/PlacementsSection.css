@@ -1,0 +1,580 @@
+/* --------------------------------------------------------------------------
+   Placements Section Stylesheet (matching design3 style.css)
+   -------------------------------------------------------------------------- */
+
+.placement-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+@media (max-width: 768px) {
+  .placement-container {
+    padding: 0 20px;
+  }
+}
+@media (max-width: 480px) {
+  .placement-container {
+    padding: 0 16px;
+  }
+}
+
+.placement-section {
+  background-color: #001c45;
+  /* Corporate Blue */
+  color: #ffffff;
+  padding: 88px 0;
+}
+
+.placement-main-title {
+  font-family: var(--font-serif);
+  font-size: clamp(16px, 2.4vw, 34px);
+  font-weight: 700;
+  text-align: left;
+  color: #ffffff;
+  margin-bottom: 56px;
+  text-transform: none;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.placement-grid {
+  display: grid;
+  grid-template-columns: 7.5fr 4.5fr;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.recruiters-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.recruiters-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.recruiters-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.recruiters-title {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 800;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.arrow-circle {
+  border: none;
+  background: #ffb900;
+  /* Yellow */
+  color: #001c45;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.arrow-circle:hover {
+  transform: scale(1.1);
+  background-color: #ffd24d;
+}
+
+.page-indicator {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+.recruiters-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.logo-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* --------------------------------------------------------------------------
+   Recruiter Logos Text/HTML Mock Styling
+   -------------------------------------------------------------------------- */
+.logo-text-qspiders {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-family: var(--font-heading);
+  line-height: 1.1;
+}
+
+.qspiders-red {
+  color: #dc2626;
+  font-size: 15px;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -0.02em;
+}
+
+.jspiders-dark {
+  color: #1e293b;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.logo-text-hexaware {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+}
+
+.hexaware-box {
+  width: 24px;
+  height: 24px;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 13.5px;
+  border-radius: 2px;
+}
+
+.hexaware-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1;
+}
+
+.hexaware-bold {
+  color: #1e40af;
+  font-size: 13.5px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.hexaware-sub {
+  color: #dc2626;
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.logo-text-calibehr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-family: var(--font-heading);
+  line-height: 1.1;
+}
+
+.calibehr-bold {
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.calibehr-sub {
+  color: #7c3aed;
+  font-size: 6.8px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.logo-text-narayan {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+}
+
+.narayan-circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f59e0b;
+  border: 2px solid #ea580c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.narayan-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fef08a;
+}
+
+.narayan-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1.05;
+}
+
+.narayan-bold {
+  color: #0f172a;
+  font-size: 9.5px;
+  font-weight: 900;
+}
+
+.narayan-bold-sub {
+  color: #0f172a;
+  font-size: 9.5px;
+  font-weight: 900;
+  margin-top: -1px;
+}
+
+.narayan-group {
+  color: #ea580c;
+  font-size: 7px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-top: -1px;
+}
+
+.logo-text-sutherland {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+}
+
+.sutherland-diamond {
+  width: 12px;
+  height: 12px;
+  background: #db2777;
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.sutherland-bold {
+  color: #0f172a;
+  font-size: 11.5px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+}
+
+.logo-text-thryve {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-heading);
+}
+
+.thryve-symbol {
+  color: #059669;
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.thryve-bold {
+  color: #001c45;
+  font-size: 13.5px;
+  font-weight: 900;
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.thryve-sub {
+  color: #059669;
+  font-size: 7.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Page 2 Logos Styling */
+.logo-text-schneider {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  font-family: var(--font-heading);
+}
+
+.schneider-green {
+  color: #059669;
+  font-size: 13.5px;
+  font-weight: 900;
+}
+
+.schneider-dark {
+  color: #047857;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.logo-text-capgemini {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-family: var(--font-heading);
+}
+
+.capgemini-blue {
+  color: #0284c7;
+  font-size: 13.5px;
+  font-weight: 900;
+}
+
+.capgemini-spade {
+  color: #0ea5e9;
+  font-size: 15px;
+}
+
+.logo-text-piramal {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-heading);
+}
+
+.piramal-circle {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ea580c;
+  flex-shrink: 0;
+}
+
+.piramal-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1;
+}
+
+.piramal-bold {
+  color: #0f172a;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.piramal-sub {
+  color: #ea580c;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.logo-text-sureti {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+  font-family: var(--font-heading);
+}
+
+.sureti-red {
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.sureti-dark {
+  color: #334155;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.logo-text-omega {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-heading);
+}
+
+.omega-circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: #001c45;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: 950;
+}
+
+.omega-bold {
+  color: #1e3a8a;
+  font-size: 13.5px;
+  font-weight: 900;
+}
+
+.logo-text-elite {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+  font-family: var(--font-heading);
+}
+
+.elite-teal {
+  color: #0f766e;
+  font-size: 13.5px;
+  font-weight: 900;
+}
+
+.elite-dark {
+  color: #1e293b;
+  font-size: 13.5px;
+  font-weight: 800;
+}
+
+/* --------------------------------------------------------------------------
+   Placement cell Card (Right Side)
+   -------------------------------------------------------------------------- */
+.placement-card {
+  background-color: #ffffff;
+  color: #0f172a;
+  border-radius: 24px;
+  border: 4px solid #001c45;
+  /* Navy Border matching screenshot */
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
+}
+
+.card-eyebrow {
+  display: block;
+  color: #001c45;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.card-title {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 800;
+  color: #001c45;
+  margin-bottom: 16px;
+  text-transform: none;
+  /* Proper casing */
+  line-height: 1.25;
+}
+
+.card-desc {
+  color: #475569;
+  font-size: 13.5px;
+  line-height: 1.65;
+  font-weight: 500;
+}
+
+.card-footer {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 24px;
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.footer-note {
+  color: #001c45;
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: none;
+}
+
+.apply-now-btn {
+  background-color: #ffb900;
+  /* Yellow */
+  color: #001c45;
+  border: none;
+  font-size: 12.5px;
+  font-weight: 800;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.18s ease;
+  box-shadow: 0 4px 10px rgba(255, 185, 0, 0.2);
+}
+
+.apply-now-btn:hover {
+  background-color: #ffd24d;
+  transform: translateY(-1px);
+}
+
+.apply-now-btn:active {
+  transform: translateY(0);
+}
+
+/* Responsive Media Queries */
+@media (max-width: 1024px) {
+  .placement-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .recruiters-column {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .placement-main-title {
+    white-space: normal;
+  }
+
+  .recruiters-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .apply-now-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
