@@ -153,9 +153,10 @@ export default function Footer() {
           <div className="footer-links-col">
             <h4 className="footer-col-title">ABOUT INFO</h4>
             <ul className="footer-links-list">
-              <li><a href="#about">About Trust</a></li>
-              <li><a href="#about">About College</a></li>
-              <li><a href="#about">Management Desk</a></li>
+              <li><a href="/about-trust">About Trust</a></li>
+              <li><a href="/about-college">About College</a></li>
+              <li><a href="/management-desk">Management Desk</a></li>
+              <li><a href="/principal-message">Principal's Message</a></li>
             </ul>
           </div>
 

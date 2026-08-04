@@ -449,6 +449,71 @@
   width: 100%;
 }
 
+/* Navigation Hover Dropdown Menu */
+.nav-dropdown-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.nav-dropdown-trigger {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dropdown-caret {
+  font-size: 8px;
+  margin-top: 1px;
+  transition: transform 0.3s ease;
+}
+
+.nav-dropdown-wrapper:hover .dropdown-caret {
+  transform: rotate(180deg);
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  background-color: #ffffff;
+  min-width: 160px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px -5px rgba(0, 28, 69, 0.15), 0 8px 16px -8px rgba(0, 28, 69, 0.1);
+  padding: 8px 0;
+  z-index: 100;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+  border: 1px solid rgba(0, 28, 69, 0.08);
+}
+
+.nav-dropdown-wrapper:hover .nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+.dropdown-link {
+  display: block;
+  padding: 8px 16px;
+  color: var(--color-primary);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: var(--transition-smooth);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.dropdown-link:hover {
+  background-color: var(--color-cream);
+  color: var(--color-gold-hover);
+}
+
+
 /* Secondary CTA Button (Apply Now) */
 .cta-apply-btn {
   background-color: var(--color-gold);

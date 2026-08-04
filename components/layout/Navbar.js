@@ -93,7 +93,20 @@ export default function Navbar() {
             {/* Left Nav Menu */}
             <nav className="nav-menu-col nav-col-left">
               <Link href="/" className="main-nav-link">HOME</Link>
-              <Link href="#about" className="main-nav-link">ABOUT US</Link>
+              
+              {/* Hover Dropdown for ABOUT US */}
+              <div className="nav-dropdown-wrapper">
+                <span className="main-nav-link nav-dropdown-trigger">
+                  ABOUT US <span className="dropdown-caret">▼</span>
+                </span>
+                <div className="nav-dropdown-menu">
+                  <Link href="/about-trust" className="dropdown-link">About Trust</Link>
+                  <Link href="/about-college" className="dropdown-link">About College</Link>
+                  <Link href="/management-desk" className="dropdown-link">Management Desk</Link>
+                  <Link href="/principal-message" className="dropdown-link">Principal's Message</Link>
+                </div>
+              </div>
+
               <Link href="#courses" className="main-nav-link">DEPARTMENT</Link>
               <Link href="#courses" className="main-nav-link">ACADEMIC</Link>
             </nav>
@@ -156,7 +169,10 @@ export default function Navbar() {
           <div className="mobile-drawer-content">
             <div className="mobile-drawer-grid">
               <Link href="/" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>HOME</Link>
-              <Link href="#about" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ABOUT US</Link>
+              <Link href="/about-trust" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ABOUT TRUST</Link>
+              <Link href="/about-college" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ABOUT COLLEGE</Link>
+              <Link href="/management-desk" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>MANAGEMENT DESK</Link>
+              <Link href="/principal-message" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>PRINCIPAL'S MESSAGE</Link>
               <Link href="#courses" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>DEPARTMENT</Link>
               <Link href="#courses" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ACADEMIC</Link>
               <Link href="#campus" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAMPUS</Link>

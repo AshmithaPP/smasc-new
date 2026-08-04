@@ -1,0 +1,73 @@
+/* ManagementDesk.module.css */
+
+.hero {
+  position: relative;
+  height: 90vh;
+  min-height: 540px;
+  max-height: 800px;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top,
+      rgba(0, 14, 35, 0.96) 0%,
+      rgba(0, 14, 35, 0.6) 50%,
+      rgba(0, 14, 35, 0.2) 100%);
+  z-index: 1;
+}
+
+.collegiateText {
+  font-family: var(--font-collegiate), Georgia, serif;
+}
+
+/* Cards are now dark corporate blue on white section backgrounds */
+.deskCard {
+  background-color: var(--color-primary);
+  /* our blue */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 15px 35px rgba(0, 28, 69, 0.15);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s ease, background-color 0.3s ease;
+  position: relative;
+}
+
+.deskCard:hover {
+  background-color: #002b63;
+  /* slightly lighter navy blue */
+  box-shadow: 0 20px 45px rgba(0, 28, 69, 0.25);
+  border-color: var(--color-gold);
+  transform: translateY(-4px);
+}
+
+.avatarCircle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: var(--color-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-collegiate), Georgia, serif;
+  font-size: 24px;
+  font-weight: bold;
+  border: 2px solid var(--color-gold);
+  flex-shrink: 0;
+}
+
+.quoteDecoration {
+  font-family: Georgia, serif;
+  font-size: 120px;
+  line-height: 0;
+  color: rgba(255, 255, 255, 0.05);
+  /* transparent white quote decoration */
+  position: absolute;
+  top: 40px;
+  right: 40px;
+  user-select: none;
+}

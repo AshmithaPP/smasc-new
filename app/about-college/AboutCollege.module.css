@@ -1,0 +1,124 @@
+/* AboutCollege.module.css */
+
+.hero {
+  position: relative;
+  height: 90vh;
+  min-height: 540px;
+  max-height: 800px;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top,
+    rgba(0,14,35,0.96) 0%,
+    rgba(0,14,35,0.6) 50%,
+    rgba(0,14,35,0.2) 100%);
+  z-index: 1;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.collegiateText {
+  font-family: var(--font-collegiate), Georgia, serif;
+}
+
+.aimCard {
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 32px 24px;
+  transition: transform 0.25s, background-color 0.25s;
+}
+
+.aimCard:hover {
+  transform: translateY(-4px);
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.aimIconWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+/* 4th Section Programs - Cards are now dark blue, section background is white */
+.progCard {
+  background-color: var(--color-primary); /* our blue */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 32px 24px;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+}
+
+.progCard:hover {
+  background-color: #002b63; /* slightly lighter navy blue */
+  border-color: var(--color-gold);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+  transform: translateY(-4px);
+}
+
+.progCardNumber {
+  display: block;
+  font-family: var(--font-collegiate), Georgia, serif;
+  font-size: 32px;
+  color: var(--color-gold); /* gold step indicator */
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+/* 6th Section Highlights - Cards are now dark blue, section background is white */
+.highCard {
+  background-color: var(--color-primary); /* our blue */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 36px 32px;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  transition: box-shadow 0.25s, border-color 0.25s, transform 0.25s;
+}
+
+.highCard:hover {
+  background-color: #002b63; /* slightly lighter navy blue */
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+  border-color: var(--color-gold);
+  transform: translateY(-4px);
+}
+
+.highIconWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background-color: rgba(255, 255, 255, 0.1); /* transparent white wrapper */
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+/* 7th Section - Quotation Graphic */
+.concOpenQuote {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 96px;
+  line-height: 0.7;
+  color: rgba(0, 28, 69, 0.08);
+  margin-bottom: 24px;
+  user-select: none;
+}

@@ -1,6 +1,24 @@
 /* ==========================================================================
    17. Brand Footer Scoped Styles
    ========================================================================== */
+.placement-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 32px;
+  width: 100%;
+  box-sizing: border-box;
+}
+@media (max-width: 768px) {
+  .placement-container {
+    padding: 0 20px;
+  }
+}
+@media (max-width: 480px) {
+  .placement-container {
+    padding: 0 16px;
+  }
+}
+
 .smasc-main-footer {
   background-color: #001c45; /* Brand Dark Navy */
   color: #ffffff;

@@ -1,4 +1,6 @@
-@import "bootstrap/dist/css/bootstrap.min.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
   --color-primary: #001C45;
@@ -27,7 +29,7 @@
   --color-maroon-800: #002d6e;
   --color-maroon-700: #00398b;
   --color-maroon-600: #0045a7;
-  --color-cream: #f8fafc;
+  --color-cream: #ffffff;
   --color-ink-soft: #6b5952;
   --color-line: rgba(0, 28, 69, 0.1);
   --color-eyebrow-bg: rgba(0, 45, 110, 0.08);

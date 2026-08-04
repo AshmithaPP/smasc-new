@@ -34,6 +34,7 @@ const bebasNeue = Bebas_Neue({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://smasc.edu.in"),
   title: "Sri Muthukumaran Arts and Science College (SMASC) | Chennai",
   description: "Sri Muthukumaran Arts and Science College (SMASC), Chikkarayapuram, Near Mangadu, Chennai - 600069. Affiliated to University of Madras. Top Arts & Science College in Chennai.",
   openGraph: {
@@ -61,9 +62,10 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${lato.variable} ${poppins.variable} ${montserrat.variable} ${graduate.variable} ${bebasNeue.variable} h-100`}
+      className={`${lato.variable} ${poppins.variable} ${montserrat.variable} ${graduate.variable} ${bebasNeue.variable} h-full`}
+      data-scroll-behavior="smooth"
     >
-      <body className="min-vh-100 d-flex flex-column bg-white text-dark" style={{ fontFamily: "var(--font-sans)" }}>
+      <body className="min-h-screen flex flex-col bg-white text-[#0F172A]" style={{ fontFamily: "var(--font-sans)" }}>
         <Navbar />
         {children}
         <Footer />
