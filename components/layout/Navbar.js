@@ -27,7 +27,7 @@ export default function Navbar() {
 
       {/* A. Top Utility Bar (Desktop: lg-block, Mobile/Tablet: simplified) */}
       <div className="top-utility-bar">
-        
+
         {/* Desktop Split Utility Bar */}
         <div className="utility-desktop-grid">
           {/* Left Utility Section */}
@@ -86,14 +86,14 @@ export default function Navbar() {
       {/* C. Main Navbar Row */}
       <div className="main-navbar-row" id="navbar-row">
         <div className="navbar-container">
-          
+
           {/* Desktop Layout */}
           <div className="navbar-desktop-flex">
-            
+
             {/* Left Nav Menu */}
             <nav className="nav-menu-col nav-col-left">
               <Link href="/" className="main-nav-link">HOME</Link>
-              
+
               {/* Hover Dropdown for ABOUT US */}
               <div className="nav-dropdown-wrapper">
                 <span className="main-nav-link nav-dropdown-trigger">
@@ -107,7 +107,31 @@ export default function Navbar() {
                 </div>
               </div>
 
-              <Link href="#courses" className="main-nav-link">DEPARTMENT</Link>
+              {/* Hover Dropdown for DEPARTMENT */}
+              <div className="nav-dropdown-wrapper">
+                <span className="main-nav-link nav-dropdown-trigger">
+                  DEPARTMENT <span className="dropdown-caret">▼</span>
+                </span>
+                <div className="nav-dropdown-menu">
+                  <Link href="/department/courses-offered" className="dropdown-link">Courses Offered</Link>
+                  <Link href="/department/syllabus" className="dropdown-link">Syllabus</Link>
+                  <div className="nav-subdropdown-wrapper">
+                    <span className="dropdown-link nav-subdropdown-trigger">
+                      Faculties <span className="subdropdown-caret">&lt;</span>
+                    </span>
+                    <div className="nav-subdropdown-menu">
+                      <Link href="/department/faculties/shift-i-teaching" className="dropdown-link">Shift-I - Teaching</Link>
+                      <Link href="/department/faculties/shift-ii-teaching" className="dropdown-link">Shift-II - Teaching</Link>
+                      <Link href="/department/faculties/administrative" className="dropdown-link">Administrative</Link>
+                      <Link href="/department/faculties/system-admin" className="dropdown-link">System Admin</Link>
+                      <Link href="/department/faculties/maintenance" className="dropdown-link">Maintenance</Link>
+                      <Link href="/department/faculties/sweepers" className="dropdown-link">Sweepers</Link>
+                      <Link href="/department/faculties/securities" className="dropdown-link">Securities</Link>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
               <Link href="#courses" className="main-nav-link">ACADEMIC</Link>
             </nav>
 
@@ -140,9 +164,9 @@ export default function Navbar() {
             <div className="mobile-logo-spacer"></div>
 
             {/* Right Menu Burger Toggle */}
-            <button 
-              className="mobile-nav-toggle-btn" 
-              id="menu-toggle-mobile" 
+            <button
+              className="mobile-nav-toggle-btn"
+              id="menu-toggle-mobile"
               title="Toggle Menu"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               style={{ color: isMenuOpen ? "var(--color-gold)" : "var(--color-primary)" }}
@@ -173,7 +197,15 @@ export default function Navbar() {
               <Link href="/about-college" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ABOUT COLLEGE</Link>
               <Link href="/management-desk" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>MANAGEMENT DESK</Link>
               <Link href="/principal-message" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>PRINCIPAL'S MESSAGE</Link>
-              <Link href="#courses" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>DEPARTMENT</Link>
+              <Link href="/department/courses-offered" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>COURSES OFFERED</Link>
+              <Link href="/department/syllabus" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SYLLABUS</Link>
+              <Link href="/department/faculties/shift-i-teaching" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SHIFT-I TEACHING</Link>
+              <Link href="/department/faculties/shift-ii-teaching" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SHIFT-II TEACHING</Link>
+              <Link href="/department/faculties/administrative" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ADMINISTRATIVE</Link>
+              <Link href="/department/faculties/system-admin" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SYSTEM ADMIN</Link>
+              <Link href="/department/faculties/maintenance" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>MAINTENANCE</Link>
+              <Link href="/department/faculties/sweepers" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SWEEPERS</Link>
+              <Link href="/department/faculties/securities" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SECURITIES</Link>
               <Link href="#courses" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ACADEMIC</Link>
               <Link href="#campus" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAMPUS</Link>
               <Link href="#admissions" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ADMISSION</Link>
