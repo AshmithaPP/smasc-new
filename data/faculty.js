@@ -451,193 +451,333 @@ export const facultyData = {
 
   "shift-ii-teaching": [
     {
-      name: "Dr. K. Balaji",
-      designation: "Vice Principal & Head",
-      qualification: "M.Com., M.Phil., Ph.D., SLET",
-      department: "Commerce",
-      image: ""
-    },
-    {
-      name: "Mr. V. Karthikeyan",
+      name: "Mr. E. Manikandan",
       designation: "Assistant Professor",
-      qualification: "M.Com., M.Phil., NET",
-      department: "Commerce",
+      qualification: "M.A., M.Phil., NET",
+      department: "Tamil",
       image: ""
     },
     {
-      name: "Mrs. R. Chitra",
-      designation: "Assistant Professor & Head",
-      qualification: "M.C.A., M.Phil., NET",
-      department: "Computer Applications (BCA)",
-      image: ""
-    },
-    {
-      name: "Mr. M. Sridhar",
+      name: "Dr. S. Muthupandiammal",
       designation: "Assistant Professor",
-      qualification: "M.Sc. (IT), M.Phil.",
-      department: "Computer Applications (BCA)",
+      qualification: "M.A., M.A., M.Phil., B.Ed., Ph.D., NET",
+      department: "Tamil",
       image: ""
     },
     {
-      name: "Dr. S. Premkumar",
-      designation: "Assistant Professor & Head",
-      qualification: "M.B.A., M.Phil., Ph.D., NET",
-      department: "Business Administration (BBA)",
-      image: ""
-    },
-    {
-      name: "Mrs. N. Ramya",
+      name: "Mr. S. Anbarasu",
       designation: "Assistant Professor",
-      qualification: "M.A., M.Phil., SLET",
+      qualification: "M.A., NET",
+      department: "Tamil",
+      image: ""
+    },
+    {
+      name: "Mr. A. Vijayakumar",
+      designation: "Assistant Professor",
+      qualification: "M.A., NET",
+      department: "Tamil",
+      image: ""
+    },
+    {
+      name: "Mrs. A. Kokila",
+      designation: "Assistant Professor",
+      qualification: "M.A.",
       department: "English",
       image: ""
     },
     {
-      name: "Mr. J. Paul",
+      name: "Mr. S. Aravinth",
       designation: "Assistant Professor",
-      qualification: "M.A., M.Phil., NET",
-      department: "Tamil",
+      qualification: "M.A., M.Phil., SET, NET",
+      department: "English",
+      image: ""
+    },
+    {
+      name: "Ms. S. Revathy",
+      designation: "Assistant Professor",
+      qualification: "M.A., M.Phil., SET, NET",
+      department: "English",
+      image: ""
+    },
+    {
+      name: "Mr. M. Raja",
+      designation: "Assistant Professor",
+      qualification: "M.Sc., M.Phil., B.Ed.",
+      department: "Mathematics",
+      image: ""
+    },
+    {
+      name: "Mr. S. Aravinth",
+      designation: "Assistant Professor",
+      qualification: "M.C.A.",
+      department: "Computer Science",
+      image: ""
+    },
+    {
+      name: "Ms. C. Sasikala",
+      designation: "Assistant Professor",
+      qualification: "M.Com., M.Phil., M.Ed.",
+      department: "Bank Management",
+      image: ""
+    },
+    {
+      name: "Mrs. V. Anitha",
+      designation: "Assistant Professor",
+      qualification: "M.Com., M.Phil.",
+      department: "Commerce",
+      image: ""
+    },
+    {
+      name: "Mr. G. Mohanraj",
+      designation: "Assistant Professor",
+      qualification: "M.Com.",
+      department: "Computer Application",
+      image: ""
+    },
+    {
+      name: "Dr. R. Padmavathi",
+      designation: "Assistant Professor",
+      qualification: "M.Com., M.Phil., Ph.D",
+      department: "B.Com (Corporate Secretaryship)",
+      image: ""
+    },
+    {
+      name: "Mrs. R. T. Divya",
+      designation: "Assistant Professor",
+      qualification: "M.Com., M.Phil.",
+      department: "B.Com (Corporate Secretaryship)",
+      image: ""
+    },
+    {
+      name: "Mr. A. Kannadasan",
+      designation: "Assistant Professor",
+      qualification: "M.Com., M.Phil., B.Ed.",
+      department: "Commerce",
+      image: ""
+    },
+    {
+      name: "Dr. M. Karthik",
+      designation: "Assistant Professor",
+      qualification: "M.B.A., M.Phil., Ph.D",
+      department: "BBA",
+      image: ""
+    },
+    {
+      name: "Mrs. S. Karpagam",
+      designation: "Assistant Professor",
+      qualification: "M.B.A.",
+      department: "BBA",
+      image: ""
+    },
+    {
+      name: "Mrs. Y. Hemalatha",
+      designation: "Assistant Professor",
+      qualification: "M.B.A.",
+      department: "BBA",
+      image: ""
+    },
+    {
+      name: "Mr. K. Prasanna",
+      designation: "Assistant Professor",
+      qualification: "B.B.A., M.L.I.S",
+      department: "Asst. Librarian",
       image: ""
     }
   ],
 
   "administrative": [
     {
-      name: "Mr. N. Sundararajan",
-      designation: "Administrative Officer (AO)",
-      qualification: "B.A., PGDBA",
-      department: "Administration",
-      image: ""
-    },
-    {
-      name: "Mrs. K. Banumathy",
-      designation: "Senior Superintendent",
-      qualification: "B.Com.",
-      department: "Administration Office",
-      image: ""
-    },
-    {
-      name: "Mr. P. Murugan",
+      name: "Mr. B. Venkatesh",
       designation: "Accountant",
-      qualification: "M.Com.",
-      department: "Accounts Section",
+      qualification: "B.Com, MBA",
+      department: "Administrative Staff",
       image: ""
     },
     {
-      name: "Mrs. S. Latha",
+      name: "Ms. Anita Ann Gonsalvez",
       designation: "Junior Assistant",
-      qualification: "B.Sc.",
-      department: "Admission Section",
+      qualification: "Diploma in English",
+      department: "Administrative Staff",
       image: ""
     },
     {
-      name: "Mr. R. Kumar",
-      designation: "Office Assistant",
-      qualification: "HSC",
-      department: "General Administration",
+      name: "Mrs. A. Akila",
+      designation: "Cashier",
+      qualification: "M.E",
+      department: "Administrative Staff",
+      image: ""
+    },
+    {
+      name: "Mr. V. Murugan",
+      designation: "Accountant (Shift-II)",
+      qualification: "B.A",
+      department: "Administrative Staff",
+      image: ""
+    },
+    {
+      name: "Ms. S. Divya",
+      designation: "Office Assistant (Shift-II)",
+      qualification: "B.Com.",
+      department: "Administrative Staff",
+      image: ""
+    },
+    {
+      name: "Mrs. R. Alphonsa",
+      designation: "Attender (Shift-I)",
+      qualification: "DMLT",
+      department: "Administrative Staff",
+      image: ""
+    },
+    {
+      name: "Mr. V. Venugopal",
+      designation: "Office Attender",
+      qualification: "10th Std",
+      department: "Administrative Staff",
+      image: ""
+    },
+    {
+      name: "Mrs. M. Kavitha",
+      designation: "Attender (Shift-II)",
+      qualification: "10th Std",
+      department: "Administrative Staff",
       image: ""
     }
   ],
 
   "system-admin": [
     {
-      name: "Mr. S. Vinothkumar",
-      designation: "System Administrator",
-      qualification: "B.E. (CSE), CCNA",
-      department: "IT Infrastructure Support",
-      image: ""
-    },
-    {
-      name: "Mr. M. Dinesh",
-      designation: "Lab Assistant / Hardware Engineer",
-      qualification: "D.E.C.E., A+ Certification",
-      department: "Computer Laboratories",
-      image: ""
-    },
-    {
-      name: "Mr. K. Suresh",
-      designation: "Network Technician",
-      qualification: "Dip. in Networking",
-      department: "IT & Server Support",
+      name: "Mr. M. Parthiban",
+      designation: "System Admin (Shift-II)",
+      qualification: "B.Sc (C.S)",
+      department: "System Administration",
       image: ""
     }
   ],
 
   "maintenance": [
     {
-      name: "Mr. A. Selvam",
-      designation: "Maintenance Supervisor",
-      qualification: "D.M.E. (Mechanical)",
-      department: "Campus Maintenance & Estates",
-      image: ""
-    },
-    {
-      name: "Mr. G. Elumalai",
+      name: "Mr. A. Gubendran",
       designation: "Electrician",
-      qualification: "ITI Electrical (C-License)",
-      department: "Electrical Works",
+      qualification: "—",
+      department: "Maintenance Staff",
       image: ""
     },
     {
-      name: "Mr. P. Ravi",
-      designation: "Plumber & Water System Attendant",
-      qualification: "ITI Plumber",
-      department: "Plumbing & Maintenance",
+      name: "Mr. P. Mani",
+      designation: "Scavanger / Plumber",
+      qualification: "—",
+      department: "Maintenance Staff",
       image: ""
     }
   ],
 
   "sweepers": [
     {
-      name: "Mrs. M. Lakshmi",
-      designation: "Housekeeping Lead",
-      qualification: "Non-Matric",
-      department: "Housekeeping",
+      name: "Mrs. R. Kantha",
+      designation: "Sweeper",
+      qualification: "—",
+      department: "Sweepers / Housekeeping",
       image: ""
     },
     {
-      name: "Mrs. R. Mariyammal",
-      designation: "Housekeeping Staff",
-      qualification: "Non-Matric",
-      department: "Campus Housekeeping",
+      name: "Mrs. I. Amaravathi",
+      designation: "Sweeper",
+      qualification: "—",
+      department: "Sweepers / Housekeeping",
       image: ""
     },
     {
-      name: "Mrs. K. Saraswathy",
-      designation: "Housekeeping Staff",
-      qualification: "Non-Matric",
-      department: "Main Block",
+      name: "Mrs. M. Kala",
+      designation: "Sweeper",
+      qualification: "—",
+      department: "Sweepers / Housekeeping",
       image: ""
     },
     {
-      name: "Mrs. P. Muniyammal",
-      designation: "Housekeeping Staff",
-      qualification: "Non-Matric",
-      department: "Lab Blocks",
+      name: "Mrs. G. Santhi",
+      designation: "Sweeper",
+      qualification: "—",
+      department: "Sweepers / Housekeeping",
+      image: ""
+    },
+    {
+      name: "Mrs. D. Pushpa",
+      designation: "Sweeper",
+      qualification: "—",
+      department: "Sweepers / Housekeeping",
+      image: ""
+    },
+    {
+      name: "Mrs. V. Parameshwari",
+      designation: "Sweeper",
+      qualification: "—",
+      department: "Sweepers / Housekeeping",
+      image: ""
+    },
+    {
+      name: "Mrs. K. Selvi",
+      designation: "Sweeper",
+      qualification: "—",
+      department: "Sweepers / Housekeeping",
+      image: ""
+    },
+    {
+      name: "Mrs. G. Mathammal",
+      designation: "Scavanger",
+      qualification: "—",
+      department: "Sweepers / Housekeeping",
+      image: ""
+    },
+    {
+      name: "Mrs. S. Valarmathi",
+      designation: "Sweeper",
+      qualification: "—",
+      department: "Sweepers / Housekeeping",
+      image: ""
+    },
+    {
+      name: "Mrs. K. Selvi",
+      designation: "Sweeper",
+      qualification: "—",
+      department: "Sweepers / Housekeeping",
       image: ""
     }
   ],
 
   "securities": [
     {
-      name: "Mr. K. Ramasamy",
-      designation: "Security Officer (Ex-Serviceman)",
-      qualification: "HSC (Military Service)",
-      department: "Campus Security Force",
+      name: "Mr. V. Mohan",
+      designation: "Security",
+      qualification: "—",
+      department: "Security Guards",
       image: ""
     },
     {
-      name: "Mr. M. Arumugam",
-      designation: "Security Guard",
-      qualification: "SSLC",
-      department: "Main Entrance Gate",
+      name: "Mr. M. Kumar",
+      designation: "Security",
+      qualification: "—",
+      department: "Security Guards",
       image: ""
     },
     {
-      name: "Mr. V. Mani",
-      designation: "Security Guard",
-      qualification: "SSLC",
-      department: "Night Shift Security",
+      name: "Mr. M. Kasinathan",
+      designation: "Security",
+      qualification: "—",
+      department: "Security Guards",
+      image: ""
+    },
+    {
+      name: "Mr. A. Sivalingam",
+      designation: "Security",
+      qualification: "—",
+      department: "Security Guards",
+      image: ""
+    },
+    {
+      name: "Mr. Elumalai",
+      designation: "Security",
+      qualification: "—",
+      department: "Security Guards",
       image: ""
     }
   ]

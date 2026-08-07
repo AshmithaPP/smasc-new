@@ -132,7 +132,17 @@ export default function Navbar() {
                 </div>
               </div>
 
-              <Link href="#courses" className="main-nav-link">ACADEMIC</Link>
+              {/* Hover Dropdown for ACADEMIC */}
+              <div className="nav-dropdown-wrapper">
+                <span className="main-nav-link nav-dropdown-trigger">
+                  ACADEMIC <span className="dropdown-caret">▼</span>
+                </span>
+                <div className="nav-dropdown-menu">
+                  <Link href="/academic/attendance" className="dropdown-link">Attendance</Link>
+                  <Link href="/academic/rules-and-regulations" className="dropdown-link">Rules &amp; Regulations</Link>
+                  <Link href="/academic/model-exam-class-test" className="dropdown-link">Model Exam / Class Test</Link>
+                </div>
+              </div>
             </nav>
 
             {/* Centered Logo Placeholder Spacer (width matches shield badge) */}
@@ -206,7 +216,9 @@ export default function Navbar() {
               <Link href="/department/faculties/maintenance" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>MAINTENANCE</Link>
               <Link href="/department/faculties/sweepers" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SWEEPERS</Link>
               <Link href="/department/faculties/securities" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SECURITIES</Link>
-              <Link href="#courses" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ACADEMIC</Link>
+              <Link href="/academic/attendance" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ATTENDANCE</Link>
+              <Link href="/academic/rules-and-regulations" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>RULES &amp; REGULATIONS</Link>
+              <Link href="/academic/model-exam-class-test" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>MODEL EXAM / CLASS TEST</Link>
               <Link href="#campus" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAMPUS</Link>
               <Link href="#admissions" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ADMISSION</Link>
               <Link href="#placement-achievers" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAREERS</Link>
