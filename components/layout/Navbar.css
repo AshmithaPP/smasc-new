@@ -6,11 +6,30 @@
   fill: none;
   vertical-align: middle;
 }
-.icon-sz-xs { width: 12px; height: 12px; }
-.icon-sz-sm { width: 14px; height: 14px; }
-.icon-sz-md { width: 22px; height: 22px; }
-.icon-sz-lg { width: 26px; height: 26px; }
-.color-gold { color: var(--color-gold); }
+
+.icon-sz-xs {
+  width: 12px;
+  height: 12px;
+}
+
+.icon-sz-sm {
+  width: 14px;
+  height: 14px;
+}
+
+.icon-sz-md {
+  width: 22px;
+  height: 22px;
+}
+
+.icon-sz-lg {
+  width: 26px;
+  height: 26px;
+}
+
+.color-gold {
+  color: var(--color-gold);
+}
 
 .smasc-header {
   position: sticky;
@@ -247,8 +266,13 @@
 
 /* Responsive Utility Displays */
 @media (min-width: 1024px) {
-  .utility-desktop-grid { display: flex; }
-  .utility-mobile-flex { display: none; }
+  .utility-desktop-grid {
+    display: flex;
+  }
+
+  .utility-mobile-flex {
+    display: none;
+  }
 }
 
 /* Shield Badge Logo Container */
@@ -321,17 +345,20 @@
     height: 106px;
   }
 }
+
 @media (min-width: 768px) {
   .shield-badge-container {
     width: 330px;
     height: 114px;
   }
 }
+
 @media (min-width: 1024px) {
   .shield-badge-container {
     width: 350px;
     height: 114px;
   }
+
   .shield-logo-wrap {
     padding: 8px 16px 16px 16px;
   }
@@ -360,11 +387,17 @@
   margin: 0 auto;
   padding: 0 16px;
 }
+
 @media (min-width: 640px) {
-  .navbar-container { padding: 0 24px; }
+  .navbar-container {
+    padding: 0 24px;
+  }
 }
+
 @media (min-width: 1024px) {
-  .navbar-container { padding: 0 32px; }
+  .navbar-container {
+    padding: 0 32px;
+  }
 }
 
 /* Desktop Flex Row */
@@ -372,6 +405,7 @@
   display: none;
   align-items: center;
   justify-content: space-between;
+  column-gap: 28px;
   position: relative;
   height: 80px;
   transition: height 0.3s ease;
@@ -391,33 +425,42 @@
   color: var(--color-primary);
   white-space: nowrap;
 }
+
 @media (min-width: 1280px) {
-  .nav-menu-col { font-size: 12px; }
+  .nav-menu-col {
+    font-size: 12px;
+  }
 }
 
 .nav-col-left {
   flex: 1;
   justify-content: flex-end;
-  padding-right: 32px;
   gap: 16px;
 }
+
 @media (min-width: 1280px) {
-  .nav-col-left { gap: 24px; }
+  .nav-col-left {
+    gap: 24px;
+  }
 }
 
 .nav-logo-spacer {
-  width: 350px;
+  width: 600px;
   flex-shrink: 0;
 }
 
 .nav-col-right {
   flex: 1;
   justify-content: flex-start;
-  padding-left: 32px;
+  padding-left: 0px;
   gap: 16px;
 }
+
+
 @media (min-width: 1280px) {
-  .nav-col-right { gap: 24px; }
+  .nav-col-right {
+    gap: 24px;
+  }
 }
 
 .main-nav-link {
@@ -588,7 +631,9 @@
 
 /* Responsive Navbar Display Toggle */
 @media (min-width: 1024px) {
-  .navbar-desktop-flex { display: flex; }
+  .navbar-desktop-flex {
+    display: flex;
+  }
 }
 
 /* Mobile Header & Drawer Navigation */
@@ -603,15 +648,20 @@
 }
 
 @media (min-width: 1024px) {
-  .navbar-mobile-flex { display: none; }
+  .navbar-mobile-flex {
+    display: none;
+  }
 }
 
 .mobile-logo-spacer {
   flex: 1;
   min-width: 180px;
 }
+
 @media (min-width: 640px) {
-  .mobile-logo-spacer { min-width: 220px; }
+  .mobile-logo-spacer {
+    min-width: 220px;
+  }
 }
 
 .mobile-nav-toggle-btn {
@@ -658,7 +708,9 @@
 }
 
 @media (min-width: 1024px) {
-  .mobile-drawer-menu { display: none !important; }
+  .mobile-drawer-menu {
+    display: none !important;
+  }
 }
 
 .mobile-drawer-content {
@@ -690,8 +742,11 @@
   text-transform: uppercase;
   transition: var(--transition-smooth);
 }
+
 @media (min-width: 480px) {
-  .mobile-drawer-link { font-size: 13px; }
+  .mobile-drawer-link {
+    font-size: 13px;
+  }
 }
 
 .mobile-drawer-link:hover {
@@ -701,13 +756,15 @@
 
 /* Align text to left / right in mobile drawer columns to keep middle gutter empty */
 @media (max-width: 639px) {
-  .mobile-drawer-grid > a:nth-child(odd) {
+  .mobile-drawer-grid>a:nth-child(odd) {
     text-align: left;
   }
-  .mobile-drawer-grid > a:nth-child(even) {
+
+  .mobile-drawer-grid>a:nth-child(even) {
     text-align: right;
   }
-  .mobile-drawer-grid > a:nth-child(even):hover {
+
+  .mobile-drawer-grid>a:nth-child(even):hover {
     padding-left: 0;
     padding-right: 4px;
   }
@@ -764,4 +821,3 @@
   background-color: var(--color-gold-hover, #ffc425);
   transform: translateY(-1px);
 }
-

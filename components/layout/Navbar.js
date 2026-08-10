@@ -152,9 +152,18 @@ export default function Navbar() {
             <nav className="nav-menu-col nav-col-right">
               <Link href="#campus" className="main-nav-link">CAMPUS</Link>
               <Link href="#admissions" className="main-nav-link">ADMISSION</Link>
-              <Link href="#placement-achievers" className="main-nav-link">CAREERS</Link>
-              <Link href="#blogs" className="main-nav-link">BLOGS</Link>
-              <Link href="#campus" className="main-nav-link">GALLERY</Link>
+              {/* Hover Dropdown for CAREERS */}
+              <div className="nav-dropdown-wrapper">
+                <span className="main-nav-link nav-dropdown-trigger">
+                  CAREERS <span className="dropdown-caret">▼</span>
+                </span>
+                <div className="nav-dropdown-menu">
+                  <Link href="/career/placement" className="dropdown-link">Career Placement</Link>
+                  <Link href="/career/guidance" className="dropdown-link">Career Guidance</Link>
+                </div>
+              </div>
+              <Link href="/blogs" className="main-nav-link">BLOGS</Link>
+              <Link href="/gallery" className="main-nav-link">GALLERY</Link>
               <Link href="#contact" className="cta-apply-btn" id="cta-apply-desktop">CONTACT US</Link>
             </nav>
 
@@ -221,9 +230,10 @@ export default function Navbar() {
               <Link href="/academic/model-exam-class-test" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>MODEL EXAM / CLASS TEST</Link>
               <Link href="#campus" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAMPUS</Link>
               <Link href="#admissions" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ADMISSION</Link>
-              <Link href="#placement-achievers" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAREERS</Link>
-              <Link href="#blogs" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>BLOGS</Link>
-              <Link href="#campus" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>GALLERY</Link>
+              <Link href="/career/placement" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAREER PLACEMENT</Link>
+              <Link href="/career/guidance" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAREER GUIDANCE</Link>
+              <Link href="/blogs" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>BLOGS</Link>
+              <Link href="/gallery" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>GALLERY</Link>
               <Link href="#placement-achievers" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>TRAINING &amp; PLACEMENT</Link>
               <Link href="#about" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>COMMITTEES</Link>
               <Link href="#contact" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CONTACT US</Link>
