@@ -821,3 +821,96 @@
   background-color: var(--color-gold-hover, #ffc425);
   transform: translateY(-1px);
 }
+
+/* Mobile Drawer Accordions Styling */
+.mobile-drawer-vertical-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mobile-drawer-main-link {
+  display: block;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 800;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  text-transform: uppercase;
+  transition: var(--transition-smooth);
+}
+
+.mobile-drawer-main-link:hover {
+  color: var(--color-gold);
+}
+
+.mobile-drawer-accordion {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mobile-drawer-accordion-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background: none;
+  border: none;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 800;
+  color: #ffffff;
+  padding: 10px 0;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-align: left;
+  transition: var(--transition-smooth);
+}
+
+.mobile-drawer-accordion-btn:hover {
+  color: var(--color-gold);
+}
+
+.accordion-caret {
+  font-size: 10px;
+  color: var(--color-gold);
+}
+
+.mobile-drawer-sub-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 0 14px 16px;
+  border-left: 2px solid var(--color-gold);
+  margin-left: 4px;
+  margin-bottom: 4px;
+  animation: slideDownMobile 0.25s ease-out;
+}
+
+.mobile-drawer-sub-link {
+  display: block;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  padding: 6px 0;
+  text-transform: uppercase;
+  transition: var(--transition-smooth);
+}
+
+.mobile-drawer-sub-link:hover {
+  color: var(--color-gold);
+}
+
+@keyframes slideDownMobile {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

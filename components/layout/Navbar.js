@@ -8,6 +8,11 @@ import "./Navbar.css";
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [activeAccordion, setActiveAccordion] = useState(null);
+
+  const toggleAccordion = (name) => {
+    setActiveAccordion(activeAccordion === name ? null : name);
+  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -150,8 +155,33 @@ export default function Navbar() {
 
             {/* Right Nav Menu */}
             <nav className="nav-menu-col nav-col-right">
-              <Link href="#campus" className="main-nav-link">CAMPUS</Link>
-              <Link href="#admissions" className="main-nav-link">ADMISSION</Link>
+              {/* Hover Dropdown for CAMPUS */}
+              <div className="nav-dropdown-wrapper">
+                <span className="main-nav-link nav-dropdown-trigger">
+                  CAMPUS <span className="dropdown-caret">▼</span>
+                </span>
+                <div className="nav-dropdown-menu">
+                  <Link href="/campus/life" className="dropdown-link">Life@Srimuthukumaran</Link>
+                  <Link href="/campus/ragging-policy" className="dropdown-link">Ragging Policy</Link>
+                  <Link href="/campus/salient-features" className="dropdown-link">Salient Features</Link>
+                  <Link href="/campus/transport" className="dropdown-link">Transport Facility</Link>
+                  <Link href="/campus/hostel" className="dropdown-link">Hostel Facilities</Link>
+                  <Link href="/campus/library" className="dropdown-link">Library</Link>
+                  <Link href="/campus/message" className="dropdown-link">Campus Message</Link>
+                </div>
+              </div>
+              {/* Hover Dropdown for ADMISSION */}
+              <div className="nav-dropdown-wrapper">
+                <span className="main-nav-link nav-dropdown-trigger">
+                  ADMISSION <span className="dropdown-caret">▼</span>
+                </span>
+                <div className="nav-dropdown-menu">
+                  <Link href="/admission/procedure" className="dropdown-link">Admission Procedure</Link>
+                  <Link href="/admission/selection" className="dropdown-link">Selection Procedure</Link>
+                  <Link href="/admission/fees-collection" className="dropdown-link">University Fees Collection</Link>
+                  <Link href="/admission/form" className="dropdown-link">Admission Form</Link>
+                </div>
+              </div>
               {/* Hover Dropdown for CAREERS */}
               <div className="nav-dropdown-wrapper">
                 <span className="main-nav-link nav-dropdown-trigger">
@@ -210,33 +240,109 @@ export default function Navbar() {
         {/* D. Mobile Drawer Menu (Hidden by default, slides down) */}
         <div className={`mobile-drawer-menu ${isMenuOpen ? "is-open" : ""}`} id="mobile-drawer">
           <div className="mobile-drawer-content">
-            <div className="mobile-drawer-grid">
-              <Link href="/" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>HOME</Link>
-              <Link href="/about-trust" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ABOUT TRUST</Link>
-              <Link href="/about-college" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ABOUT COLLEGE</Link>
-              <Link href="/management-desk" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>MANAGEMENT DESK</Link>
-              <Link href="/principal-message" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>PRINCIPAL'S MESSAGE</Link>
-              <Link href="/department/courses-offered" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>COURSES OFFERED</Link>
-              <Link href="/department/syllabus" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SYLLABUS</Link>
-              <Link href="/department/faculties/shift-i-teaching" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SHIFT-I TEACHING</Link>
-              <Link href="/department/faculties/shift-ii-teaching" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SHIFT-II TEACHING</Link>
-              <Link href="/department/faculties/administrative" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ADMINISTRATIVE</Link>
-              <Link href="/department/faculties/system-admin" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SYSTEM ADMIN</Link>
-              <Link href="/department/faculties/maintenance" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>MAINTENANCE</Link>
-              <Link href="/department/faculties/sweepers" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SWEEPERS</Link>
-              <Link href="/department/faculties/securities" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>SECURITIES</Link>
-              <Link href="/academic/attendance" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ATTENDANCE</Link>
-              <Link href="/academic/rules-and-regulations" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>RULES &amp; REGULATIONS</Link>
-              <Link href="/academic/model-exam-class-test" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>MODEL EXAM / CLASS TEST</Link>
-              <Link href="#campus" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAMPUS</Link>
-              <Link href="#admissions" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>ADMISSION</Link>
-              <Link href="/career/placement" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAREER PLACEMENT</Link>
-              <Link href="/career/guidance" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CAREER GUIDANCE</Link>
-              <Link href="/blogs" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>BLOGS</Link>
-              <Link href="/gallery" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>GALLERY</Link>
-              <Link href="#placement-achievers" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>TRAINING &amp; PLACEMENT</Link>
-              <Link href="#about" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>COMMITTEES</Link>
-              <Link href="#contact" className="mobile-drawer-link" onClick={() => setIsMenuOpen(false)}>CONTACT US</Link>
+            <div className="mobile-drawer-vertical-list">
+              <Link href="/" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>HOME</Link>
+              
+              {/* ABOUT US Accordion */}
+              <div className="mobile-drawer-accordion">
+                <button className="mobile-drawer-accordion-btn" onClick={() => toggleAccordion("about")}>
+                  ABOUT US <span className="accordion-caret">{activeAccordion === "about" ? "▲" : "▼"}</span>
+                </button>
+                {activeAccordion === "about" && (
+                  <div className="mobile-drawer-sub-links">
+                    <Link href="/about-trust" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>ABOUT TRUST</Link>
+                    <Link href="/about-college" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>ABOUT COLLEGE</Link>
+                    <Link href="/management-desk" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>MANAGEMENT DESK</Link>
+                    <Link href="/principal-message" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>PRINCIPAL'S MESSAGE</Link>
+                  </div>
+                )}
+              </div>
+
+              {/* ACADEMICS Accordion */}
+              <div className="mobile-drawer-accordion">
+                <button className="mobile-drawer-accordion-btn" onClick={() => toggleAccordion("academics")}>
+                  ACADEMICS <span className="accordion-caret">{activeAccordion === "academics" ? "▲" : "▼"}</span>
+                </button>
+                {activeAccordion === "academics" && (
+                  <div className="mobile-drawer-sub-links">
+                    <Link href="/department/courses-offered" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>COURSES OFFERED</Link>
+                    <Link href="/department/syllabus" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>SYLLABUS</Link>
+                    <Link href="/academic/attendance" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>ATTENDANCE</Link>
+                    <Link href="/academic/rules-and-regulations" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>RULES &amp; REGULATIONS</Link>
+                    <Link href="/academic/model-exam-class-test" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>MODEL EXAM / CLASS TEST</Link>
+                  </div>
+                )}
+              </div>
+
+              {/* FACULTY Accordion */}
+              <div className="mobile-drawer-accordion">
+                <button className="mobile-drawer-accordion-btn" onClick={() => toggleAccordion("faculty")}>
+                  FACULTY <span className="accordion-caret">{activeAccordion === "faculty" ? "▲" : "▼"}</span>
+                </button>
+                {activeAccordion === "faculty" && (
+                  <div className="mobile-drawer-sub-links">
+                    <Link href="/department/faculties/shift-i-teaching" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>SHIFT-I TEACHING</Link>
+                    <Link href="/department/faculties/shift-ii-teaching" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>SHIFT-II TEACHING</Link>
+                    <Link href="/department/faculties/administrative" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>ADMINISTRATIVE</Link>
+                    <Link href="/department/faculties/system-admin" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>SYSTEM ADMIN</Link>
+                    <Link href="/department/faculties/maintenance" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>MAINTENANCE</Link>
+                    <Link href="/department/faculties/sweepers" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>SWEEPERS</Link>
+                    <Link href="/department/faculties/securities" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>SECURITIES</Link>
+                  </div>
+                )}
+              </div>
+
+              {/* CAMPUS Accordion */}
+              <div className="mobile-drawer-accordion">
+                <button className="mobile-drawer-accordion-btn" onClick={() => toggleAccordion("campus")}>
+                  CAMPUS <span className="accordion-caret">{activeAccordion === "campus" ? "▲" : "▼"}</span>
+                </button>
+                {activeAccordion === "campus" && (
+                  <div className="mobile-drawer-sub-links">
+                    <Link href="/campus/life" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>LIFE AT SRI MUTHUKUMARAN</Link>
+                    <Link href="/campus/ragging-policy" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>RAGGING POLICY</Link>
+                    <Link href="/campus/salient-features" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>SALIENT FEATURES</Link>
+                    <Link href="/campus/transport" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>TRANSPORT FACILITY</Link>
+                    <Link href="/campus/hostel" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>HOSTEL FACILITIES</Link>
+                    <Link href="/campus/library" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>LIBRARY</Link>
+                    <Link href="/campus/message" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>CAMPUS MESSAGE</Link>
+                  </div>
+                )}
+              </div>
+
+              {/* ADMISSION Accordion */}
+              <div className="mobile-drawer-accordion">
+                <button className="mobile-drawer-accordion-btn" onClick={() => toggleAccordion("admission")}>
+                  ADMISSION <span className="accordion-caret">{activeAccordion === "admission" ? "▲" : "▼"}</span>
+                </button>
+                {activeAccordion === "admission" && (
+                  <div className="mobile-drawer-sub-links">
+                    <Link href="/admission/procedure" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>ADMISSION PROCEDURE</Link>
+                    <Link href="/admission/selection" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>SELECTION PROCEDURE</Link>
+                    <Link href="/admission/fees-collection" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>UNIVERSITY FEES</Link>
+                    <Link href="/admission/form" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>ADMISSION FORM</Link>
+                  </div>
+                )}
+              </div>
+
+              {/* CAREER Accordion */}
+              <div className="mobile-drawer-accordion">
+                <button className="mobile-drawer-accordion-btn" onClick={() => toggleAccordion("career")}>
+                  CAREER <span className="accordion-caret">{activeAccordion === "career" ? "▲" : "▼"}</span>
+                </button>
+                {activeAccordion === "career" && (
+                  <div className="mobile-drawer-sub-links">
+                    <Link href="/career/placement" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>CAREER PLACEMENT</Link>
+                    <Link href="/career/guidance" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>CAREER GUIDANCE</Link>
+                  </div>
+                )}
+              </div>
+
+              <Link href="/blogs" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>BLOGS</Link>
+              <Link href="/gallery" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>GALLERY</Link>
+              <Link href="#placement-achievers" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>TRAINING &amp; PLACEMENT</Link>
+              <Link href="#about" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>COMMITTEES</Link>
+              <Link href="#contact" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>CONTACT US</Link>
             </div>
             <div className="mobile-drawer-cta-wrap">
               <Link href="#apply" className="mobile-drawer-cta-btn" onClick={() => setIsMenuOpen(false)}>APPLY ONLINE FOR ADMISSIONS</Link>
