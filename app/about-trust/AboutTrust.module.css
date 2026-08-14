@@ -44,53 +44,63 @@
   padding-left: 14px;
 }
 
-/* 4th section Core Values - Default cards are now dark blue */
-.valCard {
+/* Watermark Logo Background style */
+.watermarkLogo {
+  position: absolute;
+  right: 2%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 380px;
+  height: 380px;
+  opacity: 0.025;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Section 2 Discover Button styling */
+.discoverBtn {
+  display: inline-block;
   background-color: var(--color-primary);
-  padding: 36px 22px;
-  border-right: 1px solid rgba(255, 255, 255, 0.1);
-  transition: transform 0.25s, background-color 0.25s, box-shadow 0.25s;
-}
-
-.valCard:last-child {
-  border-right: none;
-}
-
-.valCard:hover {
-  background-color: #002b63; /* slightly lighter navy blue */
-  transform: translateY(-4px);
-  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-}
-
-.valCardNum {
-  display: block;
-  font-family: var(--font-collegiate), Georgia, serif;
-  font-size: 36px;
-  color: var(--color-gold);
+  color: var(--color-white) !important;
+  font-family: var(--font-ui);
+  font-size: 11px;
   font-weight: 800;
-  line-height: 1;
-  margin-bottom: 16px;
-  transition: color 0.25s;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 14px 28px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: var(--transition-smooth);
 }
 
-.valCardTitle {
-  font-family: var(--font-collegiate), Georgia, serif;
-  font-size: 15px;
-  color: var(--color-white);
-  font-weight: 700;
-  margin-bottom: 12px;
+.discoverBtn:hover {
+  background-color: var(--color-gold);
+  color: var(--color-primary) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(246, 209, 46, 0.25);
 }
 
-.valCardBody {
-  font-size: 12.5px;
-  color: rgba(255, 255, 255, 0.75);
-  line-height: 1.65;
-  margin: 0;
+/* Section 4 Header Right Link styling */
+.moreStoriesBtn {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: var(--color-white) !important;
+  font-family: var(--font-ui);
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: var(--transition-smooth);
 }
 
-.achLeft {
-  position: sticky;
-  top: 100px;
+.moreStoriesBtn:hover {
+  background-color: var(--color-gold);
+  color: var(--color-primary) !important;
+  transform: translateY(-1px);
 }
 
 /* 6th Section Future Plans - Overlap card on library photo background */

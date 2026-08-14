@@ -12,6 +12,8 @@ import {
   FaChartLine 
 } from "react-icons/fa";
 import styles from "./AboutCollege.module.css";
+import WordReveal from "@/components/ui/WordReveal";
+
 
 export const metadata = {
   title: "About College | Sri Muthukumaran Arts and Science College",
@@ -259,10 +261,10 @@ export default function AboutCollegePage() {
       <section className="bg-white py-16 text-center border-t border-slate-100">
         <div className="max-w-[800px] mx-auto px-6">
           <p className="text-slate-600 italic text-base md:text-lg leading-relaxed mb-6" style={{ fontFamily: "var(--font-serif)" }}>
-            "Sri Muthukumaran Arts and Science College remains dedicated to its mission of providing quality education and fostering the overall development of its students. With a strong foundation and a forward-looking approach, the college is poised to continue its legacy of excellence in education."
+            <WordReveal text="“ Sri Muthukumaran Arts and Science College remains dedicated to its mission of providing quality education and fostering the overall development of its students. With a strong foundation and a forward-looking approach, the college is poised to continue its legacy of excellence in education. ”" />
           </p>
           <cite className="text-[#001c45] text-xs font-bold uppercase tracking-wider not-italic block" style={{ fontFamily: "var(--font-ui)" }}>
-            — Managing Trustee &amp; Board of Directors
+            — MANAGING TRUSTEE &amp; BOARD OF DIRECTORS
           </cite>
         </div>
       </section>

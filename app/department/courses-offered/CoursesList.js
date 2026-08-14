@@ -142,20 +142,27 @@ export default function CoursesList() {
         >
           Departments:
         </span>
-        <div className="flex flex-wrap gap-2.5">
+        <div className="flex flex-wrap items-center gap-2.5">
           {availableDepts.map((dept) => {
             const isActive = selectedDept === dept;
+            if (isActive) {
+              return (
+                <button
+                  key={dept}
+                  onClick={() => setSelectedDept(dept)}
+                  className="gradient-pill-active shadow-md scale-105"
+                >
+                  <span>{dept}</span>
+                </button>
+              );
+            }
             return (
               <button
                 key={dept}
                 onClick={() => setSelectedDept(dept)}
-                className={`px-5 py-2.5 rounded-full text-xs font-bold transition-all duration-300 border ${
-                  isActive
-                    ? "bg-[#001c45] text-white border-[#001c45] shadow-md shadow-[#001c45]/15 scale-105"
-                    : "bg-slate-50 text-slate-600 border-slate-200 hover:border-[#001c45]/20 hover:bg-slate-100"
-                }`}
+                className="gradient-pill hover:scale-105 transition-all duration-300"
               >
-                {dept}
+                <span>{dept}</span>
               </button>
             );
           })}
@@ -171,10 +178,7 @@ export default function CoursesList() {
               key={c.id}
               className="group relative aspect-square rounded-[32px] overflow-hidden border border-slate-150 shadow-md bg-[#000e23] hover:shadow-xl hover:border-[#f6d12e]/45 transition-all duration-350 flex flex-col justify-end"
             >
-              {/* Glassmorphic Icon Badge (Top-Left) */}
-              <div className="absolute top-5 left-5 w-10 h-10 bg-[#f6d12e]/15 backdrop-blur-md text-[#f6d12e] border border-[#f6d12e]/30 rounded-full flex items-center justify-center z-20">
-                {Icon && <Icon style={{ fontSize: "16px" }} />}
-              </div>
+
 
               {/* UG/PG Badge (Top-Right) */}
               <div className="absolute top-5 right-5 w-10 h-10 bg-black/40 text-white border border-white/10 rounded-full flex items-center justify-center text-[10px] font-extrabold tracking-wider z-20 uppercase backdrop-blur-sm">
@@ -204,8 +208,8 @@ export default function CoursesList() {
               </div>
 
               {/* Yellow Corner Action Link */}
-              <div className="absolute bottom-5 right-5 w-10 h-10 bg-[#f6d12e] text-[#001c45] rounded-full flex items-center justify-center z-20 shadow-md group-hover:scale-110 group-hover:bg-white transition-all duration-300">
-                <FaArrowUp className="transform rotate-45 text-sm font-black" />
+              <div className="absolute bottom-5 right-5 w-6 h-6 bg-[#f6d12e] text-[#001c45] rounded-full flex items-center justify-center z-20 shadow-md group-hover:scale-110 group-hover:bg-white transition-all duration-300">
+                <FaArrowUp className="transform rotate-45 text-[10px] font-black" />
               </div>
             </div>
           );

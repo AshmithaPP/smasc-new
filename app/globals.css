@@ -94,3 +94,73 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-gold-hover);
 }
+
+/* Custom Gradient Filter Pill base style (mockup design matching our blue/gold colors) */
+.gradient-pill {
+  border: none;
+  border-radius: 9999px;
+  background: linear-gradient(32deg, #001c45, #f6d12e, #003a54, #f6d12e);
+  background-size: 200% 200%;
+  transition: all 1.5s ease;
+  padding: 2px; /* acts as the border width */
+  display: inline-block;
+  cursor: pointer;
+}
+
+.gradient-pill span {
+  display: inline-block;
+  padding: 8px 18px;
+  font-size: 12px;
+  font-weight: 800;
+  border-radius: 9999px;
+  background: #ffffff; /* white overlay for inactive state */
+  color: #001c45;
+  transition: all 0.4s ease-in-out;
+  height: 100%;
+  width: 100%;
+}
+
+.gradient-pill:hover {
+  background-position: right center;
+}
+
+.gradient-pill:hover span {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+/* Custom Gradient Filter Pill active style (mockup design matching our blue/gold colors) */
+.gradient-pill-active {
+  border: none;
+  border-radius: 9999px;
+  background: linear-gradient(32deg, #001c45, #f6d12e, #003c54, #f6d12e);
+  background-size: 200% 200%;
+  transition: all 1.5s ease;
+  padding: 2px;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.gradient-pill-active span {
+  display: inline-block;
+  padding: 8px 18px;
+  font-size: 12px;
+  font-weight: 800;
+  border-radius: 9999px;
+  background: rgba(0, 28, 69, 0.85); /* brand primary blue transparent glass overlay */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #ffffff;
+  transition: all 0.4s ease-in-out;
+  height: 100%;
+  width: 100%;
+}
+
+.gradient-pill-active:hover {
+  background-position: right center;
+}
+
+.gradient-pill-active:hover span {
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(0px);
+  background: rgba(0, 28, 69, 0.45);
+}
