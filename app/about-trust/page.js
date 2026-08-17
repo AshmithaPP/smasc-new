@@ -88,7 +88,7 @@ export default function AboutTrustPage() {
             <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "About Us" }, { label: "About Trust" }]} />
           </div>
           <div className="w-full pb-16">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Sri Muthukumaran Educational Trust · Est. 1984
             </p>
             <h1 className={`text-white text-5xl md:text-7xl font-bold mb-5 tracking-tight uppercase ${styles.collegiateText}`}>
@@ -99,22 +99,22 @@ export default function AboutTrustPage() {
             </p>
             <div className="flex items-center flex-wrap bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl py-5 px-0 w-fit">
               <div className="text-center px-8">
-                <strong className={`block text-[#f6d12e] text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>1984</strong>
+                <strong className={`block text-gold text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>1984</strong>
                 <span className="block text-white/60 text-[10px] font-bold tracking-widest mt-1 uppercase" style={{ fontFamily: "var(--font-ui)" }}>Trust Founded</span>
               </div>
               <div className="w-[1px] h-10 bg-white/20 hidden md:block" />
               <div className="text-center px-8">
-                <strong className={`block text-[#f6d12e] text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>2001</strong>
+                <strong className={`block text-gold text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>2001</strong>
                 <span className="block text-white/60 text-[10px] font-bold tracking-widest mt-1 uppercase" style={{ fontFamily: "var(--font-ui)" }}>SMASC Established</span>
               </div>
               <div className="w-[1px] h-10 bg-white/20 hidden md:block" />
               <div className="text-center px-8">
-                <strong className={`block text-[#f6d12e] text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>7+</strong>
+                <strong className={`block text-gold text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>7+</strong>
                 <span className="block text-white/60 text-[10px] font-bold tracking-widest mt-1 uppercase" style={{ fontFamily: "var(--font-ui)" }}>Institutions</span>
               </div>
               <div className="w-[1px] h-10 bg-white/20 hidden md:block" />
               <div className="text-center px-8">
-                <strong className={`block text-[#f6d12e] text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>
+                <strong className={`block text-gold text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>
                   <AnimatedCounter end={40} suffix="+" />
                 </strong>
                 <span className="block text-white/60 text-[10px] font-bold tracking-widest mt-1 uppercase" style={{ fontFamily: "var(--font-ui)" }}>Years of Excellence</span>
@@ -156,7 +156,7 @@ export default function AboutTrustPage() {
             {/* Right side: Editorial text with collegiate headers and brand button */}
             <div className="lg:col-span-7 space-y-6">
               <h2 
-                className="text-3xl md:text-4xl font-bold text-[#001c45] tracking-tight uppercase leading-tight"
+                className="text-3xl md:text-4xl font-bold text-primary tracking-tight uppercase leading-tight"
                 style={{ fontFamily: "var(--font-collegiate)" }}
               >
                 Sri Muthukumaran Educational Trust
@@ -183,9 +183,9 @@ export default function AboutTrustPage() {
       </section>
 
       {/* ══ EDUCATIONAL INSTITUTIONS ══ full-bleed navy */}
-      <section id="institutions" className="bg-[#001c45] py-24">
+      <section id="institutions" className="bg-primary py-24">
         <div className="max-w-[1200px] mx-auto px-6">
-          <span className="inline-block text-[#f6d12e] text-[10px] font-extrabold tracking-widest uppercase bg-[#f6d12e]/10 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
+          <span className="inline-block text-gold text-[10px] font-extrabold tracking-widest uppercase bg-gold/10 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
             Our Network
           </span>
           <h2 className={`text-white text-3xl md:text-4xl font-bold mb-3 tracking-tight uppercase ${styles.collegiateText}`}>
@@ -197,7 +197,7 @@ export default function AboutTrustPage() {
           <div className="flex flex-col">
             {institutions.map((name, i) => (
               <div key={i} className={styles.instRow}>
-                <span className={`text-[#f6d12e] text-sm font-extrabold tracking-wider ${styles.collegiateText}`}>0{i + 1}</span>
+                <span className={`text-gold text-sm font-extrabold tracking-wider ${styles.collegiateText}`}>0{i + 1}</span>
                 <span className="text-white text-lg font-semibold">{name}</span>
               </div>
             ))}
@@ -212,7 +212,7 @@ export default function AboutTrustPage() {
           {/* Header matching exact mockup format */}
           <div className="flex justify-between items-center mb-16 flex-wrap gap-4 border-b border-slate-200/80 pb-6">
             <div className="flex items-center gap-6">
-              <h2 className={`text-[#001c45] text-3xl md:text-4xl font-bold tracking-tight uppercase ${styles.collegiateText}`}>
+              <h2 className={`text-primary text-3xl md:text-4xl font-bold tracking-tight uppercase ${styles.collegiateText}`}>
                 Core Values
               </h2>
               <div className="h-[2px] w-24 bg-slate-200 hidden sm:block" />
@@ -222,8 +222,8 @@ export default function AboutTrustPage() {
             </Link>
           </div>
 
-          {/* Container card in brand blue (bg-[#001c45]), overflow visible to support the portrait image overlap */}
-          <div className="bg-[#001c45] border border-white/5 rounded-[32px] p-8 lg:p-12 shadow-[0_20px_50px_rgba(0,28,69,0.12)] relative overflow-visible max-w-[1050px] mx-auto">
+          {/* Container card in brand blue (bg-primary), overflow visible to support the portrait image overlap */}
+          <div className="bg-primary border border-white/5 rounded-[32px] p-8 lg:p-12 shadow-[0_20px_50px_rgba(0,28,69,0.12)] relative overflow-visible max-w-[1050px] mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
               
               {/* Left Side: Overlapping Portrait Image Frame (extends outside the white/blue container) */}
@@ -259,13 +259,13 @@ export default function AboutTrustPage() {
                     >
                       {/* Active Connecting horizontal gold line - reaches exact border of left image */}
                       {activeValue === i && (
-                        <div className="absolute left-[-64px] w-12 h-[2px] bg-[#f6d12e] hidden lg:block z-30" />
+                        <div className="absolute left-[-64px] w-12 h-[2px] bg-gold hidden lg:block z-30" />
                       )}
 
                       {/* Large Index Number: Gold/yellow when active, faded white otherwise */}
                       <span 
                         className={`text-3xl md:text-4xl font-extrabold transition-colors duration-300 w-12 shrink-0 ${
-                          activeValue === i ? "text-[#f6d12e]" : "text-white/20 group-hover:text-white/40"
+                          activeValue === i ? "text-gold" : "text-white/20 group-hover:text-white/40"
                         }`}
                         style={{ fontFamily: "var(--font-collegiate)" }}
                       >
@@ -293,7 +293,7 @@ export default function AboutTrustPage() {
                 </div>
 
                 {/* Bouncing gold chevron at the bottom of the list */}
-                <div className="flex justify-center pt-6 text-[#f6d12e]">
+                <div className="flex justify-center pt-6 text-gold">
                   <FaChevronDown className="animate-bounce text-base" />
                 </div>
               </div>
@@ -308,10 +308,10 @@ export default function AboutTrustPage() {
       <section className="bg-white py-24 border-t border-slate-100">
         <div className="max-w-[1200px] mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-16 items-start">
           <div className="md:col-span-4 sticky top-28">
-            <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-4 w-fit" style={{ fontFamily: "var(--font-ui)" }}>
+            <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-4 w-fit" style={{ fontFamily: "var(--font-ui)" }}>
               What We've Built
             </span>
-            <h2 className={`text-[#001c45] text-3xl md:text-4xl font-bold mb-3 tracking-tight uppercase ${styles.collegiateText}`}>
+            <h2 className={`text-primary text-3xl md:text-4xl font-bold mb-3 tracking-tight uppercase ${styles.collegiateText}`}>
               Achievements
             </h2>
             <p className="text-slate-500 leading-relaxed text-sm mt-4">
@@ -322,12 +322,12 @@ export default function AboutTrustPage() {
             {achievements.map((a, i) => {
               const Icon = IconMap[a.icon];
               return (
-                <div key={i} className="flex gap-6 items-start p-6 rounded-2xl border border-slate-200 shadow-sm bg-white hover:border-[#001c45] hover:shadow-md transition-all duration-300">
-                  <span className="flex-shrink-0 flex items-center justify-center p-3.5 bg-[#001c45]/5 text-[#001c45] rounded-2xl">
+                <div key={i} className="flex gap-6 items-start p-6 rounded-2xl border border-slate-200 shadow-sm bg-white hover:border-primary hover:shadow-md transition-all duration-300">
+                  <span className="flex-shrink-0 flex items-center justify-center p-3.5 bg-primary/5 text-primary rounded-2xl">
                     {Icon ? <Icon style={{ fontSize: "28px" }} /> : null}
                   </span>
                   <div>
-                    <h3 className={`text-[#001c45] text-lg font-bold mb-2 ${styles.collegiateText}`}>{a.title}</h3>
+                    <h3 className={`text-primary text-lg font-bold mb-2 ${styles.collegiateText}`}>{a.title}</h3>
                     <p className="text-slate-500 text-sm leading-relaxed">{a.body}</p>
                   </div>
                 </div>
@@ -351,7 +351,7 @@ export default function AboutTrustPage() {
 
         <div className="max-w-[1200px] mx-auto px-6 w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 flex flex-col justify-center">
-            <span className="inline-block text-[#f6d12e] text-[10px] font-extrabold tracking-widest uppercase bg-white/10 px-3.5 py-1.5 rounded-full mb-4 w-fit" style={{ fontFamily: "var(--font-ui)" }}>
+            <span className="inline-block text-gold text-[10px] font-extrabold tracking-widest uppercase bg-white/10 px-3.5 py-1.5 rounded-full mb-4 w-fit" style={{ fontFamily: "var(--font-ui)" }}>
               Where We're Headed
             </span>
             <h2 className={`text-white text-3xl md:text-5xl font-bold mb-4 tracking-tight uppercase ${styles.collegiateText}`}>
@@ -368,7 +368,7 @@ export default function AboutTrustPage() {
                 <div className="space-y-6 max-h-[420px] overflow-y-auto pr-2 custom-scrollbar">
                   {futurePlans.map((p, i) => (
                     <div key={i} className="border-b border-white/10 last:border-b-0 pb-4 last:pb-0">
-                      <span className="text-[#f6d12e] text-[11px] font-bold block mb-1 uppercase tracking-wider">Plan {p.step}</span>
+                      <span className="text-gold text-[11px] font-bold block mb-1 uppercase tracking-wider">Plan {p.step}</span>
                       <h4 className={`text-white text-sm font-bold mb-1.5 ${styles.collegiateText}`}>{p.title}</h4>
                       <p className="text-white/70 text-xs leading-relaxed">{p.body}</p>
                     </div>
@@ -386,7 +386,7 @@ export default function AboutTrustPage() {
           <p className="text-slate-600 italic text-base md:text-lg leading-relaxed mb-6" style={{ fontFamily: "var(--font-serif)" }}>
             <WordReveal text="“ Sri Muthukumaran Arts and Science College remains dedicated to its mission of providing quality education and fostering the overall development of its students. With a strong foundation and a forward-looking approach, the college is poised to continue its legacy of excellence in education. ”" />
           </p>
-          <cite className="text-[#001c45] text-xs font-bold uppercase tracking-wider not-italic block" style={{ fontFamily: "var(--font-ui)" }}>
+          <cite className="text-primary text-xs font-bold uppercase tracking-wider not-italic block" style={{ fontFamily: "var(--font-ui)" }}>
             — MANAGING TRUSTEE &amp; BOARD OF DIRECTORS
           </cite>
         </div>

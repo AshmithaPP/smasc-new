@@ -87,7 +87,7 @@ export default function FacultyPageTemplate({ type, title, subtitle }) {
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-10">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               {subtitle}
             </p>
             <h1 className="text-white text-4xl md:text-6xl font-bold mb-4 tracking-tight" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -107,10 +107,10 @@ export default function FacultyPageTemplate({ type, title, subtitle }) {
           {/* Title Area */}
           <div className="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div>
-              <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
+              <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
                 Directory
               </span>
-              <h2 className="text-3xl font-extrabold text-[#001c45] tracking-tight mb-3" style={{ fontFamily: "var(--font-collegiate)" }}>
+              <h2 className="text-3xl font-extrabold text-primary tracking-tight mb-3" style={{ fontFamily: "var(--font-collegiate)" }}>
                 Staff List
               </h2>
               <p className="text-slate-500 text-sm md:text-base">
@@ -125,7 +125,7 @@ export default function FacultyPageTemplate({ type, title, subtitle }) {
                 placeholder="Search staff by name, qualification, department..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-11 pr-10 py-3 border border-slate-200 rounded-[20px] text-sm focus:outline-none focus:border-[#001c45] focus:ring-1 focus:ring-[#001c45]/20 shadow-[0_4px_15px_rgba(0,28,69,0.01)] transition-all duration-300"
+                className="w-full pl-11 pr-10 py-3 border border-slate-200 rounded-[20px] text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/20 shadow-[0_4px_15px_rgba(0,28,69,0.01)] transition-all duration-300"
               />
               <FaSearch className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm" />
               
@@ -159,12 +159,12 @@ export default function FacultyPageTemplate({ type, title, subtitle }) {
                     {/* Collapsible Accordion Header Trigger - Mixed Blue & Yellow matching mockup */}
                     <button
                       onClick={() => toggleDept(dept)}
-                      className={`w-full flex items-center justify-between p-5 md:p-6 text-left transition-all duration-300 bg-[#001c45] text-white shadow-md ${
-                        isOpen ? "border-b border-[#001c45]/20" : ""
+                      className={`w-full flex items-center justify-between p-5 md:p-6 text-left transition-all duration-300 bg-primary text-white shadow-md ${
+                        isOpen ? "border-b border-primary/20" : ""
                       }`}
                     >
                       <div className="flex items-center gap-3">
-                        <span className="w-2 h-2 rounded-full shrink-0 bg-[#f6d12e]" />
+                        <span className="w-2 h-2 rounded-full shrink-0 bg-gold" />
                         <h3 
                           className="font-extrabold text-sm uppercase tracking-wider text-white" 
                           style={{ fontFamily: "var(--font-ui)" }}
@@ -174,10 +174,10 @@ export default function FacultyPageTemplate({ type, title, subtitle }) {
                       </div>
                       
                       <div className="flex items-center gap-3">
-                        <span className="text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-[#f6d12e]/15 text-[#f6d12e] border border-[#f6d12e]/25">
+                        <span className="text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-gold/15 text-gold border border-gold/25">
                           {deptStaff.length} Staff
                         </span>
-                        <FaChevronDown className={`text-xs text-[#f6d12e] transition-transform duration-300 ${
+                        <FaChevronDown className={`text-xs text-gold transition-transform duration-300 ${
                           isOpen ? "rotate-180" : ""
                         }`} />
                       </div>
@@ -194,16 +194,16 @@ export default function FacultyPageTemplate({ type, title, subtitle }) {
                         {deptStaff.map((staff, staffIdx) => (
                           <div 
                             key={staffIdx} 
-                            className="flex flex-col md:flex-row md:items-center justify-between gap-4 py-5 hover:bg-[#001c45]/[0.015] px-4 -mx-4 rounded-2xl transition-all duration-200"
+                            className="flex flex-col md:flex-row md:items-center justify-between gap-4 py-5 hover:bg-primary/[0.015] px-4 -mx-4 rounded-2xl transition-all duration-200"
                           >
                             {/* Left: Initials + details */}
                             <div className="flex items-center gap-4 min-w-0">
-                              <div className="w-12 h-12 rounded-full bg-[#001c45] text-[#f6d12e] text-xs font-extrabold flex items-center justify-center shrink-0 border border-[#001c45]/15 shadow-inner">
+                              <div className="w-12 h-12 rounded-full bg-primary text-gold text-xs font-extrabold flex items-center justify-center shrink-0 border border-primary/15 shadow-inner">
                                 {getInitials(staff.name)}
                               </div>
                               <div className="min-w-0">
                                 <h4 
-                                  className="text-[#001c45] font-bold text-base md:text-lg leading-snug uppercase" 
+                                  className="text-primary font-bold text-base md:text-lg leading-snug uppercase" 
                                   style={{ fontFamily: "var(--font-collegiate)" }}
                                 >
                                   {staff.name}
@@ -216,7 +216,7 @@ export default function FacultyPageTemplate({ type, title, subtitle }) {
 
                             {/* Right: Qualification in a clean rounded border box */}
                             <div className="flex items-center md:justify-end">
-                              <span className="inline-block font-mono text-[11px] font-semibold text-[#001c45] bg-[#f4f7fa] px-4 py-2.5 rounded-xl border border-slate-200/80 whitespace-normal break-words max-w-full md:max-w-[400px] shadow-sm">
+                              <span className="inline-block font-mono text-[11px] font-semibold text-primary bg-[#f4f7fa] px-4 py-2.5 rounded-xl border border-slate-200/80 whitespace-normal break-words max-w-full md:max-w-[400px] shadow-sm">
                                 {staff.qualification}
                               </span>
                             </div>

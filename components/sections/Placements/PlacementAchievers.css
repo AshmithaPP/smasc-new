@@ -2,7 +2,7 @@
    14. Placement Achievers Section Scoped Styles (Bootstrap-compatible)
    ========================================================================== */
 .achievers-section {
-  background-color: #001c45;
+  background-color: var(--color-primary);
   /* Dark Corporate Navy */
   color: #ffffff;
   padding: 88px 0;
@@ -47,9 +47,9 @@
 }
 
 .slider-arrow:hover {
-  background-color: #ffb900;
-  border-color: #ffb900;
-  color: #001c45;
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-primary);
   transform: scale(1.05);
 }
 
@@ -72,12 +72,12 @@
   border: 1px solid rgba(255, 255, 255, 0.08);
   transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
   isolation: isolate;
-  background-color: #001c45;
+  background-color: var(--color-primary);
 }
 
 .achiever-card:hover {
   transform: translateY(-4px);
-  border-color: #ffb900;
+  border-color: var(--color-gold);
   /* Gold/yellow border on hover! */
   box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
 }
@@ -180,12 +180,12 @@
 }
 
 .achiever-cta:hover {
-  color: #ffb900;
+  color: var(--color-gold);
 }
 
 .achiever-cta:hover .icon-circle {
-  border-color: #ffb900;
-  color: #ffb900;
+  border-color: var(--color-gold);
+  color: var(--color-gold);
   transform: rotate(15deg);
 }
 
@@ -256,6 +256,6 @@
     width: 24px;
     height: 8px;
     border-radius: 4px;
-    background-color: #ffb900;
+    background-color: var(--color-gold);
   }
 }

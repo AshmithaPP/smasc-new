@@ -20,7 +20,7 @@ const feesSteps = [
     icon: FaUniversity,
     title: "University Norm Remittance",
     desc: "All collected university fees are remitted directly to the University of Madras in strict accordance with prescribed schedules and official norms.",
-    color: "text-[#001c45] bg-[#001c45]/5 border-[#001c45]/10",
+    color: "text-primary bg-primary/5 border-primary/10",
   },
 ];
 
@@ -54,7 +54,7 @@ export default function UniversityFeesCollectionPage() {
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-16">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Financial Norms
             </p>
             <h1 className="text-white text-5xl md:text-7xl font-bold mb-5 tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -74,17 +74,17 @@ export default function UniversityFeesCollectionPage() {
             
             {/* Left Side: Program Content */}
             <div className="flex-1 space-y-6">
-              <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
+              <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
                 Compliance Norms
               </span>
               <h2 
-                className="text-3xl md:text-4xl font-extrabold text-[#001c45] uppercase tracking-wide leading-tight"
+                className="text-3xl md:text-4xl font-extrabold text-primary uppercase tracking-wide leading-tight"
                 style={{ fontFamily: "var(--font-collegiate)" }}
               >
                 University Fees Collection Details
               </h2>
               
-              <div className="bg-slate-50 border-l-4 border-[#f6d12e] p-6 rounded-r-[24px] shadow-[0_4px_25px_rgba(0,28,69,0.01)]">
+              <div className="bg-slate-50 border-l-4 border-gold p-6 rounded-r-[24px] shadow-[0_4px_25px_rgba(0,28,69,0.01)]">
                 <p className="text-slate-700 text-sm md:text-base leading-relaxed font-semibold italic font-sans">
                   Fee structures are aligned exactly to the directives of the University of Madras. Collection channels are secure and fully audited.
                 </p>
@@ -97,7 +97,7 @@ export default function UniversityFeesCollectionPage() {
 
             {/* Right Side: Photo Showcase Card */}
             <div className="w-full lg:w-[46%] shrink-0">
-              <div className="relative w-full aspect-[4/3] rounded-[36px] overflow-hidden border border-[#001c45]/15 shadow-[0_15px_45px_rgba(0,28,69,0.08)] group cursor-pointer bg-white p-3">
+              <div className="relative w-full aspect-[4/3] rounded-[36px] overflow-hidden border border-primary/15 shadow-[0_15px_45px_rgba(0,28,69,0.08)] group cursor-pointer bg-white p-3">
                 <div className="relative w-full h-full rounded-[28px] overflow-hidden">
                   <Image
                     src="/images/admissions/A3.jpg"
@@ -107,7 +107,7 @@ export default function UniversityFeesCollectionPage() {
                     className="object-cover group-hover:scale-103 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#000e23]/30 to-transparent z-10" />
-                  <div className="absolute inset-4 border border-[#f6d12e]/20 rounded-2xl pointer-events-none z-20 group-hover:border-[#f6d12e]/40 transition-colors duration-300" />
+                  <div className="absolute inset-4 border border-gold/20 rounded-2xl pointer-events-none z-20 group-hover:border-gold/40 transition-colors duration-300" />
                 </div>
               </div>
             </div>
@@ -120,10 +120,10 @@ export default function UniversityFeesCollectionPage() {
       <section className="py-24 bg-slate-50/50 border-t border-slate-200/60">
         <div className="max-w-[1200px] mx-auto px-6">
           <div className="text-center max-w-xl mx-auto mb-20">
-            <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
+            <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
               Fee Guidelines
             </span>
-            <h2 className="text-3xl font-extrabold text-[#001c45] tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
+            <h2 className="text-3xl font-extrabold text-primary tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
               Official Guidelines
             </h2>
             <p className="text-slate-500 text-sm md:text-base leading-relaxed mt-2" style={{ fontFamily: "var(--font-sans)" }}>
@@ -140,11 +140,11 @@ export default function UniversityFeesCollectionPage() {
                   
                   {/* Circular Step Number aligned directly on the vertical line */}
                   <div 
-                    className="absolute -left-[53px] md:-left-[101px] top-0 flex items-center justify-center w-10 h-10 md:w-16 md:h-16 rounded-full bg-white border-2 border-[#001c45] shadow-md group-hover:border-[#f6d12e] transition-all duration-300"
+                    className="absolute -left-[53px] md:-left-[101px] top-0 flex items-center justify-center w-10 h-10 md:w-16 md:h-16 rounded-full bg-white border-2 border-primary shadow-md group-hover:border-gold transition-all duration-300"
                     style={{ zIndex: 10 }}
                   >
                     <span 
-                      className="text-[#001c45] font-black text-sm md:text-xl" 
+                      className="text-primary font-black text-sm md:text-xl" 
                       style={{ fontFamily: "var(--font-collegiate)" }}
                     >
                       0{idx + 1}
@@ -152,7 +152,7 @@ export default function UniversityFeesCollectionPage() {
                   </div>
 
                   {/* Step details container */}
-                  <div className="bg-white border border-slate-200/80 rounded-[28px] p-6 md:p-8 shadow-[0_4px_25px_rgba(0,28,69,0.01)] hover:shadow-[0_15px_35px_rgba(0,28,69,0.06)] hover:border-[#001c45]/20 hover:-translate-y-1 transition-all duration-350 flex flex-col md:flex-row items-start gap-6">
+                  <div className="bg-white border border-slate-200/80 rounded-[28px] p-6 md:p-8 shadow-[0_4px_25px_rgba(0,28,69,0.01)] hover:shadow-[0_15px_35px_rgba(0,28,69,0.06)] hover:border-primary/20 hover:-translate-y-1 transition-all duration-350 flex flex-col md:flex-row items-start gap-6">
                     {/* Icon container */}
                     <div className={`w-max p-4 rounded-xl border shrink-0 ${step.color} shadow-sm`}>
                       <Icon className="text-xl md:text-2xl" />
@@ -161,7 +161,7 @@ export default function UniversityFeesCollectionPage() {
                     {/* Content details */}
                     <div className="space-y-2">
                       <h3 
-                        className="text-lg md:text-xl font-extrabold text-[#001c45] uppercase tracking-wide group-hover:text-[#f6d12e] transition-colors duration-300"
+                        className="text-lg md:text-xl font-extrabold text-primary uppercase tracking-wide group-hover:text-gold transition-colors duration-300"
                         style={{ fontFamily: "var(--font-collegiate)" }}
                       >
                         {step.title}

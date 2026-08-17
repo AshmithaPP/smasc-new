@@ -91,8 +91,8 @@ export default function GalleryView({ albums }) {
                 onClick={() => setActiveFilter(cat)}
                 className={`px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-widest border transition-all duration-300 ${
                   activeFilter === cat
-                    ? "bg-[#001c45] text-[#f6d12e] border-[#f6d12e] shadow-md shadow-[#001c45]/15 scale-[1.03]"
-                    : "bg-white text-[#001c45] border-[#001c45]/20 hover:bg-[#001c45]/5 hover:border-[#001c45]/45"
+                    ? "bg-primary text-gold border-gold shadow-md shadow-primary/15 scale-[1.03]"
+                    : "bg-white text-primary border-primary/20 hover:bg-primary/5 hover:border-primary/45"
                 }`}
                 style={{ fontFamily: "var(--font-ui)" }}
               >
@@ -107,7 +107,7 @@ export default function GalleryView({ albums }) {
               <div
                 key={idx}
                 onClick={() => handleAlbumClick(album)}
-                className="relative aspect-[4/3] rounded-[32px] overflow-hidden group cursor-pointer shadow-[0_4px_30px_rgba(0,28,69,0.03)] border border-slate-200/80 bg-white hover:border-[#f6d12e]/30 hover:shadow-[0_15px_35px_rgba(0,28,69,0.1)] transition-all duration-350"
+                className="relative aspect-[4/3] rounded-[32px] overflow-hidden group cursor-pointer shadow-[0_4px_30px_rgba(0,28,69,0.03)] border border-slate-200/80 bg-white hover:border-gold/30 hover:shadow-[0_15px_35px_rgba(0,28,69,0.1)] transition-all duration-350"
               >
                 {/* Cover Image */}
                 <Image
@@ -122,7 +122,7 @@ export default function GalleryView({ albums }) {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#000e23] via-[#000e23]/30 to-transparent opacity-85 group-hover:opacity-95 transition-opacity duration-300 z-10" />
 
                 {/* Multi-Photo Stack Effect Icon */}
-                <div className="absolute top-5 right-5 bg-[#001c45]/90 border border-slate-700/30 text-[#f6d12e] px-3.5 py-2 rounded-full flex items-center gap-2 shadow-md z-20 transition-all duration-300">
+                <div className="absolute top-5 right-5 bg-primary/90 border border-slate-700/30 text-gold px-3.5 py-2 rounded-full flex items-center gap-2 shadow-md z-20 transition-all duration-300">
                   <FaImages className="text-xs" />
                   <span className="text-[10px] font-extrabold tracking-wider uppercase" style={{ fontFamily: "var(--font-ui)" }}>
                     {album.photos.length} Photos
@@ -131,11 +131,11 @@ export default function GalleryView({ albums }) {
 
                 {/* Info Text Overlay */}
                 <div className="absolute inset-x-0 bottom-0 p-8 z-20 transform translate-y-1.5 group-hover:translate-y-0 transition-transform duration-300">
-                  <span className="text-[#f6d12e] text-[10px] font-extrabold tracking-widest uppercase block mb-2" style={{ fontFamily: "var(--font-ui)" }}>
+                  <span className="text-gold text-[10px] font-extrabold tracking-widest uppercase block mb-2" style={{ fontFamily: "var(--font-ui)" }}>
                     {album.category} Album
                   </span>
                   <h3 
-                    className="text-white text-base md:text-lg font-extrabold tracking-wide uppercase leading-snug group-hover:text-[#f6d12e] transition-colors duration-300"
+                    className="text-white text-base md:text-lg font-extrabold tracking-wide uppercase leading-snug group-hover:text-gold transition-colors duration-300"
                     style={{ fontFamily: "var(--font-collegiate)" }}
                   >
                     {album.title}
@@ -153,13 +153,13 @@ export default function GalleryView({ albums }) {
           <div className="mb-12 pb-6 border-b border-slate-200">
             <button
               onClick={handleBackToAlbums}
-              className="flex items-center gap-2 text-slate-500 hover:text-[#001c45] font-bold text-xs uppercase tracking-wider mb-3 transition-colors duration-300"
+              className="flex items-center gap-2 text-slate-500 hover:text-primary font-bold text-xs uppercase tracking-wider mb-3 transition-colors duration-300"
               style={{ fontFamily: "var(--font-ui)" }}
             >
               <FaArrowLeft /> Back to Albums
             </button>
             <h2 
-              className="text-3xl font-extrabold text-[#001c45] tracking-tight uppercase"
+              className="text-3xl font-extrabold text-primary tracking-tight uppercase"
               style={{ fontFamily: "var(--font-collegiate)" }}
             >
               {selectedAlbum.title}
@@ -172,7 +172,7 @@ export default function GalleryView({ albums }) {
               <div
                 key={idx}
                 onClick={() => setSelectedPhotoIdx(idx)}
-                className="relative aspect-square rounded-2xl overflow-hidden group cursor-pointer border border-slate-200/60 shadow-sm bg-white hover:border-[#f6d12e]/30 hover:shadow-md transition-all duration-300"
+                className="relative aspect-square rounded-2xl overflow-hidden group cursor-pointer border border-slate-200/60 shadow-sm bg-white hover:border-gold/30 hover:shadow-md transition-all duration-300"
               >
                 <Image
                   src={photo}
@@ -183,8 +183,8 @@ export default function GalleryView({ albums }) {
                 />
                 
                 {/* Thin overlay on hover */}
-                <div className="absolute inset-0 bg-[#001c45]/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                  <div className="bg-[#f6d12e] text-[#001c45] p-3 rounded-full scale-75 group-hover:scale-100 transition-transform duration-300 shadow-md">
+                <div className="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <div className="bg-gold text-primary p-3 rounded-full scale-75 group-hover:scale-100 transition-transform duration-300 shadow-md">
                     <FaExpand className="text-xs" />
                   </div>
                 </div>
@@ -204,7 +204,7 @@ export default function GalleryView({ albums }) {
           {/* Close button */}
           <button 
             onClick={closeLightbox}
-            className="absolute top-6 right-6 w-12 h-12 bg-[#001c45] border border-white/20 text-[#f6d12e] rounded-full flex items-center justify-center hover:bg-[#f6d12e] hover:text-[#001c45] hover:border-transparent transition-all duration-300 z-50 cursor-pointer shadow-xl"
+            className="absolute top-6 right-6 w-12 h-12 bg-primary border border-white/20 text-gold rounded-full flex items-center justify-center hover:bg-gold hover:text-primary hover:border-transparent transition-all duration-300 z-50 cursor-pointer shadow-xl"
             title="Close Lightbox (Esc)"
           >
             <FaTimes className="text-sm" />
@@ -216,7 +216,7 @@ export default function GalleryView({ albums }) {
               e.stopPropagation();
               showPrev();
             }}
-            className="absolute left-4 md:left-8 w-12 h-12 bg-[#001c45] border border-white/20 text-[#f6d12e] rounded-full flex items-center justify-center hover:bg-[#f6d12e] hover:text-[#001c45] hover:border-transparent transition-all duration-300 z-50 cursor-pointer shadow-xl"
+            className="absolute left-4 md:left-8 w-12 h-12 bg-primary border border-white/20 text-gold rounded-full flex items-center justify-center hover:bg-gold hover:text-primary hover:border-transparent transition-all duration-300 z-50 cursor-pointer shadow-xl"
             title="Previous (Left Arrow)"
           >
             <FaChevronLeft className="text-sm" />
@@ -228,7 +228,7 @@ export default function GalleryView({ albums }) {
               e.stopPropagation();
               showNext();
             }}
-            className="absolute right-4 md:right-8 w-12 h-12 bg-[#001c45] border border-white/20 text-[#f6d12e] rounded-full flex items-center justify-center hover:bg-[#f6d12e] hover:text-[#001c45] hover:border-transparent transition-all duration-300 z-50 cursor-pointer shadow-xl"
+            className="absolute right-4 md:right-8 w-12 h-12 bg-primary border border-white/20 text-gold rounded-full flex items-center justify-center hover:bg-gold hover:text-primary hover:border-transparent transition-all duration-300 z-50 cursor-pointer shadow-xl"
             title="Next (Right Arrow)"
           >
             <FaChevronRight className="text-sm" />
@@ -247,8 +247,8 @@ export default function GalleryView({ albums }) {
           </div>
 
           {/* Info pill status indicator */}
-          <div className="absolute bottom-6 left-1/2 -translate-x-1/2 bg-[#001c45]/90 border border-slate-700/40 backdrop-blur-md px-6 py-3 rounded-full text-center z-50 shadow-xl min-w-[280px] max-w-[90vw]">
-            <span className="text-[#f6d12e] text-[10px] font-extrabold uppercase tracking-widest block mb-0.5" style={{ fontFamily: "var(--font-ui)" }}>
+          <div className="absolute bottom-6 left-1/2 -translate-x-1/2 bg-primary/90 border border-slate-700/40 backdrop-blur-md px-6 py-3 rounded-full text-center z-50 shadow-xl min-w-[280px] max-w-[90vw]">
+            <span className="text-gold text-[10px] font-extrabold uppercase tracking-widest block mb-0.5" style={{ fontFamily: "var(--font-ui)" }}>
               Photo {selectedPhotoIdx + 1} of {selectedAlbum.photos.length}
             </span>
             <p 

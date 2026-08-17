@@ -73,7 +73,7 @@
   font-weight: 800;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #f6d12e;
+  color: var(--color-gold);
   background: rgba(255, 255, 255, 0.1);
   padding: 7px 16px;
   border-radius: 999px;
@@ -103,8 +103,8 @@
 
 .campus-btn-gold {
   display: inline-block;
-  background-color: #ffb900;
-  color: #001c45 !important;
+  background-color: var(--color-gold);
+  color: var(--color-primary) !important;
   font-family: var(--font-lato), sans-serif;
   font-size: 13px;
   font-weight: 800;
@@ -121,9 +121,9 @@
 }
 
 .campus-btn-gold:hover {
-  background-color: #ffd24d;
+  background-color: var(--color-gold-hover);
   transform: translateY(-1px);
-  color: #001c45 !important;
+  color: var(--color-primary) !important;
   text-decoration: none !important;
 }
 
@@ -181,7 +181,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #f6d12e;
+  color: var(--color-gold);
 }
 
 .campus-tile h4 {

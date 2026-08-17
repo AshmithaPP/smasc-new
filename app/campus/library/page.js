@@ -59,7 +59,7 @@ export default function LibraryPage() {
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-16">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Knowledge Hub
             </p>
             <h1 className="text-white text-5xl md:text-7xl font-bold mb-5 tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -80,17 +80,17 @@ export default function LibraryPage() {
             {/* Left Side: Overview & Converted List */}
             <div className="w-full lg:w-[50%] space-y-10">
               <div className="space-y-6">
-                <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
+                <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
                   Central Library
                 </span>
                 <h2 
-                  className="text-3xl md:text-4xl font-extrabold text-[#001c45] uppercase tracking-wide leading-tight"
+                  className="text-3xl md:text-4xl font-extrabold text-primary uppercase tracking-wide leading-tight"
                   style={{ fontFamily: "var(--font-collegiate)" }}
                 >
                   Learning Resource Centers
                 </h2>
                 
-                <div className="bg-slate-50 border-l-4 border-[#f6d12e] p-6 rounded-r-[24px] shadow-[0_4px_25px_rgba(0,28,69,0.01)]">
+                <div className="bg-slate-50 border-l-4 border-gold p-6 rounded-r-[24px] shadow-[0_4px_25px_rgba(0,28,69,0.01)]">
                   <p className="text-slate-700 text-sm md:text-base leading-relaxed font-semibold italic font-sans">
                     Fostering learning focus with thousands of book registers, open digital search consoles, and comfortable reading halls.
                   </p>
@@ -104,7 +104,7 @@ export default function LibraryPage() {
                   return (
                     <div key={idx} className="flex items-start gap-5 pb-6 border-b border-slate-100 last:border-0 last:pb-0">
                       <div className="flex items-center gap-4 shrink-0">
-                        <span className="text-3xl font-black text-[#001c45]/15 w-10" style={{ fontFamily: "var(--font-collegiate)" }}>
+                        <span className="text-3xl font-black text-primary/15 w-10" style={{ fontFamily: "var(--font-collegiate)" }}>
                           0{idx + 1}
                         </span>
                         <div className={`p-3 rounded-xl border shrink-0 ${point.color} shadow-sm`}>
@@ -113,7 +113,7 @@ export default function LibraryPage() {
                       </div>
                       <div className="space-y-1">
                         <h3 
-                          className="text-lg font-bold text-[#001c45] uppercase tracking-wide"
+                          className="text-lg font-bold text-primary uppercase tracking-wide"
                           style={{ fontFamily: "var(--font-collegiate)" }}
                         >
                           {point.title}
@@ -130,7 +130,7 @@ export default function LibraryPage() {
 
             {/* Right Side: Photo Showcase Card */}
             <div className="w-full lg:w-[50%] shrink-0">
-              <div className="relative w-full aspect-[4/3] rounded-[36px] overflow-hidden border border-[#001c45]/15 shadow-[0_15px_45px_rgba(0,28,69,0.08)] group cursor-pointer bg-white p-3">
+              <div className="relative w-full aspect-[4/3] rounded-[36px] overflow-hidden border border-primary/15 shadow-[0_15px_45px_rgba(0,28,69,0.08)] group cursor-pointer bg-white p-3">
                 <div className="relative w-full h-full rounded-[28px] overflow-hidden">
                   <Image
                     src="/images/campus/c-library.jpg"
@@ -140,7 +140,7 @@ export default function LibraryPage() {
                     className="object-cover group-hover:scale-103 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#000e23]/30 to-transparent z-10" />
-                  <div className="absolute inset-4 border border-[#f6d12e]/20 rounded-2xl pointer-events-none z-20 group-hover:border-[#f6d12e]/40 transition-colors duration-300" />
+                  <div className="absolute inset-4 border border-gold/20 rounded-2xl pointer-events-none z-20 group-hover:border-gold/40 transition-colors duration-300" />
                 </div>
               </div>
             </div>

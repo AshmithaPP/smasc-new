@@ -4,6 +4,7 @@
 
 :root {
   --color-primary: #001C45;
+  --color-primary-rgb: 0, 28, 69;
   --color-navy-dark: #003c57;
   --color-gold: #f6d12e;
   --color-gold-hover: #e0bc20;
@@ -23,19 +24,13 @@
   --color-surface: #ffffff;
   /* Card background */
 
-  /* Courses section specific colors */
-  --color-maroon-950: #001c45;
-  --color-maroon-900: #002253;
-  --color-maroon-800: #002d6e;
-  --color-maroon-700: #00398b;
-  --color-maroon-600: #0045a7;
   --color-cream: #ffffff;
   --color-ink-soft: #6b5952;
-  --color-line: rgba(0, 28, 69, 0.1);
-  --color-eyebrow-bg: rgba(0, 45, 110, 0.08);
-  --color-eyebrow-border: rgba(0, 45, 110, 0.14);
-  --color-card-overlay-start: rgba(0, 28, 69, 0.92);
-  --color-card-overlay-mid: rgba(0, 28, 69, 0.45);
+  --color-line: rgba(var(--color-primary-rgb), 0.1);
+  --color-eyebrow-bg: rgba(var(--color-primary-rgb), 0.08);
+  --color-eyebrow-border: rgba(var(--color-primary-rgb), 0.14);
+  --color-card-overlay-start: rgba(var(--color-primary-rgb), 0.92);
+  --color-card-overlay-mid: rgba(var(--color-primary-rgb), 0.45);
 
   /* Typography Fallbacks */
   --font-serif: var(--font-poppins), sans-serif;
@@ -99,7 +94,7 @@ body {
 .gradient-pill {
   border: none;
   border-radius: 9999px;
-  background: linear-gradient(32deg, #001c45, #f6d12e, #003a54, #f6d12e);
+  background: linear-gradient(32deg, var(--color-primary), var(--color-gold), var(--color-navy-dark), var(--color-gold));
   background-size: 200% 200%;
   transition: all 1.5s ease;
   padding: 2px; /* acts as the border width */
@@ -114,7 +109,7 @@ body {
   font-weight: 800;
   border-radius: 9999px;
   background: #ffffff; /* white overlay for inactive state */
-  color: #001c45;
+  color: var(--color-primary);
   transition: all 0.4s ease-in-out;
   height: 100%;
   width: 100%;
@@ -132,7 +127,7 @@ body {
 .gradient-pill-active {
   border: none;
   border-radius: 9999px;
-  background: linear-gradient(32deg, #001c45, #f6d12e, #003c54, #f6d12e);
+  background: linear-gradient(32deg, var(--color-primary), var(--color-gold), var(--color-navy-dark), var(--color-gold));
   background-size: 200% 200%;
   transition: all 1.5s ease;
   padding: 2px;
@@ -146,7 +141,7 @@ body {
   font-size: 12px;
   font-weight: 800;
   border-radius: 9999px;
-  background: rgba(0, 28, 69, 0.85); /* brand primary blue transparent glass overlay */
+  background: rgba(var(--color-primary-rgb), 0.85); /* brand primary blue transparent glass overlay */
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   color: #ffffff;
@@ -162,5 +157,5 @@ body {
 .gradient-pill-active:hover span {
   backdrop-filter: blur(0px);
   -webkit-backdrop-filter: blur(0px);
-  background: rgba(0, 28, 69, 0.45);
+  background: rgba(var(--color-primary-rgb), 0.45);
 }

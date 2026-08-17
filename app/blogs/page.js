@@ -130,7 +130,7 @@ export default function BlogsPage() {
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-10">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Student Guides
             </p>
             <h1 className="text-white text-4xl md:text-6xl font-bold mb-4 tracking-tight" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -147,10 +147,10 @@ export default function BlogsPage() {
       <section className="py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-6">
           <div className="text-center max-w-xl mx-auto mb-16">
-            <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
+            <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
               Articles & Resources
             </span>
-            <h2 className="text-3xl font-extrabold text-[#001c45] tracking-tight mb-4" style={{ fontFamily: "var(--font-collegiate)" }}>
+            <h2 className="text-3xl font-extrabold text-primary tracking-tight mb-4" style={{ fontFamily: "var(--font-collegiate)" }}>
               Explore Career Guides
             </h2>
             <p className="text-slate-500 text-sm md:text-base leading-relaxed">

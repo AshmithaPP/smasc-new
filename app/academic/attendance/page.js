@@ -59,7 +59,7 @@ export default function AttendancePage() {
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-10">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Regulations
             </p>
             <h1 className="text-white text-4xl md:text-6xl font-bold mb-4 tracking-tight" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -80,10 +80,10 @@ export default function AttendancePage() {
             {/* Left: Rules Accordion List */}
             <div className="lg:col-span-7 space-y-6">
               <div>
-                <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
+                <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
                   Policy Guidelines
                 </span>
-                <h2 className="text-3xl font-extrabold text-[#001c45] tracking-tight mb-4" style={{ fontFamily: "var(--font-collegiate)" }}>
+                <h2 className="text-3xl font-extrabold text-primary tracking-tight mb-4" style={{ fontFamily: "var(--font-collegiate)" }}>
                   Attendance Rules & Regulations
                 </h2>
                 <p className="text-slate-500 text-sm md:text-base leading-relaxed mb-8">
@@ -98,14 +98,14 @@ export default function AttendancePage() {
                   return (
                     <div 
                       key={idx}
-                      className="bg-white border border-slate-200 rounded-[24px] p-6 flex gap-5 shadow-[0_4px_25px_rgba(0,28,69,0.01)] hover:shadow-[0_12px_24px_rgba(0,28,69,0.04)] hover:border-[#001c45]/20 transition-all duration-300 items-start"
+                      className="bg-white border border-slate-200 rounded-[24px] p-6 flex gap-5 shadow-[0_4px_25px_rgba(0,28,69,0.01)] hover:shadow-[0_12px_24px_rgba(0,28,69,0.04)] hover:border-primary/20 transition-all duration-300 items-start"
                     >
                       <div className={`w-12 h-12 rounded-xl flex items-center justify-center shrink-0 border ${rule.color}`}>
                         {Icon && <Icon style={{ fontSize: "18px" }} />}
                       </div>
                       <div>
                         <h3 
-                          className="text-[#001c45] font-bold text-base md:text-lg mb-2"
+                          className="text-primary font-bold text-base md:text-lg mb-2"
                           style={{ fontFamily: "var(--font-collegiate)" }}
                         >
                           {rule.title}

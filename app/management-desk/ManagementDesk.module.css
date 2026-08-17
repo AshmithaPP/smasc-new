@@ -37,7 +37,7 @@
 }
 
 .deskCard:hover {
-  background-color: #002b63;
+  background-color: var(--color-primary);
   /* slightly lighter navy blue */
   box-shadow: 0 20px 45px rgba(0, 28, 69, 0.25);
   border-color: var(--color-gold);

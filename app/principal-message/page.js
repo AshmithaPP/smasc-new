@@ -31,7 +31,7 @@ export default function PrincipalMessagePage() {
             ]} />
           </div>
           <div className="w-full pb-16">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Leadership Message
             </p>
             <h1 className={`text-white text-5xl md:text-7xl font-bold mb-5 tracking-tight ${styles.collegiateText}`}>
@@ -61,7 +61,7 @@ export default function PrincipalMessagePage() {
                 />
               </div>
               <div className="text-center">
-                <h3 className={`text-[#001c45] text-xl font-bold ${styles.collegiateText}`}>Dr. V. Shantha</h3>
+                <h3 className={`text-primary text-xl font-bold ${styles.collegiateText}`}>Dr. V. Shantha</h3>
                 <p className="text-amber-500 text-xs font-bold uppercase tracking-wider mt-1.5">Principal</p>
               </div>
             </div>
@@ -71,7 +71,7 @@ export default function PrincipalMessagePage() {
           <div className="lg:col-span-8">
             <div className={styles.messageCard}>
               <span className={styles.quoteDecoration}>&ldquo;</span>
-              <h2 className={`text-[#001c45] text-2xl md:text-3xl font-bold mb-6 tracking-tight ${styles.collegiateText}`}>
+              <h2 className={`text-primary text-2xl md:text-3xl font-bold mb-6 tracking-tight ${styles.collegiateText}`}>
                 Welcome to Sri Muthukumaran Arts and Science College
               </h2>
               <div className="text-slate-500 text-sm leading-relaxed space-y-6">

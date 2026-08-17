@@ -35,8 +35,8 @@
   font-weight: 800;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #002d6e;
-  background: rgba(0, 45, 110, 0.08);
+  color: var(--color-navy-dark);
+  background: var(--color-eyebrow-bg);
   padding: 7px 16px;
   border-radius: 999px;
 }
@@ -45,7 +45,7 @@
   margin-top: 14px;
   text-transform: uppercase;
   font-size: clamp(26px, 4vw, 40px);
-  color: #001c45;
+  color: var(--color-primary);
   font-weight: 800;
   letter-spacing: -0.01em;
 }
@@ -91,7 +91,7 @@
   width: 118px;
   height: 118px;
   border-radius: 50%;
-  background: #ffb900;
+  background: var(--color-gold);
   /* Yellow */
   display: flex;
   flex-direction: column;
@@ -108,14 +108,14 @@
   font-family: var(--font-poppins), sans-serif;
   font-weight: 800;
   font-size: 22px;
-  color: #001c45;
+  color: var(--color-primary);
   line-height: 1.1;
 }
 
 .seal span {
   font-size: 9px;
   font-weight: 800;
-  color: #001c45;
+  color: var(--color-primary);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -139,7 +139,7 @@
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: #001c45;
+  background: var(--color-primary);
   /* Corporate Navy */
   color: #ffffff;
   display: flex;
@@ -152,7 +152,7 @@
   font-size: 12.5px;
   font-weight: 700;
   line-height: 1.4;
-  color: #001c45;
+  color: var(--color-primary);
   margin: 0;
 }
 
@@ -183,7 +183,7 @@
   border-radius: 50%;
   background: rgba(0, 28, 69, 0.06);
   /* Soft Navy Tint */
-  color: #001c45;
+  color: var(--color-primary);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -196,7 +196,7 @@
   font-weight: 700;
   text-transform: none;
   margin-bottom: 6px;
-  color: #001c45;
+  color: var(--color-primary);
 }
 
 .feature-row p {
@@ -208,16 +208,16 @@
 
 /* Highlighted Row: Our Mission */
 .feature-row.highlight {
-  background: #001c45;
+  background: var(--color-primary);
   /* Navy */
   color: #ffffff;
   box-shadow: 0 18px 36px -12px rgba(0, 28, 69, 0.18);
 }
 
 .feature-row.highlight .icon-wrap {
-  background: #ffb900;
+  background: var(--color-gold);
   /* Yellow */
-  color: #001c45;
+  color: var(--color-primary);
 }
 
 .feature-row.highlight h3 {

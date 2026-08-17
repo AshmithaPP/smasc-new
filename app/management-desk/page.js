@@ -31,7 +31,7 @@ export default function ManagementDeskPage() {
             ]} />
           </div>
           <div className="w-full pb-16">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Governance &amp; Leadership
             </p>
             <h1 className={`text-white text-5xl md:text-7xl font-bold mb-5 tracking-tight ${styles.collegiateText}`}>
@@ -48,10 +48,10 @@ export default function ManagementDeskPage() {
       <section className="bg-white py-24 border-b border-slate-100">
         <div className="max-w-[1200px] mx-auto px-6">
           <div className="text-center mb-16">
-            <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
+            <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
               The Pioneers
             </span>
-            <h2 className={`text-[#001c45] text-3xl md:text-4xl font-bold tracking-tight ${styles.collegiateText}`}>
+            <h2 className={`text-primary text-3xl md:text-4xl font-bold tracking-tight ${styles.collegiateText}`}>
               Our Founders
             </h2>
           </div>
@@ -61,7 +61,7 @@ export default function ManagementDeskPage() {
             <div className={`relative ${styles.deskCard}`}>
               <span className={styles.quoteDecoration}>&ldquo;</span>
               <div className="flex items-center gap-5 mb-8">
-                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#f6d12e] flex-shrink-0">
+                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-gold flex-shrink-0">
                   <Image
                     src="/images/about/founderChairperson.jpg"
                     alt="Tmt. D. Meenakshi Ammal"
@@ -72,7 +72,7 @@ export default function ManagementDeskPage() {
                 </div>
                 <div>
                   <h3 className={`text-white text-xl font-bold ${styles.collegiateText}`}>Tmt. D. Meenakshi Ammal</h3>
-                  <p className="text-[#f6d12e] text-xs font-bold uppercase tracking-wider mt-1">Founder Chairperson</p>
+                  <p className="text-gold text-xs font-bold uppercase tracking-wider mt-1">Founder Chairperson</p>
                 </div>
               </div>
               <div className="text-white/80 text-sm leading-relaxed space-y-4">
@@ -98,7 +98,7 @@ export default function ManagementDeskPage() {
             <div className={`relative ${styles.deskCard}`}>
               <span className={styles.quoteDecoration}>&ldquo;</span>
               <div className="flex items-center gap-5 mb-8">
-                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#f6d12e] flex-shrink-0">
+                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-gold flex-shrink-0">
                   <Image
                     src="/images/about/foundermanagingTrustee.jpg"
                     alt="Former Thiru A.N. Radhakrishnan"
@@ -109,7 +109,7 @@ export default function ManagementDeskPage() {
                 </div>
                 <div>
                   <h3 className={`text-white text-xl font-bold ${styles.collegiateText}`}>Thiru A.N Radhakrishnan <span className="text-sm font-sans font-normal text-white/60">M.A.,D.Com</span></h3>
-                  <p className="text-[#f6d12e] text-xs font-bold uppercase tracking-wider mt-1">Founder Managing Trustee</p>
+                  <p className="text-gold text-xs font-bold uppercase tracking-wider mt-1">Founder Managing Trustee</p>
                 </div>
               </div>
               <div className="text-white/80 text-sm leading-relaxed space-y-4">
@@ -126,7 +126,7 @@ export default function ManagementDeskPage() {
                   <p className="italic text-white/90 font-serif text-xs">
                     "When learning is purposeful, creativity blossoms. When creativity blossoms, thinking emanates. When thinking emanates, knowledge is fully lit. When knowledge is lit, economy flourishes."
                   </p>
-                  <cite className="block text-[10px] font-bold text-[#f6d12e] mt-2 uppercase tracking-wide">— Dr. A.P.J. Abdul Kalam</cite>
+                  <cite className="block text-[10px] font-bold text-gold mt-2 uppercase tracking-wide">— Dr. A.P.J. Abdul Kalam</cite>
                 </div>
                 <p>
                   These words resonate deeply with our educational philosophy at Sri Muthukumaran Arts and Science College. We are committed to providing education that is intricately intertwined with creativity, critical thinking, knowledge, and prosperity.
@@ -144,10 +144,10 @@ export default function ManagementDeskPage() {
       <section className="bg-white py-24 border-b border-slate-100">
         <div className="max-w-[1200px] mx-auto px-6">
           <div className="text-center mb-16">
-            <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
+            <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
               Management
             </span>
-            <h2 className={`text-[#001c45] text-3xl md:text-4xl font-bold tracking-tight ${styles.collegiateText}`}>
+            <h2 className={`text-primary text-3xl md:text-4xl font-bold tracking-tight ${styles.collegiateText}`}>
               Board of Leadership
             </h2>
           </div>
@@ -157,7 +157,7 @@ export default function ManagementDeskPage() {
             <div className={`relative ${styles.deskCard}`}>
               <span className={styles.quoteDecoration}>&ldquo;</span>
               <div className="flex items-center gap-5 mb-8">
-                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#f6d12e] flex-shrink-0">
+                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-gold flex-shrink-0">
                   <Image
                     src="/images/about/chairperson.jpg"
                     alt="Mrs. Gomathi Radhakrishnan"
@@ -168,7 +168,7 @@ export default function ManagementDeskPage() {
                 </div>
                 <div>
                   <h3 className={`text-white text-xl font-bold ${styles.collegiateText}`}>Mrs. Gomathi Radhakrishnan</h3>
-                  <p className="text-[#f6d12e] text-xs font-bold uppercase tracking-wider mt-1">Chairperson</p>
+                  <p className="text-gold text-xs font-bold uppercase tracking-wider mt-1">Chairperson</p>
                 </div>
               </div>
               <div className="text-white/80 text-sm leading-relaxed space-y-4">
@@ -188,7 +188,7 @@ export default function ManagementDeskPage() {
             <div className={`relative ${styles.deskCard}`}>
               <span className={styles.quoteDecoration}>&ldquo;</span>
               <div className="flex items-center gap-5 mb-8">
-                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#f6d12e] flex-shrink-0">
+                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-gold flex-shrink-0">
                   <Image
                     src="/images/about/trustee.png"
                     alt="Dr. R. Premalatha Kanikannan"
@@ -199,7 +199,7 @@ export default function ManagementDeskPage() {
                 </div>
                 <div>
                   <h3 className={`text-white text-xl font-bold ${styles.collegiateText}`}>Dr. R. Premalatha Kanikannan</h3>
-                  <p className="text-[#f6d12e] text-xs font-bold uppercase tracking-wider mt-1">Trustee</p>
+                  <p className="text-gold text-xs font-bold uppercase tracking-wider mt-1">Trustee</p>
                 </div>
               </div>
               <div className="text-white/80 text-sm leading-relaxed space-y-4">
@@ -229,7 +229,7 @@ export default function ManagementDeskPage() {
             <div className={`relative ${styles.deskCard}`}>
               <span className={styles.quoteDecoration}>&ldquo;</span>
               <div className="flex items-center gap-5 mb-8">
-                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#f6d12e] flex-shrink-0">
+                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-gold flex-shrink-0">
                   <Image
                     src="/images/about/correspondent.png"
                     alt="Dr. K.P. Gautam Srinivas"
@@ -240,7 +240,7 @@ export default function ManagementDeskPage() {
                 </div>
                 <div>
                   <h3 className={`text-white text-xl font-bold ${styles.collegiateText}`}>Dr. K.P. Gautam Srinivas</h3>
-                  <p className="text-[#f6d12e] text-xs font-bold uppercase tracking-wider mt-1">Correspondent</p>
+                  <p className="text-gold text-xs font-bold uppercase tracking-wider mt-1">Correspondent</p>
                 </div>
               </div>
               <div className="text-white/80 text-sm leading-relaxed space-y-4">
@@ -260,7 +260,7 @@ export default function ManagementDeskPage() {
             <div className={`relative ${styles.deskCard}`}>
               <span className={styles.quoteDecoration}>&ldquo;</span>
               <div className="flex items-center gap-5 mb-8">
-                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#f6d12e] flex-shrink-0">
+                <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-gold flex-shrink-0">
                   <Image
                     src="/images/about/managingdirector.png"
                     alt="Dr. K.P. Arvind Srinivas"
@@ -271,7 +271,7 @@ export default function ManagementDeskPage() {
                 </div>
                 <div>
                   <h3 className={`text-white text-xl font-bold ${styles.collegiateText}`}>Dr. K.P. Arvind Srinivas</h3>
-                  <p className="text-[#f6d12e] text-xs font-bold uppercase tracking-wider mt-1">Managing Director</p>
+                  <p className="text-gold text-xs font-bold uppercase tracking-wider mt-1">Managing Director</p>
                 </div>
               </div>
               <div className="text-white/80 text-sm leading-relaxed space-y-4">
@@ -296,7 +296,7 @@ export default function ManagementDeskPage() {
           <div className={`relative ${styles.deskCard} max-w-4xl mx-auto`}>
             <span className={styles.quoteDecoration}>&ldquo;</span>
             <div className="flex items-center gap-5 mb-8">
-              <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#f6d12e] flex-shrink-0">
+              <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-gold flex-shrink-0">
                 <Image
                   src="/images/about/principal.jpg"
                   alt="Dr. V. Shantha"
@@ -307,7 +307,7 @@ export default function ManagementDeskPage() {
               </div>
               <div>
                 <h3 className={`text-white text-xl font-bold ${styles.collegiateText}`}>Dr. V. Shantha</h3>
-                <p className="text-[#f6d12e] text-xs font-bold uppercase tracking-wider mt-1">Principal</p>
+                <p className="text-gold text-xs font-bold uppercase tracking-wider mt-1">Principal</p>
               </div>
             </div>
             <div className="text-white/80 text-sm leading-relaxed space-y-6">
@@ -316,15 +316,15 @@ export default function ManagementDeskPage() {
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#f6d12e] mt-2.5 flex-shrink-0" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-gold mt-2.5 flex-shrink-0" />
                   <span>Commitment to providing top-notch education and holistic development.</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#f6d12e] mt-2.5 flex-shrink-0" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-gold mt-2.5 flex-shrink-0" />
                   <span>Encouragement to students to explore their passions and develop critical thinking skills.</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#f6d12e] mt-2.5 flex-shrink-0" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-gold mt-2.5 flex-shrink-0" />
                   <span>Invitation to parents to support and involve themselves in their children's education.</span>
                 </li>
               </ul>

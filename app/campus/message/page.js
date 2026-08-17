@@ -117,7 +117,7 @@ export default function CampusMessagePage() {
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-16">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Campus Overview &amp; Message
             </p>
             <h1 className="text-white text-5xl md:text-7xl font-bold mb-5 tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -140,11 +140,11 @@ export default function CampusMessagePage() {
               
               {/* Overview text */}
               <div className="space-y-6">
-                <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
+                <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
                   Rural Serenity
                 </span>
                 <h2 
-                  className="text-3xl md:text-4xl font-extrabold text-[#001c45] uppercase tracking-wide leading-tight"
+                  className="text-3xl md:text-4xl font-extrabold text-primary uppercase tracking-wide leading-tight"
                   style={{ fontFamily: "var(--font-collegiate)" }}
                 >
                   Conducive Environment
@@ -155,7 +155,7 @@ export default function CampusMessagePage() {
               </div>
 
               {/* Showcase photo */}
-              <div className="relative w-full aspect-[16/10] rounded-[28px] overflow-hidden border border-[#001c45]/15 shadow-md group cursor-pointer bg-white p-2">
+              <div className="relative w-full aspect-[16/10] rounded-[28px] overflow-hidden border border-primary/15 shadow-md group cursor-pointer bg-white p-2">
                 <div className="relative w-full h-full rounded-[20px] overflow-hidden">
                   <Image
                     src="/images/campus/c2.jpg"
@@ -165,14 +165,14 @@ export default function CampusMessagePage() {
                     className="object-cover group-hover:scale-103 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#000e23]/30 to-transparent z-10" />
-                  <div className="absolute inset-4 border border-[#f6d12e]/20 rounded-xl pointer-events-none z-20 group-hover:border-[#f6d12e]/40 transition-colors duration-300" />
+                  <div className="absolute inset-4 border border-gold/20 rounded-xl pointer-events-none z-20 group-hover:border-gold/40 transition-colors duration-300" />
                 </div>
               </div>
 
               {/* Message to Parents/Guardians */}
               <div className="space-y-6 pt-6 border-t border-slate-100">
                 <h3 
-                  className="text-xl font-extrabold text-[#001c45] uppercase tracking-wide"
+                  className="text-xl font-extrabold text-primary uppercase tracking-wide"
                   style={{ fontFamily: "var(--font-collegiate)" }}
                 >
                   Message to Parents / Guardians
@@ -183,11 +183,11 @@ export default function CampusMessagePage() {
                     const Icon = item.icon;
                     return (
                       <div key={idx} className="flex items-start gap-4">
-                        <div className="p-2.5 rounded-xl border border-[#001c45]/10 bg-[#001c45]/5 text-[#001c45] mt-0.5 shrink-0">
+                        <div className="p-2.5 rounded-xl border border-primary/10 bg-primary/5 text-primary mt-0.5 shrink-0">
                           <Icon className="text-sm md:text-base" />
                         </div>
                         <div className="space-y-0.5">
-                          <h4 className="text-sm font-extrabold text-[#001c45] uppercase tracking-wide" style={{ fontFamily: "var(--font-collegiate)" }}>
+                          <h4 className="text-sm font-extrabold text-primary uppercase tracking-wide" style={{ fontFamily: "var(--font-collegiate)" }}>
                             {item.title}
                           </h4>
                           <p className="text-slate-600 text-xs md:text-sm leading-relaxed" style={{ fontFamily: "var(--font-sans)" }}>
@@ -206,7 +206,7 @@ export default function CampusMessagePage() {
             <div className="w-full lg:w-[55%] space-y-8">
               <div className="border-b border-slate-100 pb-4 mb-6">
                 <h3 
-                  className="text-2xl font-extrabold text-[#001c45] uppercase tracking-wide"
+                  className="text-2xl font-extrabold text-primary uppercase tracking-wide"
                   style={{ fontFamily: "var(--font-collegiate)" }}
                 >
                   Modern Amenities
@@ -223,7 +223,7 @@ export default function CampusMessagePage() {
                     >
                       <div className="flex items-center gap-4 shrink-0">
                         <span 
-                          className="text-3xl font-black text-[#001c45]/15 w-12"
+                          className="text-3xl font-black text-primary/15 w-12"
                           style={{ fontFamily: "var(--font-collegiate)" }}
                         >
                           0{idx + 1}
@@ -235,7 +235,7 @@ export default function CampusMessagePage() {
 
                       <div className="space-y-1 flex-grow">
                         <h4 
-                          className="text-lg font-extrabold text-[#001c45] uppercase tracking-wide"
+                          className="text-lg font-extrabold text-primary uppercase tracking-wide"
                           style={{ fontFamily: "var(--font-collegiate)" }}
                         >
                           {fac.title}

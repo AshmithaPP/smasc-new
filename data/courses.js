@@ -23,7 +23,7 @@ export const courses = [
     level: "UG",
     department: "English",
     shift: "Shift I",
-    href: "#",
+    href: "/ba-english-course-chennai",
   },
   {
     id: "bsc-physics",
@@ -50,7 +50,7 @@ export const courses = [
     level: "UG",
     department: "Visual Communication",
     shift: "Shift I",
-    href: "#",
+    href: "/bsc-viscom-course-chennai",
   },
   {
     id: "bsc-cs",
@@ -58,7 +58,7 @@ export const courses = [
     image: "/images/courses/bsc-cs.jpg",
     level: "UG",
     shift: "Shift I",
-    href: "#",
+    href: "/bsc-computer-science-course-chennai",
   },
   {
     id: "bca",
@@ -76,7 +76,7 @@ export const courses = [
     level: "UG",
     department: "Commerce (UG)",
     shift: "Shift I",
-    href: "#",
+    href: "/bcom-general-course-chennai",
   },
   {
     id: "bcom-af",
@@ -93,7 +93,7 @@ export const courses = [
     image: "/images/courses/bba.png",
     level: "UG",
     shift: "Shift I",
-    href: "#",
+    href: "/bba-course-chennai",
   },
   {
     id: "mcom-general-1",
@@ -120,7 +120,7 @@ export const courses = [
     level: "UG",
     department: "Commerce (UG)",
     shift: "Shift II",
-    href: "#",
+    href: "/bcom-general-course-chennai",
   },
   {
     id: "bcom-cs",
@@ -147,7 +147,7 @@ export const courses = [
     level: "UG",
     department: "BBA",
     shift: "Shift II",
-    href: "#",
+    href: "/bba-course-chennai",
   },
 ];
 

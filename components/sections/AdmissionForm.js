@@ -205,11 +205,11 @@ export default function AdmissionForm() {
         <div className="w-20 h-20 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center mx-auto border border-emerald-100 shadow-sm animate-bounce">
           <FaCheckCircle className="text-4xl" />
         </div>
-        <h2 className="text-3xl font-extrabold text-[#001c45]" style={{ fontFamily: "var(--font-collegiate)" }}>
+        <h2 className="text-3xl font-extrabold text-primary" style={{ fontFamily: "var(--font-collegiate)" }}>
           Application Submitted!
         </h2>
         <p className="text-slate-600 max-w-md mx-auto leading-relaxed" style={{ fontFamily: "var(--font-sans)" }}>
-          Thank you for applying. Your admission enquiry has been successfully logged. Please note your application date: <strong className="text-[#001c45]">{formData.dateOfApplication}</strong>. Our counselors will contact you shortly regarding documentation verification.
+          Thank you for applying. Your admission enquiry has been successfully logged. Please note your application date: <strong className="text-primary">{formData.dateOfApplication}</strong>. Our counselors will contact you shortly regarding documentation verification.
         </p>
         <button
           onClick={() => {
@@ -231,7 +231,7 @@ export default function AdmissionForm() {
             setFormSubmitted(false);
             setCurrentStep(1);
           }}
-          className="py-3 px-8 bg-[#001c45] hover:bg-[#f6d12e] text-[#f6d12e] hover:text-[#001c45] text-xs font-extrabold uppercase tracking-widest rounded-xl transition-all duration-300 shadow-md"
+          className="py-3 px-8 bg-primary hover:bg-gold text-gold hover:text-primary text-xs font-extrabold uppercase tracking-widest rounded-xl transition-all duration-300 shadow-md"
           style={{ fontFamily: "var(--font-ui)" }}
         >
           Submit Another Application
@@ -243,9 +243,9 @@ export default function AdmissionForm() {
   return (
     <div className="max-w-4xl mx-auto space-y-8">
       {/* progress indicators track */}
-      <div className="bg-[#001c45] text-white rounded-3xl p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-md border border-[#001c45]/20">
+      <div className="bg-primary text-white rounded-3xl p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-md border border-primary/20">
         <div className="space-y-1">
-          <p className="text-[#f6d12e] text-[10px] font-extrabold tracking-widest uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+          <p className="text-gold text-[10px] font-extrabold tracking-widest uppercase" style={{ fontFamily: "var(--font-ui)" }}>
             Step {currentStep} of 4
           </p>
           <h2 className="text-lg md:text-xl font-bold uppercase tracking-wide" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -260,11 +260,11 @@ export default function AdmissionForm() {
         <div className="flex items-center gap-3 w-full md:w-64">
           <div className="h-2 bg-white/10 rounded-full flex-grow overflow-hidden">
             <div 
-              className="h-full bg-[#f6d12e] transition-all duration-500 ease-out" 
+              className="h-full bg-gold transition-all duration-500 ease-out" 
               style={{ width: `${(currentStep / 4) * 100}%` }}
             />
           </div>
-          <span className="text-xs font-black text-[#f6d12e] tracking-wider">
+          <span className="text-xs font-black text-gold tracking-wider">
             {Math.round((currentStep / 4) * 100)}%
           </span>
         </div>
@@ -274,8 +274,8 @@ export default function AdmissionForm() {
       <form onSubmit={currentStep === 4 ? handleSubmit : handleNext} className="bg-white rounded-[32px] p-8 md:p-12 shadow-[0_4px_30px_rgba(0,28,69,0.02)] border border-slate-200/80 transition-all duration-300">
         
         {validationError && (
-          <div className="mb-8 p-4 bg-[#001c45]/5 border border-[#001c45]/15 text-[#001c45] rounded-xl text-xs md:text-sm font-semibold flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[#e0bc20] shrink-0" />
+          <div className="mb-8 p-4 bg-primary/5 border border-primary/15 text-primary rounded-xl text-xs md:text-sm font-semibold flex items-center gap-2">
+            <span className="w-2 h-2 rounded-full bg-gold-hover shrink-0" />
             <span>{validationError}</span>
           </div>
         )}
@@ -284,8 +284,8 @@ export default function AdmissionForm() {
         {currentStep === 1 && (
           <div className="space-y-8 animate-fade-in">
             <div className="flex items-center gap-3 border-b border-slate-100 pb-4">
-              <FaUser className="text-[#001c45]" />
-              <h3 className="text-base font-extrabold tracking-widest text-[#001c45] uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+              <FaUser className="text-primary" />
+              <h3 className="text-base font-extrabold tracking-widest text-primary uppercase" style={{ fontFamily: "var(--font-ui)" }}>
                 Student Particulars
               </h3>
             </div>
@@ -440,8 +440,8 @@ export default function AdmissionForm() {
         {currentStep === 2 && (
           <div className="space-y-8 animate-fade-in">
             <div className="flex items-center gap-3 border-b border-slate-100 pb-4">
-              <FaGraduationCap className="text-[#001c45]" />
-              <h3 className="text-base font-extrabold tracking-widest text-[#001c45] uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+              <FaGraduationCap className="text-primary" />
+              <h3 className="text-base font-extrabold tracking-widest text-primary uppercase" style={{ fontFamily: "var(--font-ui)" }}>
                 Prior Academic Details
               </h3>
             </div>
@@ -508,8 +508,8 @@ export default function AdmissionForm() {
         {currentStep === 3 && (
           <div className="space-y-8 animate-fade-in">
             <div className="flex items-center gap-3 border-b border-slate-100 pb-4">
-              <FaUsers className="text-[#001c45]" />
-              <h3 className="text-base font-extrabold tracking-widest text-[#001c45] uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+              <FaUsers className="text-primary" />
+              <h3 className="text-base font-extrabold tracking-widest text-primary uppercase" style={{ fontFamily: "var(--font-ui)" }}>
                 Program Selection &amp; Family Info
               </h3>
             </div>
@@ -619,8 +619,8 @@ export default function AdmissionForm() {
         {currentStep === 4 && (
           <div className="space-y-8 animate-fade-in">
             <div className="flex items-center gap-3 border-b border-slate-100 pb-4">
-              <FaFileInvoice className="text-[#001c45]" />
-              <h3 className="text-base font-extrabold tracking-widest text-[#001c45] uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+              <FaFileInvoice className="text-primary" />
+              <h3 className="text-base font-extrabold tracking-widest text-primary uppercase" style={{ fontFamily: "var(--font-ui)" }}>
                 Checklist &amp; Verification
               </h3>
             </div>
@@ -653,7 +653,7 @@ export default function AdmissionForm() {
                       type="checkbox"
                       checked={formData.documentsSubmitted[doc.key]}
                       onChange={() => handleDocCheckboxChange(doc.key)}
-                      className="mt-0.5 w-4.5 h-4.5 rounded border-slate-300 text-[#001c45] focus:ring-[#001c45]"
+                      className="mt-0.5 w-4.5 h-4.5 rounded border-slate-300 text-primary focus:ring-primary"
                     />
                     <span className="text-xs md:text-sm font-semibold text-slate-700 leading-normal select-none">
                       {doc.label}
@@ -675,10 +675,10 @@ export default function AdmissionForm() {
                     required
                     checked={formData.declarationAccepted}
                     onChange={() => handleCheckboxChange("declarationAccepted")}
-                    className="mt-1 w-4.5 h-4.5 rounded border-slate-300 text-[#001c45] focus:ring-[#001c45]"
+                    className="mt-1 w-4.5 h-4.5 rounded border-slate-300 text-primary focus:ring-primary"
                   />
                   <span className="text-xs md:text-sm font-semibold text-slate-700 leading-relaxed select-none">
-                    I declare that the above information is true and correct to the best of my knowledge and belief. <span className="text-[#e0bc20] font-bold">*</span>
+                    I declare that the above information is true and correct to the best of my knowledge and belief. <span className="text-gold-hover font-bold">*</span>
                   </span>
                 </label>
 
@@ -688,10 +688,10 @@ export default function AdmissionForm() {
                     required
                     checked={formData.termsAccepted}
                     onChange={() => handleCheckboxChange("termsAccepted")}
-                    className="mt-1 w-4.5 h-4.5 rounded border-slate-300 text-[#001c45] focus:ring-[#001c45]"
+                    className="mt-1 w-4.5 h-4.5 rounded border-slate-300 text-primary focus:ring-primary"
                   />
                   <span className="text-xs md:text-sm font-semibold text-slate-700 leading-relaxed select-none">
-                    I accept the Terms and Conditions. <span className="text-[#e0bc20] font-bold">*</span>
+                    I accept the Terms and Conditions. <span className="text-gold-hover font-bold">*</span>
                   </span>
                 </label>
               </div>
@@ -715,7 +715,7 @@ export default function AdmissionForm() {
             <button
               type="button"
               onClick={handleBack}
-              className="py-3.5 px-8 border-2 border-slate-200 hover:border-[#001c45] text-slate-600 hover:text-[#001c45] text-xs font-extrabold uppercase tracking-widest rounded-2xl transition-all duration-300"
+              className="py-3.5 px-8 border-2 border-slate-200 hover:border-primary text-slate-600 hover:text-primary text-xs font-extrabold uppercase tracking-widest rounded-2xl transition-all duration-300"
               style={{ fontFamily: "var(--font-ui)" }}
             >
               Back
@@ -726,7 +726,7 @@ export default function AdmissionForm() {
             {currentStep < 4 ? (
               <button
                 type="submit"
-                className="py-3.5 px-10 bg-[#001c45] hover:bg-[#f6d12e] text-[#f6d12e] hover:text-[#001c45] text-xs font-extrabold uppercase tracking-widest rounded-2xl shadow-md hover:shadow-lg transition-all duration-300"
+                className="py-3.5 px-10 bg-primary hover:bg-gold text-gold hover:text-primary text-xs font-extrabold uppercase tracking-widest rounded-2xl shadow-md hover:shadow-lg transition-all duration-300"
                 style={{ fontFamily: "var(--font-ui)" }}
               >
                 Next Step
@@ -734,7 +734,7 @@ export default function AdmissionForm() {
             ) : (
               <button
                 type="submit"
-                className="py-3.5 px-12 bg-[#f6d12e] hover:bg-[#001c45] text-[#001c45] hover:text-white text-xs font-extrabold uppercase tracking-widest rounded-2xl shadow-md hover:shadow-lg transition-all duration-300"
+                className="py-3.5 px-12 bg-gold hover:bg-primary text-primary hover:text-white text-xs font-extrabold uppercase tracking-widest rounded-2xl shadow-md hover:shadow-lg transition-all duration-300"
                 style={{ fontFamily: "var(--font-ui)" }}
               >
                 Submit Form
@@ -744,8 +744,8 @@ export default function AdmissionForm() {
         </div>
 
         {/* Confidentiality Notice */}
-        <p className="text-[10px] md:text-xs text-center text-[#001c45]/70 mt-8 leading-relaxed max-w-2xl mx-auto" style={{ fontFamily: "var(--font-sans)" }}>
-          <strong className="text-[#001c45] font-extrabold uppercase">Security Warning &amp; Policy:</strong> Do not submit confidential information such as credit card details, mobile and ATM PINs, OTPs, account passwords, etc. <span className="text-[#e0bc20] font-bold">Report Abuse</span>.
+        <p className="text-[10px] md:text-xs text-center text-primary/70 mt-8 leading-relaxed max-w-2xl mx-auto" style={{ fontFamily: "var(--font-sans)" }}>
+          <strong className="text-primary font-extrabold uppercase">Security Warning &amp; Policy:</strong> Do not submit confidential information such as credit card details, mobile and ATM PINs, OTPs, account passwords, etc. <span className="text-gold-hover font-bold">Report Abuse</span>.
         </p>
 
       </form>

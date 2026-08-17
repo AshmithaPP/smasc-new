@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { courses } from "@/data/courses";
 import { 
   FaBook, 
@@ -101,10 +102,10 @@ export default function CoursesList() {
       {/* ══ HEADER TITLE ROW ══ */}
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-10">
         <div>
-          <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
+          <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
             Programs Offered
           </span>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-[#001c45] tracking-tight mb-4" style={{ fontFamily: "var(--font-collegiate)" }}>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-primary tracking-tight mb-4" style={{ fontFamily: "var(--font-collegiate)" }}>
             OUR COURSES
           </h2>
           <p className="text-slate-500 max-w-xl text-sm md:text-base leading-relaxed">
@@ -113,7 +114,7 @@ export default function CoursesList() {
         </div>
 
         {/* Pill selector switch - Yellow container background, Corporate Blue active tab */}
-        <div className="bg-[#f6d12e] p-1.5 flex rounded-full w-fit flex-shrink-0 lg:ml-auto">
+        <div className="bg-gold p-1.5 flex rounded-full w-fit flex-shrink-0 lg:ml-auto">
           {["Shift I", "Shift II"].map((shift) => {
             const isActive = activeTab === shift;
             return (
@@ -122,8 +123,8 @@ export default function CoursesList() {
                 onClick={() => handleTabChange(shift)}
                 className={`px-7 py-2.5 rounded-full text-xs font-extrabold uppercase tracking-wider transition-all duration-300 ${
                   isActive
-                    ? "bg-[#001c45] text-white shadow-md scale-105"
-                    : "text-[#001c45] hover:opacity-80"
+                    ? "bg-primary text-white shadow-md scale-105"
+                    : "text-primary hover:opacity-80"
                 }`}
                 style={{ fontFamily: "var(--font-ui)" }}
               >
@@ -174,9 +175,10 @@ export default function CoursesList() {
         {filteredCourses.map((c) => {
           const Icon = getCourseIcon(c.id);
           return (
-            <div
+            <Link
               key={c.id}
-              className="group relative aspect-square rounded-[32px] overflow-hidden border border-slate-150 shadow-md bg-[#000e23] hover:shadow-xl hover:border-[#f6d12e]/45 transition-all duration-350 flex flex-col justify-end"
+              href={c.href === "#" ? "/department/courses-offered" : c.href}
+              className="group relative aspect-square rounded-[32px] overflow-hidden border border-slate-150 shadow-md bg-[#000e23] hover:shadow-xl hover:border-gold/45 transition-all duration-350 flex flex-col justify-end cursor-pointer"
             >
 
 
@@ -200,7 +202,7 @@ export default function CoursesList() {
               {/* Card Footer Details */}
               <div className="p-6 relative z-20 w-full pr-16">
                 <h3 
-                  className="text-white text-base md:text-lg font-bold tracking-tight leading-snug group-hover:text-[#f6d12e] transition-colors duration-200"
+                  className="text-white text-base md:text-lg font-bold tracking-tight leading-snug group-hover:text-gold transition-colors duration-200"
                   style={{ fontFamily: "var(--font-collegiate)" }}
                 >
                   {c.title}
@@ -208,10 +210,10 @@ export default function CoursesList() {
               </div>
 
               {/* Yellow Corner Action Link */}
-              <div className="absolute bottom-5 right-5 w-6 h-6 bg-[#f6d12e] text-[#001c45] rounded-full flex items-center justify-center z-20 shadow-md group-hover:scale-110 group-hover:bg-white transition-all duration-300">
+              <div className="absolute bottom-5 right-5 w-6 h-6 bg-gold text-primary rounded-full flex items-center justify-center z-20 shadow-md group-hover:scale-110 group-hover:bg-white transition-all duration-300">
                 <FaArrowUp className="transform rotate-45 text-[10px] font-black" />
               </div>
-            </div>
+            </Link>
           );
         })}
       </div>

@@ -41,7 +41,7 @@ export default function WordReveal({ text, className = "", delayStep = 25 }) {
         let marginStyle = "0.28em";
 
         if (isQuote) {
-          quoteStyles = "text-[#f6d12e] font-serif font-extrabold";
+          quoteStyles = "text-gold font-serif font-extrabold";
           marginStyle = word === "“" ? "0.12em" : "0.28em";
         }
 

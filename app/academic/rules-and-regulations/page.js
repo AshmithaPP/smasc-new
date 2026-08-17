@@ -22,7 +22,7 @@ export const metadata = {
 };
 
 const generalRules = [
-  { text: "Right of admission reserved", icon: FaUserLock, color: "text-[#001c45] bg-[#001c45]/5" },
+  { text: "Right of admission reserved", icon: FaUserLock, color: "text-primary bg-primary/5" },
   { text: "Fee structure subject to change", icon: FaMoneyCheckAlt, color: "text-amber-600 bg-amber-50" },
   { text: "Admission approval subject to University of Madras approval", icon: FaUniversity, color: "text-blue-600 bg-blue-50" },
   { text: "Union or association activities prohibited", icon: FaBan, color: "text-rose-600 bg-rose-50" },
@@ -34,7 +34,7 @@ const generalRules = [
 const collegeRules = [
   { title: "College Timing", text: "8:30 AM to 1:20 PM", icon: FaClock, color: "text-indigo-600 bg-indigo-50" },
   { title: "Dress Code", text: "Decent and formal dress code expected inside campus", icon: FaUserTie, color: "text-emerald-600 bg-emerald-50" },
-  { title: "Identity Cards", text: "ID cards must be worn visibly at all times in college premises", icon: FaIdCard, color: "text-[#001c45] bg-[#001c45]/5" },
+  { title: "Identity Cards", text: "ID cards must be worn visibly at all times in college premises", icon: FaIdCard, color: "text-primary bg-primary/5" },
   { title: "Student Counseling", text: "Dedicated staff members in charge of student counseling and support", icon: FaUserFriends, color: "text-violet-600 bg-violet-50" },
   { title: "Ragging Policy", text: "Strictly prohibited inside and outside the college campus", icon: FaExclamationTriangle, color: "text-red-600 bg-red-50" },
 ];
@@ -69,7 +69,7 @@ export default function RulesPage() {
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-10">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Regulations
             </p>
             <h1 className="text-white text-4xl md:text-6xl font-bold mb-4 tracking-tight" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -92,8 +92,8 @@ export default function RulesPage() {
             <div className="bg-white border border-slate-200 rounded-[28px] p-6 md:p-8 shadow-[0_4px_25px_rgba(0,28,69,0.02)]">
               {/* Header */}
               <div className="flex items-center gap-3 mb-8 pb-4 border-b border-slate-100">
-                <span className="w-1.5 h-6 bg-[#f6d12e] rounded-full shrink-0" />
-                <h2 className="text-lg font-extrabold text-[#001c45] uppercase tracking-wider" style={{ fontFamily: "var(--font-ui)" }}>
+                <span className="w-1.5 h-6 bg-gold rounded-full shrink-0" />
+                <h2 className="text-lg font-extrabold text-primary uppercase tracking-wider" style={{ fontFamily: "var(--font-ui)" }}>
                   General Rules & Regulations
                 </h2>
               </div>
@@ -120,8 +120,8 @@ export default function RulesPage() {
             <div className="bg-white border border-slate-200 rounded-[28px] p-6 md:p-8 shadow-[0_4px_25px_rgba(0,28,69,0.02)]">
               {/* Header */}
               <div className="flex items-center gap-3 mb-8 pb-4 border-b border-slate-100">
-                <span className="w-1.5 h-6 bg-[#f6d12e] rounded-full shrink-0" />
-                <h2 className="text-lg font-extrabold text-[#001c45] uppercase tracking-wider" style={{ fontFamily: "var(--font-ui)" }}>
+                <span className="w-1.5 h-6 bg-gold rounded-full shrink-0" />
+                <h2 className="text-lg font-extrabold text-primary uppercase tracking-wider" style={{ fontFamily: "var(--font-ui)" }}>
                   College Rules & Regulations
                 </h2>
               </div>
@@ -136,7 +136,7 @@ export default function RulesPage() {
                         {Icon && <Icon style={{ fontSize: "14px" }} />}
                       </div>
                       <div>
-                        <h4 className="text-[#001c45] text-sm font-bold" style={{ fontFamily: "var(--font-ui)" }}>
+                        <h4 className="text-primary text-sm font-bold" style={{ fontFamily: "var(--font-ui)" }}>
                           {rule.title}
                         </h4>
                         <p className="text-slate-600 text-xs mt-0.5 leading-relaxed">

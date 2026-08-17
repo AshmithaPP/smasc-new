@@ -90,7 +90,7 @@ export default function SalientFeaturesPage() {
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-16">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Key Highlights
             </p>
             <h1 className="text-white text-5xl md:text-7xl font-bold mb-5 tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -110,17 +110,17 @@ export default function SalientFeaturesPage() {
             
             {/* Left Side: Program Content */}
             <div className="flex-1 space-y-6">
-              <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
+              <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
                 At a Glance
               </span>
               <h2 
-                className="text-3xl md:text-4xl font-extrabold text-[#001c45] uppercase tracking-wide leading-tight"
+                className="text-3xl md:text-4xl font-extrabold text-primary uppercase tracking-wide leading-tight"
                 style={{ fontFamily: "var(--font-collegiate)" }}
               >
                 Distinguished Assets of SMASC
               </h2>
               
-              <div className="bg-slate-50 border-l-4 border-[#f6d12e] p-6 rounded-r-[24px] shadow-[0_4px_25px_rgba(0,28,69,0.01)]">
+              <div className="bg-slate-50 border-l-4 border-gold p-6 rounded-r-[24px] shadow-[0_4px_25px_rgba(0,28,69,0.01)]">
                 <p className="text-slate-700 text-sm md:text-base leading-relaxed font-semibold italic font-sans">
                   We integrate well-ventilated learning blocks, highly qualified subject curators, modern laboratories, and safe logistics channels to deliver a rich college experience.
                 </p>
@@ -133,7 +133,7 @@ export default function SalientFeaturesPage() {
 
             {/* Right Side: Photo Showcase Card */}
             <div className="w-full lg:w-[46%] shrink-0">
-              <div className="relative w-full aspect-[4/3] rounded-[36px] overflow-hidden border border-[#001c45]/15 shadow-[0_15px_45px_rgba(0,28,69,0.08)] group cursor-pointer bg-white p-3">
+              <div className="relative w-full aspect-[4/3] rounded-[36px] overflow-hidden border border-primary/15 shadow-[0_15px_45px_rgba(0,28,69,0.08)] group cursor-pointer bg-white p-3">
                 <div className="relative w-full h-full rounded-[28px] overflow-hidden">
                   <Image
                     src="/images/campus/c4.jpg"
@@ -143,7 +143,7 @@ export default function SalientFeaturesPage() {
                     className="object-cover group-hover:scale-103 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#000e23]/30 to-transparent z-10" />
-                  <div className="absolute inset-4 border border-[#f6d12e]/20 rounded-2xl pointer-events-none z-20 group-hover:border-[#f6d12e]/40 transition-colors duration-300" />
+                  <div className="absolute inset-4 border border-gold/20 rounded-2xl pointer-events-none z-20 group-hover:border-gold/40 transition-colors duration-300" />
                 </div>
               </div>
             </div>
@@ -156,10 +156,10 @@ export default function SalientFeaturesPage() {
       <section className="py-24 bg-slate-50/50 border-t border-slate-200/60">
         <div className="max-w-[1200px] mx-auto px-6">
           <div className="text-center max-w-xl mx-auto mb-20">
-            <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
+            <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
               Core Features
             </span>
-            <h2 className="text-3xl font-extrabold text-[#001c45] tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
+            <h2 className="text-3xl font-extrabold text-primary tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
               Facilities &amp; Offerings
             </h2>
             <p className="text-slate-500 text-sm md:text-base leading-relaxed mt-2" style={{ fontFamily: "var(--font-sans)" }}>
@@ -179,7 +179,7 @@ export default function SalientFeaturesPage() {
                       <GroupIcon className="text-2xl" />
                     </div>
                     <h3 
-                      className="text-2xl font-black text-[#001c45] uppercase tracking-wide"
+                      className="text-2xl font-black text-primary uppercase tracking-wide"
                       style={{ fontFamily: "var(--font-collegiate)" }}
                     >
                       {group.title}
@@ -191,12 +191,12 @@ export default function SalientFeaturesPage() {
                     {group.items.map((item, itemIdx) => (
                       <div key={itemIdx} className="flex items-start gap-4">
                         {/* Gold Check Bullet */}
-                        <div className="p-1.5 rounded-full bg-[#f6d12e]/10 border border-[#f6d12e]/30 text-[#e0bc20] mt-1 shrink-0">
+                        <div className="p-1.5 rounded-full bg-gold/10 border border-gold/30 text-gold-hover mt-1 shrink-0">
                           <FaCheck className="text-[10px]" />
                         </div>
                         <div className="space-y-1">
                           <h4 
-                            className="text-base font-extrabold text-[#001c45] uppercase tracking-wide"
+                            className="text-base font-extrabold text-primary uppercase tracking-wide"
                             style={{ fontFamily: "var(--font-collegiate)" }}
                           >
                             {item.name}

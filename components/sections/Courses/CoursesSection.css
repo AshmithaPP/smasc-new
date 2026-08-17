@@ -29,7 +29,7 @@
   font-weight: 800;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--color-maroon-800);
+  color: var(--color-navy-dark);
   background-color: var(--color-eyebrow-bg);
   padding: 7px 16px;
   border-radius: var(--radius-r-pill);
@@ -49,7 +49,7 @@
   font-size: clamp(24px, 3.6vw, 38px);
   font-family: var(--font-serif);
   font-weight: 700;
-  color: var(--color-maroon-950);
+  color: var(--color-primary);
   margin-top: 14px;
 }
 
@@ -89,11 +89,11 @@
 }
 
 .courses-tab-btn:hover {
-  color: var(--color-maroon-950);
+  color: var(--color-primary);
 }
 
 .courses-tab-btn.active {
-  background-color: var(--color-maroon-950);
+  background-color: var(--color-primary);
   color: var(--color-white);
   box-shadow: var(--shadow-sm);
 }
@@ -187,7 +187,7 @@
   height: 38px;
   border-radius: 50%;
   background-color: var(--color-gold);
-  color: var(--color-maroon-950);
+  color: var(--color-primary);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -234,7 +234,7 @@
   font-family: var(--font-ui);
   font-size: 12.5px;
   font-weight: 700;
-  color: var(--color-maroon-800);
+  color: var(--color-navy-dark);
   background-color: var(--color-eyebrow-bg);
   border: 1px solid var(--color-eyebrow-border);
   padding: 8px 16px;

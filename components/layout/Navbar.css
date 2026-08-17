@@ -472,7 +472,7 @@
 }
 
 .main-nav-link:hover {
-  color: #003A54;
+  color: var(--color-navy-dark);
   transform: translateY(-2px);
 }
 

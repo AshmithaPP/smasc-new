@@ -37,7 +37,7 @@ export default function CoursesOfferedPage() {
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-16">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Academic Programs
             </p>
             <h1 className="text-white text-5xl md:text-7xl font-bold mb-5 tracking-tight" style={{ fontFamily: "var(--font-collegiate)" }}>

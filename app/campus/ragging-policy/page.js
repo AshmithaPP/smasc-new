@@ -59,7 +59,7 @@ export default function RaggingPolicyPage() {
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-16">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Regulatory Policy
             </p>
             <h1 className="text-white text-5xl md:text-7xl font-bold mb-5 tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -80,17 +80,17 @@ export default function RaggingPolicyPage() {
             {/* Left Side: Overview & Image */}
             <div className="w-full lg:w-[45%] space-y-8 lg:sticky lg:top-28">
               <div className="space-y-6">
-                <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
+                <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
                   Strict Enforcements
                 </span>
                 <h2 
-                  className="text-3xl md:text-4xl font-extrabold text-[#001c45] uppercase tracking-wide leading-tight"
+                  className="text-3xl md:text-4xl font-extrabold text-primary uppercase tracking-wide leading-tight"
                   style={{ fontFamily: "var(--font-collegiate)" }}
                 >
                   Zero Tolerance Directive
                 </h2>
                 
-                <div className="bg-slate-50 border-l-4 border-[#f6d12e] p-6 rounded-r-[24px] shadow-[0_4px_25px_rgba(0,28,69,0.01)]">
+                <div className="bg-slate-50 border-l-4 border-gold p-6 rounded-r-[24px] shadow-[0_4px_25px_rgba(0,28,69,0.01)]">
                   <p className="text-slate-700 text-sm md:text-base leading-relaxed font-semibold italic font-sans">
                     The Government of Tamil Nadu has imposed a strict ban on ragging in educational institutions. Any individual found engaging in ragging will face severe consequences.
                   </p>
@@ -102,7 +102,7 @@ export default function RaggingPolicyPage() {
               </div>
 
               {/* Safety Showcase Photo Card */}
-              <div className="relative w-full aspect-[16/10] rounded-[28px] overflow-hidden border border-[#001c45]/15 shadow-md group cursor-pointer bg-white p-2">
+              <div className="relative w-full aspect-[16/10] rounded-[28px] overflow-hidden border border-primary/15 shadow-md group cursor-pointer bg-white p-2">
                 <div className="relative w-full h-full rounded-[20px] overflow-hidden">
                   <Image
                     src="/images/campus/c3.jpg"
@@ -112,15 +112,15 @@ export default function RaggingPolicyPage() {
                     className="object-cover group-hover:scale-103 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#000e23]/30 to-transparent z-10" />
-                  <div className="absolute inset-4 border border-[#f6d12e]/20 rounded-xl pointer-events-none z-20 group-hover:border-[#f6d12e]/40 transition-colors duration-300" />
+                  <div className="absolute inset-4 border border-gold/20 rounded-xl pointer-events-none z-20 group-hover:border-gold/40 transition-colors duration-300" />
                 </div>
               </div>
 
               {/* Bottom Statement Banner */}
-              <div className="p-6 bg-[#001c45] text-white rounded-3xl border border-[#001c45]/20 flex items-start gap-4 shadow-md">
-                <FaExclamationTriangle className="text-[#f6d12e] text-xl shrink-0 mt-0.5" />
+              <div className="p-6 bg-primary text-white rounded-3xl border border-primary/20 flex items-start gap-4 shadow-md">
+                <FaExclamationTriangle className="text-gold text-xl shrink-0 mt-0.5" />
                 <div className="space-y-1">
-                  <h4 className="text-xs font-extrabold tracking-widest text-[#f6d12e] uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+                  <h4 className="text-xs font-extrabold tracking-widest text-gold uppercase" style={{ fontFamily: "var(--font-ui)" }}>
                     Commitment to Safety
                   </h4>
                   <p className="text-white/80 text-xs leading-relaxed font-sans">
@@ -134,7 +134,7 @@ export default function RaggingPolicyPage() {
             <div className="w-full lg:w-[55%] space-y-12">
               <div className="border-b border-slate-100 pb-4 mb-6">
                 <h3 
-                  className="text-2xl font-extrabold text-[#001c45] uppercase tracking-wide"
+                  className="text-2xl font-extrabold text-primary uppercase tracking-wide"
                   style={{ fontFamily: "var(--font-collegiate)" }}
                 >
                   Severe Penal Codes
@@ -151,7 +151,7 @@ export default function RaggingPolicyPage() {
                     >
                       <div className="flex items-center gap-4 shrink-0">
                         <span 
-                          className="text-3xl md:text-4xl font-black text-[#001c45]/15 w-12"
+                          className="text-3xl md:text-4xl font-black text-primary/15 w-12"
                           style={{ fontFamily: "var(--font-collegiate)" }}
                         >
                           0{idx + 1}
@@ -163,7 +163,7 @@ export default function RaggingPolicyPage() {
 
                       <div className="space-y-1 flex-grow">
                         <h4 
-                          className="text-lg md:text-xl font-extrabold text-[#001c45] uppercase tracking-wide"
+                          className="text-lg md:text-xl font-extrabold text-primary uppercase tracking-wide"
                           style={{ fontFamily: "var(--font-collegiate)" }}
                         >
                           {clause.title}

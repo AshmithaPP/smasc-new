@@ -14,19 +14,19 @@ export default function CareerGuidancePage() {
       title: "Counseling Sessions",
       desc: "One-on-one personal guidance counseling sessions with professional mentors to map academic credentials to matching career pathways.",
       icon: FaUserCheck,
-      color: "from-blue-50 to-indigo-50/20 text-blue-700 border-blue-100/50 group-hover:bg-[#001c45] group-hover:text-[#f6d12e] group-hover:border-transparent",
+      color: "from-blue-50 to-indigo-50/20 text-blue-700 border-blue-100/50 group-hover:bg-primary group-hover:text-gold group-hover:border-transparent",
     },
     {
       title: "Academic Workshops",
       desc: "Regular workshops, seminars, and training modules focusing on soft skills development, public speaking, and aptitude test drills.",
       icon: FaChalkboardTeacher,
-      color: "from-amber-50 to-orange-50/20 text-amber-700 border-amber-100/50 group-hover:bg-[#001c45] group-hover:text-[#f6d12e] group-hover:border-transparent",
+      color: "from-amber-50 to-orange-50/20 text-amber-700 border-amber-100/50 group-hover:bg-primary group-hover:text-gold group-hover:border-transparent",
     },
     {
       title: "Informational Resources",
       desc: "Access to university study guides, professional exam catalogs, scholarship directories, and entrepreneurship development logs.",
       icon: FaBookOpen,
-      color: "from-emerald-50 to-teal-50/20 text-emerald-700 border-emerald-100/50 group-hover:bg-[#001c45] group-hover:text-[#f6d12e] group-hover:border-transparent",
+      color: "from-emerald-50 to-teal-50/20 text-emerald-700 border-emerald-100/50 group-hover:bg-primary group-hover:text-gold group-hover:border-transparent",
     },
   ];
 
@@ -59,7 +59,7 @@ export default function CareerGuidancePage() {
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-10">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Student Roadmap Support
             </p>
             <h1 className="text-white text-4xl md:text-6xl font-bold mb-4 tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -79,18 +79,18 @@ export default function CareerGuidancePage() {
             
             {/* Left Side: Program Content */}
             <div className="flex-1 space-y-6">
-              <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
+              <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
                 Guidance Program
               </span>
               <h2 
-                className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-[#001c45] uppercase tracking-wide leading-tight"
+                className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-primary uppercase tracking-wide leading-tight"
                 style={{ fontFamily: "var(--font-collegiate)" }}
               >
                 Comprehensive Career Guidance Programme
               </h2>
               
               {/* Premium Quote-style main text container */}
-              <div className="bg-slate-50 border-l-4 border-[#f6d12e] p-6 rounded-r-[24px] shadow-[0_4px_25px_rgba(0,28,69,0.01)]">
+              <div className="bg-slate-50 border-l-4 border-gold p-6 rounded-r-[24px] shadow-[0_4px_25px_rgba(0,28,69,0.01)]">
                 <p className="text-slate-700 text-sm md:text-base leading-relaxed font-semibold italic">
                   The college offers a comprehensive Career Guidance Programme to assist students in planning their higher studies and exploring various career opportunities. This program includes counseling sessions, workshops, and informational resources to help students make informed decisions about their academic and professional futures.
                 </p>
@@ -103,7 +103,7 @@ export default function CareerGuidancePage() {
 
             {/* Right Side: Showcase Photo Card (using c2.png) */}
             <div className="w-full lg:w-[46%] shrink-0">
-              <div className="relative w-full aspect-[4/3] rounded-[36px] overflow-hidden border border-[#001c45]/15 shadow-[0_15px_45px_rgba(0,28,69,0.08)] group cursor-pointer bg-white p-3">
+              <div className="relative w-full aspect-[4/3] rounded-[36px] overflow-hidden border border-primary/15 shadow-[0_15px_45px_rgba(0,28,69,0.08)] group cursor-pointer bg-white p-3">
                 <div className="relative w-full h-full rounded-[28px] overflow-hidden">
                   <Image
                     src="/images/careers/c2.png"
@@ -114,7 +114,7 @@ export default function CareerGuidancePage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#000e23]/30 to-transparent z-10" />
                   {/* Gold inner border frame */}
-                  <div className="absolute inset-4 border border-[#f6d12e]/20 rounded-2xl pointer-events-none z-20 group-hover:border-[#f6d12e]/40 transition-colors duration-300" />
+                  <div className="absolute inset-4 border border-gold/20 rounded-2xl pointer-events-none z-20 group-hover:border-gold/40 transition-colors duration-300" />
                 </div>
               </div>
             </div>
@@ -127,10 +127,10 @@ export default function CareerGuidancePage() {
       <section className="py-16 md:py-24 bg-slate-50/50 border-t border-slate-200/60">
         <div className="max-w-[1200px] mx-auto px-6">
           <div className="text-center max-w-xl mx-auto mb-16">
-            <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
+            <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
               Core Features
             </span>
-            <h2 className="text-3xl font-extrabold text-[#001c45] tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
+            <h2 className="text-3xl font-extrabold text-primary tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
               How We Guide You
             </h2>
             <p className="text-slate-500 text-sm md:text-base leading-relaxed mt-2">
@@ -145,7 +145,7 @@ export default function CareerGuidancePage() {
               return (
                 <div
                   key={idx}
-                  className="bg-white border border-slate-200/80 rounded-[32px] p-8 shadow-[0_4px_25px_rgba(0,28,69,0.01)] hover:shadow-[0_15px_35px_rgba(0,28,69,0.07)] hover:border-[#001c45]/20 hover:-translate-y-1.5 transition-all duration-350 flex flex-col gap-5 group"
+                  className="bg-white border border-slate-200/80 rounded-[32px] p-8 shadow-[0_4px_25px_rgba(0,28,69,0.01)] hover:shadow-[0_15px_35px_rgba(0,28,69,0.07)] hover:border-primary/20 hover:-translate-y-1.5 transition-all duration-350 flex flex-col gap-5 group"
                 >
                   {/* Icon container */}
                   <div className={`w-max p-4.5 rounded-2xl border transition-all duration-300 ${feat.color} shadow-sm`}>
@@ -155,7 +155,7 @@ export default function CareerGuidancePage() {
                   {/* Text details */}
                   <div className="space-y-2">
                     <h3 
-                      className="text-lg md:text-xl font-extrabold text-[#001c45] uppercase tracking-wide group-hover:text-[#f6d12e] transition-colors duration-300"
+                      className="text-lg md:text-xl font-extrabold text-primary uppercase tracking-wide group-hover:text-gold transition-colors duration-300"
                       style={{ fontFamily: "var(--font-collegiate)" }}
                     >
                       {feat.title}

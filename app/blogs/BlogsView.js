@@ -53,8 +53,8 @@ export default function BlogsView({ blogs }) {
               }}
               className={`px-5 py-2.5 rounded-full text-xs font-extrabold uppercase tracking-wider border transition-all duration-300 ${
                 activeCategory === cat
-                  ? "bg-[#001c45] text-[#f6d12e] border-[#f6d12e] shadow-md shadow-[#001c45]/15 scale-[1.03]"
-                  : "bg-white text-[#001c45] border-[#001c45]/20 hover:bg-[#001c45]/5 hover:border-[#001c45]/45"
+                  ? "bg-primary text-gold border-gold shadow-md shadow-primary/15 scale-[1.03]"
+                  : "bg-white text-primary border-primary/20 hover:bg-primary/5 hover:border-primary/45"
               }`}
               style={{ fontFamily: "var(--font-ui)" }}
             >
@@ -73,7 +73,7 @@ export default function BlogsView({ blogs }) {
               setSearchQuery(e.target.value);
               setCurrentPage(1);
             }}
-            className="w-full bg-slate-50 border border-slate-200 rounded-full py-2.5 pl-11 pr-5 text-sm outline-none focus:border-[#001c45] focus:bg-white transition-all duration-300"
+            className="w-full bg-slate-50 border border-slate-200 rounded-full py-2.5 pl-11 pr-5 text-sm outline-none focus:border-primary focus:bg-white transition-all duration-300"
           />
           <FaSearch className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm" />
         </div>
@@ -86,7 +86,7 @@ export default function BlogsView({ blogs }) {
           {currentBlogs.map((blog) => (
             <article 
               key={blog.id}
-              className="bg-white border border-slate-200/80 rounded-[32px] overflow-hidden shadow-[0_4px_25px_rgba(0,28,69,0.02)] hover:shadow-[0_15px_35px_rgba(0,28,69,0.06)] hover:border-[#001c45]/15 transition-all duration-350 flex flex-col lg:flex-row group"
+              className="bg-white border border-slate-200/80 rounded-[32px] overflow-hidden shadow-[0_4px_25px_rgba(0,28,69,0.02)] hover:shadow-[0_15px_35px_rgba(0,28,69,0.06)] hover:border-primary/15 transition-all duration-350 flex flex-col lg:flex-row group"
             >
               {/* Card Image Cover */}
               <div className="relative w-full lg:w-[40%] aspect-[16/10] lg:aspect-auto min-h-[220px] overflow-hidden">
@@ -99,7 +99,7 @@ export default function BlogsView({ blogs }) {
                 />
                 
                 {/* Float Category Tag */}
-                <div className="absolute top-5 left-5 bg-[#001c45]/90 border border-slate-700/30 text-[#f6d12e] text-[10px] font-extrabold tracking-widest uppercase px-3.5 py-1.5 rounded-full z-20 shadow-md">
+                <div className="absolute top-5 left-5 bg-primary/90 border border-slate-700/30 text-gold text-[10px] font-extrabold tracking-widest uppercase px-3.5 py-1.5 rounded-full z-20 shadow-md">
                   {blog.category}
                 </div>
               </div>
@@ -120,7 +120,7 @@ export default function BlogsView({ blogs }) {
 
                   {/* Title */}
                   <h3 
-                    className="text-xl md:text-2xl font-extrabold text-[#001c45] mb-3 uppercase tracking-wide leading-tight group-hover:text-[#f6d12e] transition-colors duration-300"
+                    className="text-xl md:text-2xl font-extrabold text-primary mb-3 uppercase tracking-wide leading-tight group-hover:text-gold transition-colors duration-300"
                     style={{ fontFamily: "var(--font-collegiate)" }}
                   >
                     {blog.title}
@@ -136,7 +136,7 @@ export default function BlogsView({ blogs }) {
                 <div>
                   <button
                     onClick={() => setSelectedBlog(blog)}
-                    className="inline-flex items-center justify-center bg-[#f6d12e] text-[#001c45] font-extrabold text-xs uppercase tracking-widest px-6 py-3 rounded-full hover:bg-[#001c45] hover:text-white hover:shadow-lg transition-all duration-300"
+                    className="inline-flex items-center justify-center bg-gold text-primary font-extrabold text-xs uppercase tracking-widest px-6 py-3 rounded-full hover:bg-primary hover:text-white hover:shadow-lg transition-all duration-300"
                     style={{ fontFamily: "var(--font-ui)" }}
                   >
                     Click Here
@@ -160,7 +160,7 @@ export default function BlogsView({ blogs }) {
           <button
             onClick={() => handlePageChange(currentPage - 1)}
             disabled={currentPage === 1}
-            className="px-4 py-2 rounded-full border border-[#001c45]/20 text-xs font-extrabold uppercase tracking-wider bg-white text-[#001c45] hover:bg-[#001c45]/5 disabled:opacity-40 disabled:pointer-events-none transition-all duration-300"
+            className="px-4 py-2 rounded-full border border-primary/20 text-xs font-extrabold uppercase tracking-wider bg-white text-primary hover:bg-primary/5 disabled:opacity-40 disabled:pointer-events-none transition-all duration-300"
             style={{ fontFamily: "var(--font-ui)" }}
           >
             Previous
@@ -173,8 +173,8 @@ export default function BlogsView({ blogs }) {
               onClick={() => handlePageChange(idx + 1)}
               className={`w-9 h-9 rounded-full text-xs font-extrabold flex items-center justify-center transition-all duration-300 ${
                 currentPage === idx + 1
-                  ? "bg-[#001c45] text-[#f6d12e] border border-[#f6d12e]/40 shadow-md shadow-[#001c45]/15"
-                  : "bg-white border border-[#001c45]/20 text-[#001c45] hover:bg-[#001c45]/5"
+                  ? "bg-primary text-gold border border-gold/40 shadow-md shadow-primary/15"
+                  : "bg-white border border-primary/20 text-primary hover:bg-primary/5"
               }`}
             >
               {idx + 1}
@@ -185,7 +185,7 @@ export default function BlogsView({ blogs }) {
           <button
             onClick={() => handlePageChange(currentPage + 1)}
             disabled={currentPage === totalPages}
-            className="px-4 py-2 rounded-full border border-[#001c45]/20 text-xs font-extrabold uppercase tracking-wider bg-white text-[#001c45] hover:bg-[#001c45]/5 disabled:opacity-40 disabled:pointer-events-none transition-all duration-300"
+            className="px-4 py-2 rounded-full border border-primary/20 text-xs font-extrabold uppercase tracking-wider bg-white text-primary hover:bg-primary/5 disabled:opacity-40 disabled:pointer-events-none transition-all duration-300"
             style={{ fontFamily: "var(--font-ui)" }}
           >
             Next
@@ -216,7 +216,7 @@ export default function BlogsView({ blogs }) {
               {/* Close Button overlay */}
               <button
                 onClick={() => setSelectedBlog(null)}
-                className="absolute top-5 right-5 w-10 h-10 bg-black/40 hover:bg-[#f6d12e] text-white hover:text-[#001c45] rounded-full flex items-center justify-center backdrop-blur-sm transition-colors duration-300"
+                className="absolute top-5 right-5 w-10 h-10 bg-black/40 hover:bg-gold text-white hover:text-primary rounded-full flex items-center justify-center backdrop-blur-sm transition-colors duration-300"
               >
                 <FaTimes className="text-sm" />
               </button>
@@ -227,7 +227,7 @@ export default function BlogsView({ blogs }) {
               
               {/* Meta */}
               <div className="flex items-center gap-3">
-                <span className="bg-[#001c45]/5 text-[#001c45] border border-[#001c45]/15 text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-full">
+                <span className="bg-primary/5 text-primary border border-primary/15 text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-full">
                   {selectedBlog.category}
                 </span>
                 <span className="text-slate-400 text-xs font-bold">{selectedBlog.date}</span>
@@ -235,14 +235,14 @@ export default function BlogsView({ blogs }) {
 
               {/* Title */}
               <h2 
-                className="text-2xl md:text-3xl font-extrabold text-[#001c45] leading-snug uppercase tracking-wide"
+                className="text-2xl md:text-3xl font-extrabold text-primary leading-snug uppercase tracking-wide"
                 style={{ fontFamily: "var(--font-collegiate)" }}
               >
                 {selectedBlog.title}
               </h2>
 
               {/* Excerpt Divider */}
-              <p className="text-slate-800 text-sm md:text-base font-semibold border-l-4 border-[#f6d12e] pl-4 italic">
+              <p className="text-slate-800 text-sm md:text-base font-semibold border-l-4 border-gold pl-4 italic">
                 {selectedBlog.excerpt}
               </p>
 
@@ -265,7 +265,7 @@ export default function BlogsView({ blogs }) {
             <div className="p-6 border-t border-slate-100 flex justify-end gap-3 shrink-0 bg-slate-50/50">
               <button
                 onClick={() => setSelectedBlog(null)}
-                className="px-6 py-2.5 bg-[#001c45] hover:bg-[#001c45]/90 text-[#f6d12e] border border-[#f6d12e]/30 text-xs font-extrabold uppercase tracking-wider rounded-full transition-all duration-300"
+                className="px-6 py-2.5 bg-primary hover:bg-primary/90 text-gold border border-gold/30 text-xs font-extrabold uppercase tracking-wider rounded-full transition-all duration-300"
                 style={{ fontFamily: "var(--font-ui)" }}
               >
                 Close Reader

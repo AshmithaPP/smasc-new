@@ -43,7 +43,7 @@ export default function AboutCollegePage() {
             ]} />
           </div>
           <div className="w-full pb-16">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Sri Muthukumaran Arts and Science College · Est. 2001
             </p>
             <h1 className={`text-white text-5xl md:text-7xl font-bold mb-5 tracking-tight ${styles.collegiateText}`}>
@@ -54,17 +54,17 @@ export default function AboutCollegePage() {
             </p>
             <div className="flex items-center flex-wrap bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl py-5 px-0 w-fit">
               <div className="text-center px-8">
-                <strong className={`block text-[#f6d12e] text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>2001</strong>
+                <strong className={`block text-gold text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>2001</strong>
                 <span className="block text-white/60 text-[10px] font-bold tracking-widest mt-1 uppercase" style={{ fontFamily: "var(--font-ui)" }}>Established</span>
               </div>
               <div className="w-[1px] h-10 bg-white/20 hidden md:block" />
               <div className="text-center px-8">
-                <strong className={`block text-[#f6d12e] text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>Madras</strong>
+                <strong className={`block text-gold text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>Madras</strong>
                 <span className="block text-white/60 text-[10px] font-bold tracking-widest mt-1 uppercase" style={{ fontFamily: "var(--font-ui)" }}>University Affiliated</span>
               </div>
               <div className="w-[1px] h-10 bg-white/20 hidden md:block" />
               <div className="text-center px-8">
-                <strong className={`block text-[#f6d12e] text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>Govt TN</strong>
+                <strong className={`block text-gold text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>Govt TN</strong>
                 <span className="block text-white/60 text-[10px] font-bold tracking-widest mt-1 uppercase" style={{ fontFamily: "var(--font-ui)" }}>Approved College</span>
               </div>
             </div>
@@ -76,10 +76,10 @@ export default function AboutCollegePage() {
       <section className="bg-white py-12 md:py-16">
         <div className="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
           <div className="lg:col-span-6 flex flex-col justify-center">
-            <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-4 w-fit" style={{ fontFamily: "var(--font-ui)" }}>
+            <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-4 w-fit" style={{ fontFamily: "var(--font-ui)" }}>
               Overview
             </span>
-            <h2 className={`text-[#001c45] text-3xl md:text-4xl font-bold mb-5 tracking-tight leading-tight ${styles.collegiateText}`}>
+            <h2 className={`text-primary text-3xl md:text-4xl font-bold mb-5 tracking-tight leading-tight ${styles.collegiateText}`}>
               Sri Muthukumaran<br /><span className="italic text-[#003c57]">Arts &amp; Science College</span>
             </h2>
             <p className="text-slate-500 leading-relaxed text-base mb-4">
@@ -103,9 +103,9 @@ export default function AboutCollegePage() {
       </section>
 
       {/* ══ AIM SECTION ══ dark corporate navy background */}
-      <section className="bg-[#001c45] py-24">
+      <section className="bg-primary py-24">
         <div className="max-w-[1200px] mx-auto px-6">
-          <span className="inline-block text-[#f6d12e] text-[10px] font-extrabold tracking-widest uppercase bg-[#f6d12e]/10 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
+          <span className="inline-block text-gold text-[10px] font-extrabold tracking-widest uppercase bg-gold/10 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
             Our Objective
           </span>
           <h2 className={`text-white text-3xl md:text-4xl font-bold mb-3 tracking-tight ${styles.collegiateText}`}>
@@ -153,10 +153,10 @@ export default function AboutCollegePage() {
       {/* ══ EDUCATIONAL PROGRAMS ══ Highlighted with blue card overlays */}
       <section className="bg-white py-24">
         <div className="max-w-[1200px] mx-auto px-6">
-          <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
+          <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
             Programs Offered
           </span>
-          <h2 className={`text-[#001c45] text-3xl md:text-4xl font-bold mb-3 tracking-tight ${styles.collegiateText}`}>
+          <h2 className={`text-primary text-3xl md:text-4xl font-bold mb-3 tracking-tight ${styles.collegiateText}`}>
             Educational Programs
           </h2>
           <p className="text-slate-500 text-sm leading-relaxed max-w-[600px] mb-12">
@@ -181,7 +181,7 @@ export default function AboutCollegePage() {
       </section>
 
       {/* ══ INFRASTRUCTURE & FACILITIES ══ Highlighted in Corporate Blue */}
-      <section className="bg-[#001c45] py-24">
+      <section className="bg-primary py-24">
         <div className="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16 items-stretch">
           {/* Stretched left container fully covered by the image */}
           <div className="lg:col-span-5 relative w-full min-h-[480px] lg:min-h-0 rounded-[24px] overflow-hidden bg-white border border-white/10 shadow-[0_25px_60px_rgba(0,28,69,0.22)] lg:order-1 order-2">
@@ -194,7 +194,7 @@ export default function AboutCollegePage() {
           </div>
           {/* Right text layout in white & gold */}
           <div className="lg:col-span-7 flex flex-col justify-center lg:order-2 order-1">
-            <span className="inline-block text-[#f6d12e] text-[10px] font-extrabold tracking-widest uppercase bg-white/10 px-3.5 py-1.5 rounded-full mb-4 w-fit" style={{ fontFamily: "var(--font-ui)" }}>
+            <span className="inline-block text-gold text-[10px] font-extrabold tracking-widest uppercase bg-white/10 px-3.5 py-1.5 rounded-full mb-4 w-fit" style={{ fontFamily: "var(--font-ui)" }}>
               Infrastructure
             </span>
             <h2 className={`text-white text-3xl md:text-4xl font-bold mb-5 tracking-tight ${styles.collegiateText}`}>
@@ -213,10 +213,10 @@ export default function AboutCollegePage() {
       {/* ══ HIGHLIGHTS GRID ══ Highlighted with blue card overlays */}
       <section className="bg-white py-24 border-t border-slate-200">
         <div className="max-w-[1200px] mx-auto px-6">
-          <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
+          <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
             Highlights
           </span>
-          <h2 className={`text-[#001c45] text-3xl md:text-4xl font-bold mb-12 tracking-tight ${styles.collegiateText}`}>
+          <h2 className={`text-primary text-3xl md:text-4xl font-bold mb-12 tracking-tight ${styles.collegiateText}`}>
             Core Pillars of Excellence
           </h2>
           
@@ -263,7 +263,7 @@ export default function AboutCollegePage() {
           <p className="text-slate-600 italic text-base md:text-lg leading-relaxed mb-6" style={{ fontFamily: "var(--font-serif)" }}>
             <WordReveal text="“ Sri Muthukumaran Arts and Science College remains dedicated to its mission of providing quality education and fostering the overall development of its students. With a strong foundation and a forward-looking approach, the college is poised to continue its legacy of excellence in education. ”" />
           </p>
-          <cite className="text-[#001c45] text-xs font-bold uppercase tracking-wider not-italic block" style={{ fontFamily: "var(--font-ui)" }}>
+          <cite className="text-primary text-xs font-bold uppercase tracking-wider not-italic block" style={{ fontFamily: "var(--font-ui)" }}>
             — MANAGING TRUSTEE &amp; BOARD OF DIRECTORS
           </cite>
         </div>

@@ -56,7 +56,7 @@ export default function SyllabusTemplate({
 
           {/* Hero Content Bottom-Aligned */}
           <div className="w-full pb-16">
-            <p className="text-[#f6d12e] text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
+            <p className="text-gold text-xs font-extrabold tracking-widest uppercase mb-4 block" style={{ fontFamily: "var(--font-ui)" }}>
               Academic Resources
             </p>
             <h1 className="text-white text-5xl md:text-7xl font-bold mb-5 tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
@@ -78,8 +78,8 @@ export default function SyllabusTemplate({
             <aside className="w-full lg:w-[350px] shrink-0">
               <div className="bg-white rounded-[32px] overflow-hidden shadow-[0_15px_45px_rgba(0,28,69,0.04)] border border-slate-200/80 sticky top-28">
                 {/* Header now styled in brand blue */}
-                <div className="p-7 bg-[#001c45] border-b border-[#f6d12e]/20 text-center">
-                  <h2 className="text-[#f6d12e] text-2xl font-extrabold uppercase tracking-wider" style={{ fontFamily: "var(--font-collegiate)" }}>
+                <div className="p-7 bg-primary border-b border-gold/20 text-center">
+                  <h2 className="text-gold text-2xl font-extrabold uppercase tracking-wider" style={{ fontFamily: "var(--font-collegiate)" }}>
                     Department
                   </h2>
                 </div>
@@ -93,13 +93,13 @@ export default function SyllabusTemplate({
                         href={dept.href}
                         className={`flex items-center justify-between py-3.5 px-7 transition-all duration-300 text-[13px] font-bold tracking-wide group ${
                           isActive
-                            ? "bg-[#001c45] text-[#f6d12e] shadow-sm rounded-lg mx-2 my-0.5"
-                            : "text-slate-700 hover:text-[#001c45] hover:bg-slate-50 hover:pl-9"
+                            ? "bg-primary text-gold shadow-sm rounded-lg mx-2 my-0.5"
+                            : "text-slate-700 hover:text-primary hover:bg-slate-50 hover:pl-9"
                         }`}
                         style={{ fontFamily: "var(--font-ui)" }}
                       >
                         <span>{dept.name}</span>
-                        <FaChevronRight className={`text-xs transition-transform duration-300 group-hover:translate-x-1 ${isActive ? "text-[#f6d12e]" : "text-slate-400"}`} />
+                        <FaChevronRight className={`text-xs transition-transform duration-300 group-hover:translate-x-1 ${isActive ? "text-gold" : "text-slate-400"}`} />
                       </Link>
                     );
                   })}
@@ -113,19 +113,19 @@ export default function SyllabusTemplate({
               {/* Header Info Panel */}
               <div className="bg-white rounded-[32px] p-8 md:p-10 shadow-[0_4px_30px_rgba(0,28,69,0.02)] border border-slate-200/80 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
                 <div>
-                  <span className="inline-block text-[#001c45] text-[10px] font-extrabold tracking-widest uppercase bg-[#001c45]/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
+                  <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-3" style={{ fontFamily: "var(--font-ui)" }}>
                     Course Details
                   </span>
-                  <h2 className="text-3xl md:text-4xl font-extrabold text-[#001c45] tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
+                  <h2 className="text-3xl md:text-4xl font-extrabold text-primary tracking-tight uppercase" style={{ fontFamily: "var(--font-collegiate)" }}>
                     {title}
                   </h2>
                   <p className="text-slate-500 text-sm mt-1.5" style={{ fontFamily: "var(--font-sans)" }}>
                     {subtitle}
                   </p>
                 </div>
-                <div className="flex items-center gap-3 bg-[#f6d12e]/10 border border-[#f6d12e]/30 px-5 py-3 rounded-2xl w-max">
-                  <FaBookOpen className="text-[#e0bc20] text-lg" />
-                  <span className="text-[#001c45] text-xs font-extrabold tracking-wider uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+                <div className="flex items-center gap-3 bg-gold/10 border border-gold/30 px-5 py-3 rounded-2xl w-max">
+                  <FaBookOpen className="text-gold-hover text-lg" />
+                  <span className="text-primary text-xs font-extrabold tracking-wider uppercase" style={{ fontFamily: "var(--font-ui)" }}>
                     {duration}
                   </span>
                 </div>
@@ -136,12 +136,12 @@ export default function SyllabusTemplate({
                 {syllabusContent.map((sem, semIdx) => (
                   <div 
                     key={semIdx}
-                    className="border border-slate-200/80 rounded-[28px] overflow-hidden hover:border-[#001c45]/20 shadow-[0_8px_30px_rgba(0,28,69,0.02)] hover:shadow-[0_15px_40px_rgba(0,28,69,0.04)] transition-all duration-350 bg-white"
+                    className="border border-slate-200/80 rounded-[28px] overflow-hidden hover:border-primary/20 shadow-[0_8px_30px_rgba(0,28,69,0.02)] hover:shadow-[0_15px_40px_rgba(0,28,69,0.04)] transition-all duration-350 bg-white"
                   >
                     {/* Semester Header Badge Banner */}
-                    <div className="bg-gradient-to-r from-[#001C45] to-[#002d6e] px-8 py-5 flex items-center justify-between">
+                    <div className="bg-gradient-to-r from-primary to-primary-dark px-8 py-5 flex items-center justify-between">
                       <div className="flex items-center gap-3">
-                        <div className="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center text-[#f6d12e]">
+                        <div className="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center text-gold">
                           <FaFileAlt className="text-sm" />
                         </div>
                         <h3 className="text-white text-sm font-extrabold tracking-widest uppercase" style={{ fontFamily: "var(--font-ui)" }}>
@@ -158,10 +158,10 @@ export default function SyllabusTemplate({
                       <table className="w-full text-left border-collapse">
                         <thead>
                           <tr className="bg-slate-50 border-b border-slate-200/60">
-                            <th className="px-8 py-5 text-[#001c45] text-[11px] font-extrabold tracking-widest uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+                            <th className="px-8 py-5 text-primary text-[11px] font-extrabold tracking-widest uppercase" style={{ fontFamily: "var(--font-ui)" }}>
                               Subject Name
                             </th>
-                            <th className="px-8 py-5 text-[#001c45] text-[11px] font-extrabold tracking-widest uppercase w-[180px] text-right" style={{ fontFamily: "var(--font-ui)" }}>
+                            <th className="px-8 py-5 text-primary text-[11px] font-extrabold tracking-widest uppercase w-[180px] text-right" style={{ fontFamily: "var(--font-ui)" }}>
                               Subject Code
                             </th>
                           </tr>
@@ -179,7 +179,7 @@ export default function SyllabusTemplate({
                                 {sub.name}
                               </td>
                               <td className="px-8 py-6 text-right">
-                                <span className="bg-blue-50 border border-blue-100 text-[#001c45] font-black px-4 py-2 rounded-full text-xs tracking-wider text-center inline-block shadow-sm">
+                                <span className="bg-blue-50 border border-blue-100 text-primary font-black px-4 py-2 rounded-full text-xs tracking-wider text-center inline-block shadow-sm">
                                   {sub.code}
                                 </span>
                               </td>
