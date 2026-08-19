@@ -18,7 +18,12 @@ export default function CourseCard({ course }) {
   const { id, title, image, level, href = "#" } = course;
 
   return (
-    <article className="course-card" id={`course-${id}`}>
+    <Link 
+      href={href} 
+      className="course-card block" 
+      id={`course-${id}`}
+      style={{ textDecoration: "none" }}
+    >
       {/* Background image via next/image — lazy loaded, WebP-optimised */}
       <Image
         src={image}
@@ -38,8 +43,7 @@ export default function CourseCard({ course }) {
       <h4 className="course-card-title">{title}</h4>
 
       {/* Arrow CTA — bottom-right */}
-      <Link
-        href={href}
+      <div
         className="course-corner-btn"
         aria-label={`Learn more about ${title}`}
       >
@@ -59,7 +63,7 @@ export default function CourseCard({ course }) {
           <line x1="7" y1="17" x2="17" y2="7" />
           <polyline points="7 7 17 7 17 17" />
         </svg>
-      </Link>
-    </article>
+      </div>
+    </Link>
   );
 }

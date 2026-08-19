@@ -9,6 +9,12 @@ export const metadata = {
 };
 
 export default function AdmissionFormPage() {
+  const breadcrumbItems = [
+    { label: "Home", href: "/" },
+    { label: "Admission", href: "/admission/procedure" },
+    { label: "Admission Form" }
+  ];
+
   return (
     <main className="text-slate-800 bg-slate-50/50 min-h-screen">
       
@@ -29,11 +35,7 @@ export default function AdmissionFormPage() {
         <div className="max-w-[1240px] mx-auto px-6 w-full relative z-20 py-10 flex flex-col justify-between h-full box-border">
           {/* Breadcrumbs Top-Aligned */}
           <div className="flex justify-start w-full mb-7">
-            <Breadcrumbs items={[
-              { label: "Home", href: "/" },
-              { label: "Admission", href: "/admission/procedure" },
-              { label: "Admission Form" }
-            ]} />
+            <Breadcrumbs items={breadcrumbItems} />
           </div>
 
           {/* Hero Content Bottom-Aligned */}

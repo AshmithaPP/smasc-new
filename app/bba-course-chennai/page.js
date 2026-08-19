@@ -149,7 +149,7 @@ export default function BBACoursePage() {
             </p>
             <div className="flex flex-wrap gap-4 pt-2">
               <Link 
-                href="/admission/form" 
+                href="/admission-form" 
                 className="px-8 py-3.5 bg-gold hover:bg-white text-primary text-xs font-black uppercase tracking-wider rounded-xl transition-all duration-300 shadow-md"
                 style={{ fontFamily: "var(--font-ui)" }}
               >
@@ -183,7 +183,7 @@ export default function BBACoursePage() {
             </p>
             <div className="pt-2">
               <Link 
-                href="/admission/form" 
+                href="/admission-form" 
                 className="inline-flex items-center gap-2 text-primary font-bold text-xs uppercase tracking-wider hover:text-gold transition-colors duration-250 border-b-2 border-gold pb-1"
                 style={{ fontFamily: "var(--font-ui)" }}
               >
@@ -253,7 +253,7 @@ export default function BBACoursePage() {
 
           <div className="pt-4 text-center">
             <Link 
-              href="/admission/form" 
+              href="/admission-form" 
               className="px-8 py-3.5 bg-primary hover:bg-gold text-white hover:text-primary text-xs font-black uppercase tracking-wider rounded-xl transition-all duration-300 inline-flex items-center justify-center gap-2"
               style={{ fontFamily: "var(--font-ui)" }}
             >
@@ -361,7 +361,7 @@ export default function BBACoursePage() {
               </p>
             </div>
             <Link 
-              href="/admission/form" 
+              href="/admission-form" 
               className="px-8 py-3.5 bg-gold hover:bg-primary text-primary hover:text-white text-xs font-black uppercase tracking-wider rounded-xl transition-all duration-300 shrink-0"
               style={{ fontFamily: "var(--font-ui)" }}
             >
@@ -449,14 +449,14 @@ export default function BBACoursePage() {
             
             <div className="w-full lg:w-[40%] flex flex-col justify-center items-center lg:items-stretch gap-4 shrink-0 lg:border-l lg:border-slate-100 lg:pl-10">
               <Link 
-                href="/admission/form" 
+                href="/admission-form" 
                 className="w-full px-8 py-4 bg-primary hover:bg-gold text-white hover:text-primary text-xs font-black uppercase tracking-wider rounded-xl transition-all duration-300 shadow-md text-center"
                 style={{ fontFamily: "var(--font-ui)" }}
               >
                 Apply Now for BBA Admission
               </Link>
               <Link 
-                href="/admission/form" 
+                href="/admission-form" 
                 className="w-full px-8 py-4 bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-primary text-xs font-black uppercase tracking-wider rounded-xl transition-all duration-300 text-center flex items-center justify-center gap-2"
                 style={{ fontFamily: "var(--font-ui)" }}
               >

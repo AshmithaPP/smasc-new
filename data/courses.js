@@ -32,7 +32,7 @@ export const courses = [
     level: "UG",
     department: "Physics",
     shift: "Shift I",
-    href: "#",
+    href: "/bsc-physics-course-chennai",
   },
   {
     id: "bsc-cs-ai",
@@ -41,7 +41,7 @@ export const courses = [
     level: "UG",
     department: "Computer Science",
     shift: "Shift I",
-    href: "#",
+    href: "/b-sc-computer-science-with-artificial-intelligence",
   },
   {
     id: "bsc-visual-comm",
@@ -67,7 +67,7 @@ export const courses = [
     level: "UG",
     department: "BCA",
     shift: "Shift I",
-    href: "#",
+    href: "/bca-course-chennai",
   },
   {
     id: "bcom-general-1",
@@ -85,7 +85,7 @@ export const courses = [
     level: "UG",
     department: "Accounting & Finance",
     shift: "Shift I",
-    href: "#",
+    href: "/bcom-accounting-finance-course-chennai",
   },
   {
     id: "bba-1",
@@ -101,7 +101,7 @@ export const courses = [
     image: "/images/courses/mcom-general.png",
     level: "PG",
     shift: "Shift I",
-    href: "#",
+    href: "/mcom-general-course-chennai",
   },
 
   // ── Shift II ─────────────────────────────────────────────────────────────
@@ -153,5 +153,5 @@ export const courses = [
 
 /** All unique departments derived from the data — used for dept-band chips */
 export const departments = [
-  ...new Set(courses.map((c) => c.department)),
+  ...new Set(courses.map((c) => c.department).filter(Boolean)),
 ];

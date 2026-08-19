@@ -163,19 +163,115 @@ export default function AboutCollegePage() {
             Sri Muthukumaran Arts and Science College offers a diverse range of undergraduate and postgraduate programs across various disciplines, including Arts, Science, Commerce, and Computer Science.
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {[
-              { title: "Arts (B.A.)", desc: "Broadening perspectives through language, literature, and social sciences." },
-              { title: "Science (B.Sc.)", desc: "Building core skills in logical reasoning, scientific query, and research." },
-              { title: "Commerce (B.Com)", desc: "Fostering leadership, accounting expertise, and corporate business skills." },
-              { title: "Computer Science", desc: "Equipping students with programming, software engineering, and analytical capabilities." }
-            ].map((prog, idx) => (
-              <div key={idx} className={styles.progCard}>
-                <span className={styles.progCardNumber}>0{idx + 1}</span>
-                <h3 className={`text-white text-base font-bold mb-3 ${styles.collegiateText}`}>{prog.title}</h3>
-                <p className="text-white/75 text-xs leading-relaxed">{prog.desc}</p>
+
+
+          {/* Detailed Shift Listing Section - SIDE BY SIDE SHIFTS */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            
+            {/* Shift I Container */}
+            <div className="bg-primary border border-white/15 rounded-[32px] p-8 space-y-8 shadow-[0_20px_50px_rgba(0,28,69,0.25)] relative overflow-hidden">
+              <div className="space-y-2">
+                <span className="text-gold text-xs font-black uppercase tracking-widest block" style={{ fontFamily: "var(--font-ui)" }}>
+                  Morning Session
+                </span>
+                <h3 className={`text-white text-2xl font-bold uppercase ${styles.collegiateText}`}>
+                  Shift I Course Catalog
+                </h3>
+                <div className="h-1 w-16 bg-gold rounded-full" />
               </div>
-            ))}
+
+              {/* UG Shift I */}
+              <div className="space-y-4">
+                <h4 className="text-white/70 font-extrabold text-xs tracking-wider uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+                  Undergraduate (U.G) Programmes
+                </h4>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {[
+                    { label: "B.A (English)", href: "/ba-english-course-chennai" },
+                    { label: "B.Sc (Physics)", href: "/bsc-physics-course-chennai" },
+                    { label: "B.Sc (Computer Science)", href: "/bsc-computer-science-course-chennai" },
+                    { label: "B.Sc (Computer Science With AI)", href: "/b-sc-computer-science-with-artificial-intelligence" },
+                    { label: "B.Sc (Visual Communication)", href: "/bsc-viscom-course-chennai" },
+                    { label: "B.C.A (Computer Application)", href: "/bca-course-chennai" },
+                    { label: "B.Com (General)", href: "/bcom-general-course-chennai" },
+                    { label: "B.Com (Accounting & Finance)", href: "/bcom-accounting-finance-course-chennai" },
+                    { label: "B.B.A (Business Administration)", href: "/bba-course-chennai" }
+                  ].map((course, cIdx) => (
+                    <li key={cIdx}>
+                      <Link 
+                        href={course.href}
+                        className="text-white/90 hover:text-gold font-bold text-xs md:text-sm flex items-center gap-2.5 transition-colors duration-200 group"
+                      >
+                        <span className="w-1.5 h-1.5 bg-gold rounded-full shrink-0 group-hover:scale-125 transition-transform" />
+                        <span className="hover:underline">{course.label}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* PG Shift I */}
+              <div className="space-y-4 pt-4 border-t border-white/10">
+                <h4 className="text-white/70 font-extrabold text-xs tracking-wider uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+                  Postgraduate (P.G) Programmes
+                </h4>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {[
+                    { label: "M.Com (General)", href: "/mcom-general-course-chennai" }
+                  ].map((course, cIdx) => (
+                    <li key={cIdx}>
+                      <Link 
+                        href={course.href}
+                        className="text-white/90 hover:text-gold font-bold text-xs md:text-sm flex items-center gap-2.5 transition-colors duration-200 group"
+                      >
+                        <span className="w-1.5 h-1.5 bg-gold rounded-full shrink-0 group-hover:scale-125 transition-transform" />
+                        <span className="hover:underline">{course.label}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            {/* Shift II Container */}
+            <div className="bg-primary border border-white/15 rounded-[32px] p-8 space-y-8 shadow-[0_20px_50px_rgba(0,28,69,0.25)] relative overflow-hidden">
+              <div className="space-y-2">
+                <span className="text-gold text-xs font-black uppercase tracking-widest block" style={{ fontFamily: "var(--font-ui)" }}>
+                  Afternoon Session
+                </span>
+                <h3 className={`text-white text-2xl font-bold uppercase ${styles.collegiateText}`}>
+                  Shift II Course Catalog
+                </h3>
+                <div className="h-1 w-16 bg-gold rounded-full" />
+              </div>
+
+              {/* UG Shift II */}
+              <div className="space-y-4">
+                <h4 className="text-white/70 font-extrabold text-xs tracking-wider uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+                  Undergraduate (U.G) Programmes
+                </h4>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {[
+                    { label: "B.A (Tamil)", href: "/ba-tamil-literature-syllabus" },
+                    { label: "B.Com (General)", href: "/bcom-general-course-chennai" },
+                    { label: "B.Com (Corporate Secretaryship)", href: "/b-com-corporate-secretaryship-syllabus" },
+                    { label: "B.Com (Computer Application)", href: "/b-com-computer-applications-syllabus" },
+                    { label: "B.B.A (Business Administration)", href: "/bba-course-chennai" }
+                  ].map((course, cIdx) => (
+                    <li key={cIdx}>
+                      <Link 
+                        href={course.href}
+                        className="text-white/90 hover:text-gold font-bold text-xs md:text-sm flex items-center gap-2.5 transition-colors duration-200 group"
+                      >
+                        <span className="w-1.5 h-1.5 bg-gold rounded-full shrink-0 group-hover:scale-125 transition-transform" />
+                        <span className="hover:underline">{course.label}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
           </div>
         </div>
       </section>

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import "./Footer.css";
+import { FaFacebookF, FaInstagram, FaYoutube, FaLinkedinIn, FaMapMarkerAlt } from "react-icons/fa";
 
 // Reusable SVG Icon components matching Google Material Symbols
 const MapIcon = (props) => (
@@ -92,12 +93,7 @@ export default function Footer() {
   };
 
   const handleApplyClick = () => {
-    const admissionsSection = document.getElementById("admissions");
-    if (admissionsSection) {
-      admissionsSection.scrollIntoView({ behavior: "smooth" });
-    } else {
-      window.location.hash = "admissions";
-    }
+    window.location.href = "/admission-form";
   };
 
   return (
@@ -126,11 +122,21 @@ export default function Footer() {
             <div className="social-connect-group">
               <span className="social-label">CONNECT WITH US</span>
               <div className="social-links-row">
-                <a href="#" className="social-circle" title="Facebook">f</a>
-                <a href="#" className="social-circle" title="Twitter / X">𝕏</a>
-                <a href="#" className="social-circle" title="LinkedIn">in</a>
-                <a href="#" className="social-circle" title="YouTube">▶</a>
-                <a href="#" className="social-circle" title="Instagram">📸</a>
+                <a href="https://www.facebook.com/smascchennai/" target="_blank" rel="noopener noreferrer" className="social-circle" title="Facebook">
+                  <FaFacebookF />
+                </a>
+                <a href="https://www.instagram.com/smasc_officialinfo/" target="_blank" rel="noopener noreferrer" className="social-circle" title="Instagram">
+                  <FaInstagram />
+                </a>
+                <a href="https://www.youtube.com/@srimuthukumaranartsandscie3285" target="_blank" rel="noopener noreferrer" className="social-circle" title="YouTube">
+                  <FaYoutube />
+                </a>
+                <a href="https://www.linkedin.com/company/sri-muthukumaran-arts-and-sciencecollege/" target="_blank" rel="noopener noreferrer" className="social-circle" title="LinkedIn">
+                  <FaLinkedinIn />
+                </a>
+                <a href="https://share.google/U1tFsXsrSu2w26Drl" target="_blank" rel="noopener noreferrer" className="social-circle" title="Location">
+                  <FaMapMarkerAlt />
+                </a>
               </div>
             </div>
           </div>
@@ -156,7 +162,6 @@ export default function Footer() {
               <li><a href="/about-trust">About Trust</a></li>
               <li><a href="/about-college">About College</a></li>
               <li><a href="/management-desk">Management Desk</a></li>
-              <li><a href="/principal-message">Principal's Message</a></li>
             </ul>
           </div>
 

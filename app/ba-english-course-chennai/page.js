@@ -198,7 +198,7 @@ export default function BAEnglishCoursePage() {
             </div>
             <div className="pt-4">
               <Link 
-                href="/admission/form"
+                href="/admission-form"
                 className="inline-block px-10 py-4 bg-primary hover:bg-gold text-white hover:text-primary text-xs font-black uppercase tracking-wider rounded-xl transition-all duration-300 shadow-md hover:shadow-lg"
                 style={{ fontFamily: "var(--font-ui)" }}
               >
@@ -234,7 +234,7 @@ export default function BAEnglishCoursePage() {
 
           <div className="pt-2">
             <Link 
-              href="/admission/form" 
+              href="/admission-form" 
               className="inline-flex items-center gap-2 text-primary hover:text-gold font-black text-xs uppercase tracking-wider transition-colors duration-250"
               style={{ fontFamily: "var(--font-ui)" }}
             >
@@ -339,7 +339,7 @@ export default function BAEnglishCoursePage() {
               </p>
             </div>
             <Link 
-              href="/admission/form" 
+              href="/admission-form" 
               className="px-8 py-3.5 bg-primary text-white hover:bg-gold hover:text-primary text-xs font-black uppercase tracking-wider rounded-xl transition-all duration-300 text-center shadow-md shrink-0"
               style={{ fontFamily: "var(--font-ui)" }}
             >
@@ -424,14 +424,14 @@ export default function BAEnglishCoursePage() {
             
             <div className="w-full lg:w-[40%] flex flex-col justify-center items-center lg:items-stretch gap-4 shrink-0 lg:border-l lg:border-slate-100 lg:pl-10">
               <Link 
-                href="/admission/form" 
+                href="/admission-form" 
                 className="w-full px-8 py-4 bg-primary hover:bg-gold text-white hover:text-primary text-xs font-black uppercase tracking-wider rounded-xl transition-all duration-300 shadow-md text-center"
                 style={{ fontFamily: "var(--font-ui)" }}
               >
                 Apply Now for BA English
               </Link>
               <Link 
-                href="/admission/form" 
+                href="/admission-form" 
                 className="w-full px-8 py-4 bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-primary text-xs font-black uppercase tracking-wider rounded-xl transition-all duration-300 text-center flex items-center justify-center gap-2"
                 style={{ fontFamily: "var(--font-ui)" }}
               >

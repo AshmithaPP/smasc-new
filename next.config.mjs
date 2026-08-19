@@ -3,6 +3,11 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: '/admission/form',
+        destination: '/admission-form',
+        permanent: true,
+      },
+      {
         source: '/about/about-trust',
         destination: '/about-trust',
         permanent: true,
@@ -29,17 +34,22 @@ const nextConfig = {
       },
       {
         source: '/about/principal-message',
-        destination: '/principal-message',
+        destination: '/about-college',
         permanent: true,
       },
       {
         source: '/about/principals-message',
-        destination: '/principal-message',
+        destination: '/about-college',
         permanent: true,
       },
       {
         source: '/principals-message',
-        destination: '/principal-message',
+        destination: '/about-college',
+        permanent: true,
+      },
+      {
+        source: '/principal-message',
+        destination: '/about-college',
         permanent: true,
       },
     ];

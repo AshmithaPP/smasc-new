@@ -11,13 +11,11 @@ import styles from "./AboutTrust.module.css";
 
 
 const institutions = [
-  "Sri Muthukumaran Arts and Science College (SMASC)",
-  "Sri Muthukumaran Institute of Technology (SMIT)",
-  "Sri Muthukumaran Medical College",
-  "Sri Muthukumaran College of Education",
-  "Mangadu Public School",
-  "Thiru Seven Hills Polytechnic College",
-  "M.G.R Institute of Hotel Management and Catering Technology",
+  { name: "Sri Muthukumaran Arts and Science College (SMASC)", href: "https://www.smasc.edu.in/" },
+  { name: "Sri Muthukumaran Institute of Technology (SMIT)", href: "https://smit.edu.in/" },
+  { name: "Sri Muthukumaran College of Education", href: "https://www.smce-education.ac.in/" },
+  { name: "Mangadu Public School", href: "https://mps.edu.in/" },
+  { name: "Thiru Seven Hills Polytechnic College", href: "https://tshp.edu.in/" },
 ];
 
 const coreValues = [
@@ -71,7 +69,7 @@ export default function AboutTrustPage() {
   const [activeValue, setActiveValue] = useState(0);
 
   return (
-    <main className="text-slate-800 bg-white min-h-screen">
+    <main className="text-slate-800 bg-white min-h-screen overflow-hidden">
 
       {/* ══ HERO ══ full-bleed campus photo */}
       <section className={styles.hero}>
@@ -109,7 +107,7 @@ export default function AboutTrustPage() {
               </div>
               <div className="w-[1px] h-10 bg-white/20 hidden md:block" />
               <div className="text-center px-8">
-                <strong className={`block text-gold text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>7+</strong>
+                <strong className={`block text-gold text-2xl md:text-3xl font-extrabold ${styles.collegiateText}`}>5</strong>
                 <span className="block text-white/60 text-[10px] font-bold tracking-widest mt-1 uppercase" style={{ fontFamily: "var(--font-ui)" }}>Institutions</span>
               </div>
               <div className="w-[1px] h-10 bg-white/20 hidden md:block" />
@@ -124,7 +122,7 @@ export default function AboutTrustPage() {
         </div>
       </section>
 
-      {/* ══ SECTION 2: ABOUT THE TRUST ══ exact replica of image 1 (watermark logo, col-layout, text blocks & cta) */}
+      {/* ══ SECTION 2: ABOUT THE TRUST ══ with slide animations */}
       <section className="bg-white py-24 relative overflow-hidden">
         {/* Faded Crest Logo Watermark in background */}
         <div className={styles.watermarkLogo}>
@@ -140,21 +138,22 @@ export default function AboutTrustPage() {
         <div className="max-w-[1200px] mx-auto px-6 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             
-            {/* Left side: Showcase Image Frame */}
-            <div className="lg:col-span-5 relative aspect-[4/3] rounded-[24px] overflow-hidden bg-white border border-slate-100 shadow-[0_15px_40px_rgba(0,28,69,0.08)] w-full">
+            {/* Left side: Showcase Image Frame (Slide Left) */}
+            <div className={`lg:col-span-5 relative aspect-[4/3] rounded-[24px] overflow-hidden bg-white border border-slate-100 shadow-[0_15px_40px_rgba(0,28,69,0.08)] w-full ${styles.slideLeft}`}>
               <Image
                 src="/images/about/abt-trust1.png"
                 alt="Sri Muthukumaran Educational Trust Campus View"
                 fill
                 sizes="(max-width: 900px) 100vw, 45vw"
                 style={{ objectFit: "contain" }}
-                className="bg-white"
+                className="bg-white animate-fadeIn"
                 priority
               />
+              <div className={styles.showcaseBadge}>40+ Years of Legacy</div>
             </div>
 
-            {/* Right side: Editorial text with collegiate headers and brand button */}
-            <div className="lg:col-span-7 space-y-6">
+            {/* Right side: Editorial text with collegiate headers (Slide Right) */}
+            <div className={`lg:col-span-7 space-y-6 ${styles.slideRight}`}>
               <h2 
                 className="text-3xl md:text-4xl font-bold text-primary tracking-tight uppercase leading-tight"
                 style={{ fontFamily: "var(--font-collegiate)" }}
@@ -182,34 +181,59 @@ export default function AboutTrustPage() {
         </div>
       </section>
 
-      {/* ══ EDUCATIONAL INSTITUTIONS ══ full-bleed navy */}
+      {/* ══ EDUCATIONAL INSTITUTIONS ══ full-bleed navy with modern two-column layout */}
       <section id="institutions" className="bg-primary py-24">
         <div className="max-w-[1200px] mx-auto px-6">
-          <span className="inline-block text-gold text-[10px] font-extrabold tracking-widest uppercase bg-gold/10 px-3.5 py-1.5 rounded-full mb-4" style={{ fontFamily: "var(--font-ui)" }}>
-            Our Network
-          </span>
-          <h2 className={`text-white text-3xl md:text-4xl font-bold mb-3 tracking-tight uppercase ${styles.collegiateText}`}>
-            Educational Institutions
-          </h2>
-          <p className="text-white/60 text-sm leading-relaxed max-w-[560px] mt-3 mb-12">
-            Under the aegis of the Sri Muthukumaran Educational Trust, several prestigious institutions have been established, including:
-          </p>
-          <div className="flex flex-col">
-            {institutions.map((name, i) => (
-              <div key={i} className={styles.instRow}>
-                <span className={`text-gold text-sm font-extrabold tracking-wider ${styles.collegiateText}`}>0{i + 1}</span>
-                <span className="text-white text-lg font-semibold">{name}</span>
-              </div>
-            ))}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            
+            {/* Left Column - Header Info (Slide Left) */}
+            <div className={`lg:col-span-5 space-y-4 lg:sticky lg:top-28 ${styles.slideLeft}`}>
+              <span className="inline-block text-gold text-[10px] font-extrabold tracking-widest uppercase bg-gold/10 px-3.5 py-1.5 rounded-full" style={{ fontFamily: "var(--font-ui)" }}>
+                Our Network
+              </span>
+              <h2 className={`text-white text-3xl md:text-4xl font-bold tracking-tight uppercase leading-tight ${styles.collegiateText}`}>
+                Educational Institutions
+              </h2>
+              <div className="h-1 w-20 bg-gold rounded-full" />
+              <p className="text-white/60 text-sm leading-relaxed pt-2">
+                Under the aegis of the Sri Muthukumaran Educational Trust, several prestigious institutions have been established to provide high-quality training from primary schooling to advanced professional engineering degrees.
+              </p>
+            </div>
+
+            {/* Right Column - Row List Cards (Slide Right) */}
+            <div className={`lg:col-span-7 flex flex-col ${styles.slideRight}`}>
+              {institutions.map((inst, i) => (
+                <a 
+                  key={i} 
+                  href={inst.href} 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className={styles.instLink}
+                >
+                  <div className={styles.instRow}>
+                    <div className="flex items-center gap-6">
+                      <span className={`text-gold text-sm font-extrabold tracking-wider ${styles.collegiateText}`}>
+                        0{i + 1}
+                      </span>
+                      <span className="text-white text-base md:text-lg font-semibold group-hover:text-gold transition-colors duration-200">
+                        {inst.name}
+                      </span>
+                    </div>
+                    <span className={styles.instChevron}>➔</span>
+                  </div>
+                </a>
+              ))}
+            </div>
+
           </div>
         </div>
       </section>
 
-      {/* ══ CORE VALUES ══ Exact pixel-perfect mockup 2 replica with white bg, blue card and hover transitions */}
+      {/* ══ CORE VALUES ══ with slideUp entry */}
       <section className="bg-white py-24 border-b border-slate-200">
         <div className="max-w-[1200px] mx-auto px-6">
           
-          {/* Header matching exact mockup format */}
+          {/* Header */}
           <div className="flex justify-between items-center mb-16 flex-wrap gap-4 border-b border-slate-200/80 pb-6">
             <div className="flex items-center gap-6">
               <h2 className={`text-primary text-3xl md:text-4xl font-bold tracking-tight uppercase ${styles.collegiateText}`}>
@@ -217,17 +241,17 @@ export default function AboutTrustPage() {
               </h2>
               <div className="h-[2px] w-24 bg-slate-200 hidden sm:block" />
             </div>
-            <Link href="#about" className={styles.moreStoriesBtn}>
+            <Link href="#institutions" className={styles.moreStoriesBtn}>
               Explore Our Mission &rarr;
             </Link>
           </div>
 
-          {/* Container card in brand blue (bg-primary), overflow visible to support the portrait image overlap */}
-          <div className="bg-primary border border-white/5 rounded-[32px] p-8 lg:p-12 shadow-[0_20px_50px_rgba(0,28,69,0.12)] relative overflow-visible max-w-[1050px] mx-auto">
+          {/* Container card (fadeInUp) */}
+          <div className={`bg-primary border border-white/5 rounded-[32px] p-8 lg:p-12 shadow-[0_20px_50px_rgba(0,28,69,0.12)] relative overflow-visible max-w-[1050px] mx-auto ${styles.fadeInUp}`}>
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
               
-              {/* Left Side: Overlapping Portrait Image Frame (extends outside the white/blue container) */}
-              <div className="lg:col-span-5 relative aspect-[4/5] rounded-[24px] overflow-hidden bg-slate-800 shadow-lg w-full lg:ml-[-64px] lg:my-[-32px] z-20">
+              {/* Left Side: Overlapping Portrait Image Frame (Slide Left) */}
+              <div className="lg:col-span-5 relative aspect-[4/5] rounded-[24px] overflow-hidden bg-slate-800 shadow-lg w-full lg:ml-[-64px] lg:my-[-32px] z-20 border border-white/10">
                 {coreValues.map((v, i) => (
                   <div 
                     key={i} 
@@ -247,7 +271,7 @@ export default function AboutTrustPage() {
                 ))}
               </div>
 
-              {/* Right Side: List of items in white inside the blue card, with hover actions & connecting gold line */}
+              {/* Right Side: List of items (Slide Right) */}
               <div className="lg:col-span-7 lg:pl-16 relative flex flex-col justify-between h-full pt-8 lg:pt-0">
                 <div className="space-y-4">
                   {coreValues.map((v, i) => (
@@ -257,12 +281,12 @@ export default function AboutTrustPage() {
                       onMouseEnter={() => setActiveValue(i)}
                       onClick={() => setActiveValue(i)}
                     >
-                      {/* Active Connecting horizontal gold line - reaches exact border of left image */}
+                      {/* Active Connecting horizontal gold line */}
                       {activeValue === i && (
-                        <div className="absolute left-[-64px] w-12 h-[2px] bg-gold hidden lg:block z-30" />
+                        <div className="absolute left-[-64px] w-12 h-[2px] bg-gold hidden lg:block z-30 animate-pulse" />
                       )}
 
-                      {/* Large Index Number: Gold/yellow when active, faded white otherwise */}
+                      {/* Large Index Number */}
                       <span 
                         className={`text-3xl md:text-4xl font-extrabold transition-colors duration-300 w-12 shrink-0 ${
                           activeValue === i ? "text-gold" : "text-white/20 group-hover:text-white/40"
@@ -272,7 +296,7 @@ export default function AboutTrustPage() {
                         {String(i + 1).padStart(2, "0")}
                       </span>
 
-                      {/* Text details: White active, faded white otherwise */}
+                      {/* Text details */}
                       <div className="space-y-0.5">
                         <h3 
                           className={`text-lg font-bold transition-colors duration-300 ${
@@ -292,7 +316,7 @@ export default function AboutTrustPage() {
                   ))}
                 </div>
 
-                {/* Bouncing gold chevron at the bottom of the list */}
+                {/* Bouncing gold chevron */}
                 <div className="flex justify-center pt-6 text-gold">
                   <FaChevronDown className="animate-bounce text-base" />
                 </div>
@@ -304,10 +328,12 @@ export default function AboutTrustPage() {
         </div>
       </section>
 
-      {/* ══ ACHIEVEMENTS ══ White bg, highlighted with blue-accent cards */}
+      {/* ══ ACHIEVEMENTS ══ with slide animations */}
       <section className="bg-white py-24 border-t border-slate-100">
         <div className="max-w-[1200px] mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-16 items-start">
-          <div className="md:col-span-4 sticky top-28">
+          
+          {/* Left Column (Slide Left) */}
+          <div className={`md:col-span-4 sticky top-28 ${styles.slideLeft}`}>
             <span className="inline-block text-primary text-[10px] font-extrabold tracking-widest uppercase bg-primary/5 px-3.5 py-1.5 rounded-full mb-4 w-fit" style={{ fontFamily: "var(--font-ui)" }}>
               What We've Built
             </span>
@@ -318,12 +344,14 @@ export default function AboutTrustPage() {
               Decades of dedicated effort have yielded transformative results across academics, research, and community.
             </p>
           </div>
-          <div className="md:col-span-8 flex flex-col gap-6">
+
+          {/* Right Column (Slide Right) */}
+          <div className={`md:col-span-8 flex flex-col gap-6 ${styles.slideRight}`}>
             {achievements.map((a, i) => {
               const Icon = IconMap[a.icon];
               return (
-                <div key={i} className="flex gap-6 items-start p-6 rounded-2xl border border-slate-200 shadow-sm bg-white hover:border-primary hover:shadow-md transition-all duration-300">
-                  <span className="flex-shrink-0 flex items-center justify-center p-3.5 bg-primary/5 text-primary rounded-2xl">
+                <div key={i} className={styles.achCard}>
+                  <span className="flex-shrink-0 flex items-center justify-center p-3.5 bg-primary/5 text-primary rounded-2xl h-14 w-14">
                     {Icon ? <Icon style={{ fontSize: "28px" }} /> : null}
                   </span>
                   <div>
@@ -334,10 +362,11 @@ export default function AboutTrustPage() {
               );
             })}
           </div>
+
         </div>
       </section>
 
-      {/* ══ FUTURE PLANS ══ Full image background, left text, right overlap cards */}
+      {/* ══ FUTURE PLANS ══ with slide animations */}
       <section className="relative py-24 min-h-[620px] flex items-center overflow-hidden border-t border-slate-100">
         <Image
           src="/images/campus/library.jpg"
@@ -350,7 +379,9 @@ export default function AboutTrustPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-[#000e23]/95 via-[#000e23]/75 to-[#000e23]/40 z-1" />
 
         <div className="max-w-[1200px] mx-auto px-6 w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-6 flex flex-col justify-center">
+          
+          {/* Left Column (Slide Left) */}
+          <div className={`lg:col-span-6 flex flex-col justify-center ${styles.slideLeft}`}>
             <span className="inline-block text-gold text-[10px] font-extrabold tracking-widest uppercase bg-white/10 px-3.5 py-1.5 rounded-full mb-4 w-fit" style={{ fontFamily: "var(--font-ui)" }}>
               Where We're Headed
             </span>
@@ -362,7 +393,8 @@ export default function AboutTrustPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-6 flex justify-center lg:justify-end">
+          {/* Right Column (Slide Right) */}
+          <div className={`lg:col-span-6 flex justify-center lg:justify-end ${styles.slideRight}`}>
             <div className={styles.futureOverlapCard}>
               <div className={styles.futureOverlapCardInner}>
                 <div className="space-y-6 max-h-[420px] overflow-y-auto pr-2 custom-scrollbar">
@@ -377,18 +409,23 @@ export default function AboutTrustPage() {
               </div>
             </div>
           </div>
+
         </div>
       </section>
 
-      {/* ══ CONCLUSION ══ Simple text-based conclusion */}
-      <section className="bg-white py-16 text-center border-t border-slate-100">
-        <div className="max-w-[800px] mx-auto px-6">
-          <p className="text-slate-600 italic text-base md:text-lg leading-relaxed mb-6" style={{ fontFamily: "var(--font-serif)" }}>
-            <WordReveal text="“ Sri Muthukumaran Arts and Science College remains dedicated to its mission of providing quality education and fostering the overall development of its students. With a strong foundation and a forward-looking approach, the college is poised to continue its legacy of excellence in education. ”" />
-          </p>
-          <cite className="text-primary text-xs font-bold uppercase tracking-wider not-italic block" style={{ fontFamily: "var(--font-ui)" }}>
-            — MANAGING TRUSTEE &amp; BOARD OF DIRECTORS
-          </cite>
+      {/* ══ CONCLUSION ══ Styled Quote Block with enter fadeInUp */}
+      <section className="bg-white py-24 text-center border-t border-slate-100">
+        <div className={`max-w-[900px] mx-auto px-6 ${styles.fadeInUp}`}>
+          <div className={styles.quoteWrapper}>
+            <span className={styles.concOpenQuote}>“</span>
+            <p className="text-slate-700 italic text-base md:text-xl leading-relaxed mb-6 font-serif max-w-[760px] mx-auto">
+              <WordReveal text="Sri Muthukumaran Arts and Science College remains dedicated to its mission of providing quality education and fostering the overall development of its students. With a strong foundation and a forward-looking approach, the college is poised to continue its legacy of excellence in education." />
+            </p>
+            <div className="h-[1px] w-20 bg-slate-200 mx-auto mb-6" />
+            <cite className="text-primary text-xs font-bold uppercase tracking-wider not-italic block" style={{ fontFamily: "var(--font-ui)" }}>
+              — MANAGING TRUSTEE &amp; BOARD OF DIRECTORS
+            </cite>
+          </div>
         </div>
       </section>
 

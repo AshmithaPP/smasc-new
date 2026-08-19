@@ -24,50 +24,151 @@
   font-family: var(--font-collegiate), Georgia, serif;
 }
 
-/* Cards are now dark corporate blue on white section backgrounds */
-.deskCard {
-  background-color: var(--color-primary);
-  /* our blue */
-  border: 1px solid rgba(255, 255, 255, 0.1);
+/* Scroll-reveal transition effects (activated dynamically via IntersectionObserver) */
+.scrollRevealLeft {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+}
+
+.scrollRevealRight {
+  opacity: 0;
+  transform: translateX(60px);
+  transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+}
+
+.visible {
+  opacity: 1 !important;
+  transform: translateX(0) translateY(0) !important;
+}
+
+/* Redesigned Leader Card (replica of the screenshot reference) */
+.leaderCard {
+  background-color: var(--color-white);
+  border: 1px solid rgba(0, 28, 69, 0.08);
   border-radius: 24px;
-  padding: 40px;
-  box-shadow: 0 15px 35px rgba(0, 28, 69, 0.15);
-  transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s ease, background-color 0.3s ease;
+  overflow: hidden;
+  box-shadow: 0 15px 45px rgba(0, 28, 69, 0.06);
+  width: 100%;
+  max-width: 420px;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+}
+
+.leaderCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 60px rgba(0, 28, 69, 0.12);
+}
+
+.leaderImageWrapper {
   position: relative;
+  width: 100%;
+  aspect-ratio: 4/4.5;
+  background-color: #f8fafc;
 }
 
-.deskCard:hover {
+.leaderInfoBand {
   background-color: var(--color-primary);
-  /* slightly lighter navy blue */
-  box-shadow: 0 20px 45px rgba(0, 28, 69, 0.25);
-  border-color: var(--color-gold);
-  transform: translateY(-4px);
+  padding: 20px 24px;
+  color: var(--color-white);
+  text-align: left;
 }
 
-.avatarCircle {
-  width: 72px;
-  height: 72px;
-  border-radius: 50%;
-  background-color: var(--color-primary);
+.leaderName {
+  font-family: var(--font-collegiate), Georgia, serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+
+.leaderDesignation {
+  font-family: var(--font-ui);
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
   color: var(--color-gold);
+}
+
+.leaderDetailsArea {
+  padding: 24px;
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detailItem {
+  border-left: 2px solid var(--color-gold);
+  padding-left: 12px;
+  text-align: left;
+}
+
+.detailLabel {
+  font-family: var(--font-ui);
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #94a3b8;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.detailValue {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 750;
+  color: var(--color-primary);
+}
+
+/* Styled Blockquote */
+.leaderQuoteBlock {
+  background-color: rgba(0, 28, 69, 0.02);
+  border-left: 4px solid var(--color-gold);
+  padding: 20px;
+  border-radius: 0 16px 16px 0;
+  font-style: italic;
+  font-family: var(--font-serif);
+  color: var(--color-primary);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Floating Navigation Spy Buttons */
+.navBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-collegiate), Georgia, serif;
-  font-size: 24px;
-  font-weight: bold;
-  border: 2px solid var(--color-gold);
-  flex-shrink: 0;
+  font-family: var(--font-ui);
+  font-weight: 800;
+  font-size: 11px;
+  background-color: var(--color-white);
+  border: 1px solid rgba(0, 28, 69, 0.1);
+  color: var(--color-primary);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
 }
 
-.quoteDecoration {
-  font-family: Georgia, serif;
-  font-size: 120px;
-  line-height: 0;
-  color: rgba(255, 255, 255, 0.05);
-  /* transparent white quote decoration */
-  position: absolute;
-  top: 40px;
-  right: 40px;
-  user-select: none;
+.navBtn:hover {
+  background-color: var(--color-gold);
+  color: var(--color-primary);
+  border-color: var(--color-gold);
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(246, 209, 46, 0.3);
+}
+
+.activeBtn {
+  background-color: var(--color-gold) !important;
+  color: var(--color-primary) !important;
+  border-color: var(--color-gold) !important;
+  transform: scale(1.18) !important;
+  box-shadow: 0 0 20px rgba(246, 209, 46, 0.5), 0 4px 10px rgba(0, 0, 0, 0.15) !important;
+  font-weight: 900 !important;
 }

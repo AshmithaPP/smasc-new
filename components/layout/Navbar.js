@@ -46,9 +46,9 @@ export default function Navbar() {
           {/* Right Utility Section */}
           <div className="utility-right">
             <div className="utility-nav-links" style={{ gap: "12px" }}>
-              <Link href="#placement-achievers" className="utility-link">Training &amp; Placement Cell</Link>
-              <Link href="#about" className="utility-link">Committees</Link>
-              <Link href="#admissions" className="nav-yellow-btn">Admission Enquiry</Link>
+              <Link href="/placement" className="utility-link">Training &amp; Placement Cell</Link>
+              <Link href="/committees" className="utility-link">Committees</Link>
+              <Link href="/admission-form" className="nav-yellow-btn">Admission Enquiry</Link>
             </div>
           </div>
         </div>
@@ -59,7 +59,7 @@ export default function Navbar() {
             {/* Left side mobile utility links removed as requested */}
           </div>
           <div className="utility-mobile-right">
-            <Link href="#contact" className="utility-mobile-link">CONTACT US</Link>
+            <Link href="/contact-us" className="utility-mobile-link">CONTACT US</Link>
           </div>
         </div>
 
@@ -108,7 +108,6 @@ export default function Navbar() {
                   <Link href="/about-trust" className="dropdown-link">About Trust</Link>
                   <Link href="/about-college" className="dropdown-link">About College</Link>
                   <Link href="/management-desk" className="dropdown-link">Management Desk</Link>
-                  <Link href="/principal-message" className="dropdown-link">Principal's Message</Link>
                 </div>
               </div>
 
@@ -179,7 +178,7 @@ export default function Navbar() {
                   <Link href="/admission/procedure" className="dropdown-link">Admission Procedure</Link>
                   <Link href="/admission/selection" className="dropdown-link">Selection Procedure</Link>
                   <Link href="/admission/fees-collection" className="dropdown-link">University Fees Collection</Link>
-                  <Link href="/admission/form" className="dropdown-link">Admission Form</Link>
+                  <Link href="/admission-form" className="dropdown-link">Admission Form</Link>
                 </div>
               </div>
               {/* Hover Dropdown for CAREERS */}
@@ -194,7 +193,7 @@ export default function Navbar() {
               </div>
               <Link href="/blogs" className="main-nav-link">BLOGS</Link>
               <Link href="/gallery" className="main-nav-link">GALLERY</Link>
-              <Link href="#contact" className="cta-apply-btn" id="cta-apply-desktop">CONTACT US</Link>
+              <Link href="/contact-us" className="cta-apply-btn" id="cta-apply-desktop">CONTACT US</Link>
             </nav>
 
           </div>
@@ -253,7 +252,6 @@ export default function Navbar() {
                     <Link href="/about-trust" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>ABOUT TRUST</Link>
                     <Link href="/about-college" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>ABOUT COLLEGE</Link>
                     <Link href="/management-desk" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>MANAGEMENT DESK</Link>
-                    <Link href="/principal-message" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>PRINCIPAL'S MESSAGE</Link>
                   </div>
                 )}
               </div>
@@ -320,7 +318,7 @@ export default function Navbar() {
                     <Link href="/admission/procedure" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>ADMISSION PROCEDURE</Link>
                     <Link href="/admission/selection" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>SELECTION PROCEDURE</Link>
                     <Link href="/admission/fees-collection" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>UNIVERSITY FEES</Link>
-                    <Link href="/admission/form" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>ADMISSION FORM</Link>
+                    <Link href="/admission-form" className="mobile-drawer-sub-link" onClick={() => setIsMenuOpen(false)}>ADMISSION FORM</Link>
                   </div>
                 )}
               </div>
@@ -340,12 +338,12 @@ export default function Navbar() {
 
               <Link href="/blogs" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>BLOGS</Link>
               <Link href="/gallery" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>GALLERY</Link>
-              <Link href="#placement-achievers" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>TRAINING &amp; PLACEMENT</Link>
-              <Link href="#about" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>COMMITTEES</Link>
-              <Link href="#contact" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>CONTACT US</Link>
+              <Link href="/placement" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>TRAINING &amp; PLACEMENT</Link>
+              <Link href="/committees" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>COMMITTEES</Link>
+              <Link href="/contact-us" className="mobile-drawer-main-link" onClick={() => setIsMenuOpen(false)}>CONTACT US</Link>
             </div>
             <div className="mobile-drawer-cta-wrap">
-              <Link href="#apply" className="mobile-drawer-cta-btn" onClick={() => setIsMenuOpen(false)}>APPLY ONLINE FOR ADMISSIONS</Link>
+              <Link href="/admission-form" className="mobile-drawer-cta-btn" onClick={() => setIsMenuOpen(false)}>APPLY ONLINE FOR ADMISSIONS</Link>
             </div>
           </div>
         </div>
