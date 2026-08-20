@@ -252,10 +252,10 @@ export default function AboutCollegePage() {
                 </h4>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {[
-                    { label: "B.A (Tamil)", href: "/ba-tamil-literature-syllabus" },
+                    { label: "B.A (Tamil)", href: "/ba-tamil-college-chennai" },
                     { label: "B.Com (General)", href: "/bcom-general-course-chennai" },
-                    { label: "B.Com (Corporate Secretaryship)", href: "/b-com-corporate-secretaryship-syllabus" },
-                    { label: "B.Com (Computer Application)", href: "/b-com-computer-applications-syllabus" },
+                    { label: "B.Com (Corporate Secretaryship)", href: "/bcom-corporate-secretaryship-college-chennai" },
+                    { label: "B.Com (Computer Application)", href: "/bcom-computer-applications-college-chennai" },
                     { label: "B.B.A (Business Administration)", href: "/bba-course-chennai" }
                   ].map((course, cIdx) => (
                     <li key={cIdx}>

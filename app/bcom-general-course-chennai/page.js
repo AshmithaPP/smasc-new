@@ -33,7 +33,8 @@ export default function BComGeneralCoursePage() {
     { value: 1500, suffix: "+", label: "Students" },
     { value: 25, suffix: "+", label: "Years of Experience" },
     { value: 100, suffix: "+", label: "Faculty Members" },
-    { value: 14, suffix: "+", label: "Programs Offered" }
+    { value: 14, suffix: "+", label: "Programs Offered" },
+    { value: 30, suffix: "+", label: "Departments" }
   ];
 
   const curriculum = [
@@ -431,10 +432,10 @@ export default function BComGeneralCoursePage() {
               </h3>
             </div>
             
-            <div className="grid grid-cols-2 gap-6">
+            <div className="grid grid-cols-2 gap-x-4 gap-y-6 text-center">
               {stats.map((stat, idx) => (
-                <div key={idx} className="space-y-1">
-                  <div className="text-gold text-2xl md:text-3xl font-black flex items-baseline">
+                <div key={idx} className={`space-y-1 ${idx === 4 ? "col-span-2" : ""}`}>
+                  <div className="text-gold text-2xl md:text-3xl font-black flex items-baseline justify-center">
                     <AnimatedCounter end={stat.value} duration={1.5} />
                     <span>{stat.suffix}</span>
                   </div>

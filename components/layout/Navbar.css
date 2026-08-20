@@ -421,43 +421,67 @@
   font-family: var(--font-ui);
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   color: var(--color-primary);
   white-space: nowrap;
 }
 
-@media (min-width: 1280px) {
+@media (min-width: 1440px) {
   .nav-menu-col {
     font-size: 12px;
+    letter-spacing: 0.08em;
   }
 }
 
 .nav-col-left {
   flex: 1;
   justify-content: flex-end;
-  gap: 16px;
+  gap: 12px;
 }
 
 @media (min-width: 1280px) {
+  .nav-col-left {
+    gap: 16px;
+  }
+}
+
+@media (min-width: 1440px) {
   .nav-col-left {
     gap: 24px;
   }
 }
 
 .nav-logo-spacer {
-  width: 600px;
+  width: 350px;
   flex-shrink: 0;
+}
+
+@media (min-width: 1280px) {
+  .nav-logo-spacer {
+    width: 365px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .nav-logo-spacer {
+    width: 380px;
+  }
 }
 
 .nav-col-right {
   flex: 1;
   justify-content: flex-start;
   padding-left: 0px;
-  gap: 16px;
+  gap: 12px;
 }
 
-
 @media (min-width: 1280px) {
+  .nav-col-right {
+    gap: 16px;
+  }
+}
+
+@media (min-width: 1440px) {
   .nav-col-right {
     gap: 24px;
   }

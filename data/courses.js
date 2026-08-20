@@ -111,7 +111,7 @@ export const courses = [
     image: "/images/courses/ba-tamil.webp",
     level: "UG",
     shift: "Shift II",
-    href: "#",
+    href: "/ba-tamil-college-chennai",
   },
   {
     id: "bcom-general-2",
@@ -129,7 +129,7 @@ export const courses = [
     level: "UG",
     department: "Commerce (UG)",
     shift: "Shift II",
-    href: "#",
+    href: "/bcom-corporate-secretaryship-college-chennai",
   },
   {
     id: "bcom-ca",
@@ -138,7 +138,7 @@ export const courses = [
     level: "UG",
     department: "Commerce (UG)",
     shift: "Shift II",
-    href: "#",
+    href: "/bcom-computer-applications-college-chennai",
   },
   {
     id: "bba-2",

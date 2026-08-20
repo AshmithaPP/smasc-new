@@ -147,13 +147,7 @@ export default function Navbar() {
                   <Link href="/academic/model-exam-class-test" className="dropdown-link">Model Exam / Class Test</Link>
                 </div>
               </div>
-            </nav>
 
-            {/* Centered Logo Placeholder Spacer (width matches shield badge) */}
-            <div className="nav-logo-spacer"></div>
-
-            {/* Right Nav Menu */}
-            <nav className="nav-menu-col nav-col-right">
               {/* Hover Dropdown for CAMPUS */}
               <div className="nav-dropdown-wrapper">
                 <span className="main-nav-link nav-dropdown-trigger">
@@ -169,6 +163,13 @@ export default function Navbar() {
                   <Link href="/campus/message" className="dropdown-link">Campus Message</Link>
                 </div>
               </div>
+            </nav>
+
+            {/* Centered Logo Placeholder Spacer (width matches shield badge) */}
+            <div className="nav-logo-spacer"></div>
+
+            {/* Right Nav Menu */}
+            <nav className="nav-menu-col nav-col-right">
               {/* Hover Dropdown for ADMISSION */}
               <div className="nav-dropdown-wrapper">
                 <span className="main-nav-link nav-dropdown-trigger">
