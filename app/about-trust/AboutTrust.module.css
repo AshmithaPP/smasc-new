@@ -117,6 +117,7 @@
 
 .instRow:hover .instChevron {
   transform: translateX(6px);
+  color: var(--color-primary);
 }
 
 /* Watermark Logo Background style */

@@ -208,14 +208,14 @@ export default function AboutTrustPage() {
                   href={inst.href} 
                   target="_blank" 
                   rel="noopener noreferrer" 
-                  className={styles.instLink}
+                  className={`${styles.instLink} group`}
                 >
                   <div className={styles.instRow}>
                     <div className="flex items-center gap-6">
                       <span className={`text-gold text-sm font-extrabold tracking-wider ${styles.collegiateText}`}>
                         0{i + 1}
                       </span>
-                      <span className="text-white text-base md:text-lg font-semibold group-hover:text-gold transition-colors duration-200">
+                      <span className="text-white text-base md:text-lg font-semibold group-hover:text-primary transition-colors duration-200">
                         {inst.name}
                       </span>
                     </div>

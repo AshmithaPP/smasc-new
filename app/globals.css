@@ -35,12 +35,12 @@
   --color-card-overlay-mid: rgba(var(--color-primary-rgb), 0.45);
 
   /* Typography Fallbacks */
-  --font-serif: var(--font-poppins), sans-serif;
-  --font-sans: var(--font-lato), system-ui, sans-serif;
-  --font-heading: var(--font-poppins), sans-serif;
+  --font-serif: var(--font-montserrat), sans-serif;
+  --font-sans: var(--font-montserrat), system-ui, sans-serif;
+  --font-heading: var(--font-montserrat), sans-serif;
   --font-ui: var(--font-montserrat), sans-serif;
-  --font-collegiate: var(--font-graduate), Georgia, serif;
-  --font-bebas: var(--font-bebas-neue), sans-serif;
+  --font-collegiate: var(--font-montserrat), Georgia, serif;
+  --font-bebas: var(--font-montserrat), sans-serif;
 
   /* Custom Transitions & Shadow definitions */
   --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
