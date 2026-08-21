@@ -17,6 +17,7 @@ module.exports = {
           hover: "var(--color-gold-hover, #e0bc20)",
         },
         cream: "var(--color-cream, #f8fafc)",
+        beige: "var(--color-beige, #efe6ce)",
         "ink-soft": "var(--color-ink-soft, #6b5952)",
       },
       fontFamily: {

@@ -12,11 +12,11 @@ export default function AdmissionInput({
   ...props
 }) {
   return (
-    <div className="relative w-full group">
+    <div className="w-full flex flex-col gap-1.5 group">
       {/* Label intersecting the top border */}
       {label && (
         <label 
-          className="absolute left-4 top-0 -translate-y-1/2 bg-white px-2 text-[10px] md:text-[11px] font-extrabold tracking-wider uppercase text-primary/85 group-focus-within:text-gold-hover group-hover:text-gold-hover transition-all duration-300 pointer-events-none z-10" 
+          className="text-[10px] md:text-[11px] font-extrabold tracking-wider uppercase text-primary/85 group-focus-within:text-gold-hover group-hover:text-gold-hover transition-all duration-300 pointer-events-none" 
           style={{ fontFamily: "var(--font-ui)" }}
         >
           {label} {required && <span className="text-rose-500 font-bold">*</span>}

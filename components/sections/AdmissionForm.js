@@ -201,7 +201,7 @@ export default function AdmissionForm() {
 
   if (formSubmitted) {
     return (
-      <div className="bg-white rounded-[36px] p-8 md:p-16 border border-slate-200/80 shadow-[0_15px_50px_rgba(0,28,69,0.04)] max-w-3xl mx-auto text-center space-y-6 transition-all duration-500 ease-in-out scale-100">
+      <div className="bg-beige rounded-[36px] p-8 md:p-16 border border-slate-200/80 shadow-[0_15px_50px_rgba(0,28,69,0.04)] max-w-3xl mx-auto text-center space-y-6 transition-all duration-500 ease-in-out scale-100">
         <div className="w-20 h-20 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center mx-auto border border-emerald-100 shadow-sm animate-bounce">
           <FaCheckCircle className="text-4xl" />
         </div>
@@ -271,7 +271,7 @@ export default function AdmissionForm() {
       </div>
 
       {/* Main Form Fields Panel */}
-      <form onSubmit={currentStep === 4 ? handleSubmit : handleNext} className="bg-white rounded-[32px] p-8 md:p-12 shadow-[0_4px_30px_rgba(0,28,69,0.02)] border border-slate-200/80 transition-all duration-300">
+      <form onSubmit={currentStep === 4 ? handleSubmit : handleNext} className="bg-beige rounded-[32px] p-8 md:p-12 shadow-[0_4px_30px_rgba(0,28,69,0.02)] border border-slate-200/80 transition-all duration-300">
         
         {validationError && (
           <div className="mb-8 p-4 bg-primary/5 border border-primary/15 text-primary rounded-xl text-xs md:text-sm font-semibold flex items-center gap-2">

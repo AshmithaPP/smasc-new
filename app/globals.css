@@ -25,6 +25,8 @@
   /* Card background */
 
   --color-cream: #ffffff;
+  --color-beige: #efe6ce;
+  --color-beige-hover: #eae0c5;
   --color-ink-soft: #6b5952;
   --color-line: rgba(var(--color-primary-rgb), 0.1);
   --color-eyebrow-bg: rgba(var(--color-primary-rgb), 0.08);

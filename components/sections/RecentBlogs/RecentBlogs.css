@@ -66,7 +66,7 @@
 }
 
 .blog-banner-box {
-  background-color: #EFE6CE;
+  background-color: var(--color-beige);
   padding: 28px;
   text-align: center;
   border-bottom: 1px solid #D8C9A3;
@@ -79,7 +79,7 @@
 }
 
 .blog-card:hover .blog-banner-box {
-  background-color: #EAE0C5;
+  background-color: var(--color-beige-hover);
 }
 
 .blog-crest-logo {

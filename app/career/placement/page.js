@@ -14,8 +14,9 @@ export default function CareerPlacementPage() {
       title: "Campus Recruitment Drives",
       description:
         "We host annual campus recruitment drives inviting top-tier corporates, software organizations, banking institutions, and core enterprises to recruit our talented students directly from the campus.",
+      image: "/images/placement/14.png",
       icon: FaBuilding,
-      color: "from-blue-50 to-indigo-50/20 text-blue-700 border-blue-100/50 group-hover:bg-primary group-hover:text-gold group-hover:border-transparent",
+      color: "bg-primary/5 text-primary border-primary/10 group-hover:bg-primary group-hover:text-gold group-hover:border-transparent",
       bullets: [
         "Annual job fairs & mock drives",
         "Multinational corporate recruiters",
@@ -26,8 +27,9 @@ export default function CareerPlacementPage() {
       title: "Placement Training Cell",
       description:
         "Our specialized placement training preparation program provides intensive coaching in aptitude tests, technical coding skills, group discussions, resume building, and professional business communication.",
+      image: "/images/placement/15.png",
       icon: FaUserGraduate,
-      color: "from-amber-50 to-orange-50/20 text-amber-700 border-amber-100/50 group-hover:bg-primary group-hover:text-gold group-hover:border-transparent",
+      color: "bg-primary/5 text-primary border-primary/10 group-hover:bg-primary group-hover:text-gold group-hover:border-transparent",
       bullets: [
         "Aptitude & logical reasoning drills",
         "Professional resume review workshops",
@@ -38,8 +40,9 @@ export default function CareerPlacementPage() {
       title: "Comprehensive Career Guidance",
       description:
         "The cell offers personalized guidance counseling programs mapping students' core competencies to future career paths, supporting higher education choices, and hosting entrepreneurship seminars.",
+      image: "/images/placement/16.png",
       icon: FaCompass,
-      color: "from-emerald-50 to-teal-50/20 text-emerald-700 border-emerald-100/50 group-hover:bg-primary group-hover:text-gold group-hover:border-transparent",
+      color: "bg-primary/5 text-primary border-primary/10 group-hover:bg-primary group-hover:text-gold group-hover:border-transparent",
       bullets: [
         "Individual career roadmap sessions",
         "Webinars by industry expert alumni",
@@ -112,9 +115,20 @@ export default function CareerPlacementPage() {
               return (
                 <div
                   key={index}
-                  className="bg-slate-50/50 border border-slate-200/80 rounded-[32px] p-8 shadow-[0_4px_25px_rgba(0,28,69,0.01)] hover:shadow-[0_15px_35px_rgba(0,28,69,0.07)] hover:border-primary/20 hover:-translate-y-2 transition-all duration-350 flex flex-col justify-between group"
+                  className="bg-slate-50/50 border border-slate-200/80 rounded-[32px] p-6 shadow-[0_4px_25px_rgba(0,28,69,0.01)] hover:shadow-[0_15px_35px_rgba(0,28,69,0.07)] hover:border-primary/20 hover:-translate-y-2 transition-all duration-350 flex flex-col justify-between group"
                 >
                   <div className="space-y-5">
+                    {/* Image Header */}
+                    <div className="relative w-full h-48 rounded-[20px] overflow-hidden border border-slate-100 shadow-sm bg-slate-100">
+                      <Image
+                        src={pillar.image}
+                        alt={pillar.title}
+                        fill
+                        sizes="(max-width: 1024px) 100vw, 30vw"
+                        className="object-cover group-hover:scale-103 transition-transform duration-500"
+                      />
+                    </div>
+
                     {/* Icon container */}
                     <div className={`w-max p-4.5 rounded-2xl border transition-all duration-300 ${pillar.color} shadow-sm`}>
                       <Icon className="text-2xl" />

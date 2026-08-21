@@ -90,7 +90,7 @@ export const courses = [
   {
     id: "bba-1",
     title: "BBA",
-    image: "/images/courses/bba.png",
+    image: "/images/academics/attendance-img1.jpg",
     level: "UG",
     shift: "Shift I",
     href: "/bba-course-chennai",
@@ -143,7 +143,7 @@ export const courses = [
   {
     id: "bba-2",
     title: "BBA",
-    image: "/images/courses/bba.png",
+    image: "/images/academics/attendance-img1.jpg",
     level: "UG",
     department: "BBA",
     shift: "Shift II",
