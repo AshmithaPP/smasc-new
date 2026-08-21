@@ -43,7 +43,7 @@ export default function Hero() {
             </span>
             <h1 className="hero-main-title">
               LEAD<br />
-              <span className="text-gradient">TOMORROW.</span>
+              <span className="text-gradient">TOMORROW</span>
             </h1>
           </div>
 
