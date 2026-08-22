@@ -75,7 +75,7 @@ export default function LibraryPage() {
       {/* ══ COMBINED MAIN CONTENT SECTION ══ (Overview, List, and Image in 1 unified section) */}
       <section className="py-20 md:py-28 bg-white">
         <div className="max-w-[1200px] mx-auto px-6">
-          <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
+          <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-stretch">
             
             {/* Left Side: Overview & Converted List */}
             <div className="w-full lg:w-[50%] space-y-10">
@@ -130,7 +130,7 @@ export default function LibraryPage() {
 
             {/* Right Side: Photo Showcase Card */}
             <div className="w-full lg:w-[50%] shrink-0">
-              <div className="relative w-full aspect-[4/3] rounded-[36px] overflow-hidden border border-primary/15 shadow-[0_15px_45px_rgba(0,28,69,0.08)] group cursor-pointer bg-white p-3">
+              <div className="relative w-full h-full min-h-[380px] rounded-[36px] overflow-hidden border border-primary/15 shadow-[0_15px_45px_rgba(0,28,69,0.08)] group cursor-pointer bg-white p-3">
                 <div className="relative w-full h-full rounded-[28px] overflow-hidden">
                   <Image
                     src="/images/campus/c-library.jpg"

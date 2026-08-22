@@ -10,7 +10,7 @@ const campusCardsData = [
     eyebrow: "Campus Life",
     description: "Modern classrooms and smart classes, a well-stocked library, dedicated physics and computer labs, sports facilities, hostel and transport — everything a student needs to thrive, all on one campus.",
     buttonText: "Explore Campus",
-    buttonLink: "#contact",
+    buttonLink: "/contact-us",
   },
   {
     id: "classrooms",

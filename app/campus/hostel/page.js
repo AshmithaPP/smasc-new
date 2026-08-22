@@ -115,9 +115,9 @@ export default function HostelFacilitiesPage() {
                 </div>
               </div>
 
-              {/* Converted Card-less list */}
+              {/* Converted Card-less list (First 3 points) */}
               <div className="space-y-8">
-                {hostelPoints.map((point, idx) => {
+                {hostelPoints.slice(0, 3).map((point, idx) => {
                   const Icon = point.icon;
                   return (
                     <div key={idx} className="flex items-start gap-5 pb-6 border-b border-slate-100 last:border-0 last:pb-0">
@@ -146,8 +146,8 @@ export default function HostelFacilitiesPage() {
               </div>
             </div>
 
-            {/* Right Side: Photo Showcase Card */}
-            <div className="w-full lg:w-[50%] shrink-0">
+            {/* Right Side: Photo Showcase Card & Remaining Guidelines */}
+            <div className="w-full lg:w-[50%] shrink-0 space-y-10">
               <div className="relative w-full aspect-[4/3] rounded-[36px] overflow-hidden border border-primary/15 shadow-[0_15px_45px_rgba(0,28,69,0.08)] group cursor-pointer bg-white p-3">
                 <div className="relative w-full h-full rounded-[28px] overflow-hidden">
                   <Image
@@ -160,6 +160,37 @@ export default function HostelFacilitiesPage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-[#000e23]/30 to-transparent z-10" />
                   <div className="absolute inset-4 border border-gold/20 rounded-2xl pointer-events-none z-20 group-hover:border-gold/40 transition-colors duration-300" />
                 </div>
+              </div>
+
+              {/* Converted Card-less list (Remaining 2 points) */}
+              <div className="space-y-8">
+                {hostelPoints.slice(3).map((point, idx) => {
+                  const Icon = point.icon;
+                  const pointNum = idx + 4;
+                  return (
+                    <div key={pointNum} className="flex items-start gap-5 pb-6 border-b border-slate-100 last:border-0 last:pb-0">
+                      <div className="flex items-center gap-4 shrink-0">
+                        <span className="text-3xl font-black text-primary/15 w-10" style={{ fontFamily: "var(--font-collegiate)" }}>
+                          0{pointNum}
+                        </span>
+                        <div className={`p-3 rounded-xl border shrink-0 ${point.color} shadow-sm`}>
+                          <Icon className="text-lg" />
+                        </div>
+                      </div>
+                      <div className="space-y-1">
+                        <h3 
+                          className="text-lg font-bold text-primary uppercase tracking-wide"
+                          style={{ fontFamily: "var(--font-collegiate)" }}
+                        >
+                          {point.title}
+                        </h3>
+                        <p className="text-slate-600 text-sm leading-relaxed" style={{ fontFamily: "var(--font-sans)" }}>
+                          {point.desc}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
 

@@ -1,6 +1,7 @@
 import { Montserrat } from "next/font/google";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
+import StickyContactBar from "../components/ui/StickyContactBar";
 import "./globals.css";
 
 const montserrat = Montserrat({
@@ -43,6 +44,7 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-screen flex flex-col bg-white text-[#0F172A]" style={{ fontFamily: "var(--font-montserrat)" }}>
         <Navbar />
+        <StickyContactBar />
         {children}
         <Footer />
       </body>

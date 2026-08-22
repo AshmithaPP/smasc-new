@@ -160,23 +160,13 @@ export default function ManagementDeskPage() {
                     alt="Tmt. D. Meenakshi Ammal"
                     fill
                     sizes="380px"
-                    style={{ objectFit: "cover" }}
+                    style={{ objectFit: "cover", objectPosition: "center top", transform: "scale(1.3)", transformOrigin: "center top" }}
                     priority
                   />
                 </div>
                 <div className={styles.leaderInfoBand}>
                   <h3 className={styles.leaderName}>Tmt. D. Meenakshi Ammal</h3>
                   <p className={styles.leaderDesignation}>Founder Chairperson</p>
-                </div>
-                <div className={styles.leaderDetailsArea}>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Affiliation</span>
-                    <span className={styles.detailValue}>Sri Muthukumaran Arts &amp; Science College</span>
-                  </div>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Location</span>
-                    <span className={styles.detailValue}>Chennai, India</span>
-                  </div>
                 </div>
               </div>
             </div>
@@ -267,22 +257,12 @@ export default function ManagementDeskPage() {
                     alt="Thiru A.N Radhakrishnan"
                     fill
                     sizes="380px"
-                    style={{ objectFit: "cover" }}
+                    style={{ objectFit: "cover", objectPosition: "center top" }}
                   />
                 </div>
                 <div className={styles.leaderInfoBand}>
                   <h3 className={styles.leaderName}>Thiru A.N Radhakrishnan</h3>
                   <p className={styles.leaderDesignation}>Founder Managing Trustee</p>
-                </div>
-                <div className={styles.leaderDetailsArea}>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Qualifications</span>
-                    <span className={styles.detailValue}>M.A., D.Com</span>
-                  </div>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Location</span>
-                    <span className={styles.detailValue}>Chennai, India</span>
-                  </div>
                 </div>
               </div>
             </div>
@@ -311,16 +291,6 @@ export default function ManagementDeskPage() {
                 <div className={styles.leaderInfoBand}>
                   <h3 className={styles.leaderName}>Mrs. Gomathi Radhakrishnan</h3>
                   <p className={styles.leaderDesignation}>Chairperson</p>
-                </div>
-                <div className={styles.leaderDetailsArea}>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Affiliation</span>
-                    <span className={styles.detailValue}>Sri Muthukumaran Arts &amp; Science College</span>
-                  </div>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Location</span>
-                    <span className={styles.detailValue}>Chennai, India</span>
-                  </div>
                 </div>
               </div>
             </div>
@@ -394,22 +364,12 @@ export default function ManagementDeskPage() {
                     alt="Dr. R. Premalatha Kanikannan"
                     fill
                     sizes="380px"
-                    style={{ objectFit: "cover" }}
+                    style={{ objectFit: "cover", transform: "scale(1.3)", transformOrigin: "center top" }}
                   />
                 </div>
                 <div className={styles.leaderInfoBand}>
                   <h3 className={styles.leaderName}>Dr. R. Premalatha Kanikannan</h3>
                   <p className={styles.leaderDesignation}>Trustee</p>
-                </div>
-                <div className={styles.leaderDetailsArea}>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Affiliation</span>
-                    <span className={styles.detailValue}>Sri Muthukumaran Arts &amp; Science College</span>
-                  </div>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Location</span>
-                    <span className={styles.detailValue}>Chennai, India</span>
-                  </div>
                 </div>
               </div>
             </div>
@@ -438,16 +398,6 @@ export default function ManagementDeskPage() {
                 <div className={styles.leaderInfoBand}>
                   <h3 className={styles.leaderName}>Dr. K.P. Gautam Srinivas</h3>
                   <p className={styles.leaderDesignation}>Correspondent</p>
-                </div>
-                <div className={styles.leaderDetailsArea}>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Affiliation</span>
-                    <span className={styles.detailValue}>Sri Muthukumaran Arts &amp; Science College</span>
-                  </div>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Location</span>
-                    <span className={styles.detailValue}>Chennai, India</span>
-                  </div>
                 </div>
               </div>
             </div>
@@ -531,16 +481,6 @@ export default function ManagementDeskPage() {
                   <h3 className={styles.leaderName}>Dr. K.P. Arvind Srinivas</h3>
                   <p className={styles.leaderDesignation}>Managing Director</p>
                 </div>
-                <div className={styles.leaderDetailsArea}>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Affiliation</span>
-                    <span className={styles.detailValue}>Sri Muthukumaran Arts &amp; Science College</span>
-                  </div>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Location</span>
-                    <span className={styles.detailValue}>Chennai, India</span>
-                  </div>
-                </div>
               </div>
             </div>
 
@@ -568,16 +508,6 @@ export default function ManagementDeskPage() {
                 <div className={styles.leaderInfoBand}>
                   <h3 className={styles.leaderName}>Dr. V. Shantha</h3>
                   <p className={styles.leaderDesignation}>Principal</p>
-                </div>
-                <div className={styles.leaderDetailsArea}>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Affiliation</span>
-                    <span className={styles.detailValue}>Sri Muthukumaran Arts &amp; Science College</span>
-                  </div>
-                  <div className={styles.detailItem}>
-                    <span className={styles.detailLabel}>Location</span>
-                    <span className={styles.detailValue}>Chennai, India</span>
-                  </div>
                 </div>
               </div>
             </div>

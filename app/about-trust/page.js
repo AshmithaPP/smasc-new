@@ -136,20 +136,58 @@ export default function AboutTrustPage() {
         </div>
 
         <div className="max-w-[1200px] mx-auto px-6 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
             
             {/* Left side: Showcase Image Frame (Slide Left) */}
-            <div className={`lg:col-span-5 relative aspect-[4/3] rounded-[24px] overflow-hidden bg-white border border-slate-100 shadow-[0_15px_40px_rgba(0,28,69,0.08)] w-full ${styles.slideLeft}`}>
-              <Image
-                src="/images/about/abt-trust1.png"
-                alt="Sri Muthukumaran Educational Trust Campus View"
-                fill
-                sizes="(max-width: 900px) 100vw, 45vw"
-                style={{ objectFit: "contain" }}
-                className="bg-white animate-fadeIn"
-                priority
-              />
-              <div className={styles.showcaseBadge}>40+ Years of Legacy</div>
+            <div className={`lg:col-span-5 relative flex flex-col gap-4 w-full h-full ${styles.slideLeft}`}>
+              <div className="grid grid-cols-2 gap-4 h-full">
+                {/* Card 1: Founder */}
+                <div className="relative h-full min-h-[300px] rounded-[24px] overflow-hidden bg-white border border-slate-100 shadow-[0_10px_35px_rgba(0,28,69,0.04)] group">
+                  <Image
+                    src="/images/about/foundermanagingTrustee.jpg"
+                    alt="Thiru A.N Radhakrishnan - Founder Managing Trustee"
+                    fill
+                    sizes="(max-width: 900px) 50vw, 22vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    priority
+                  />
+                  {/* Navy/Gold dynamic banner */}
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#000e23] via-[#000e23]/80 to-transparent pt-8 pb-4 px-4 text-center">
+                    <p className="text-white text-[11px] font-black uppercase tracking-wide leading-snug">
+                      Thiru A.N Radhakrishnan
+                    </p>
+                    <p className="text-gold text-[8px] font-bold uppercase tracking-wider mt-0.5">
+                      Founder Managing Trustee
+                    </p>
+                  </div>
+                </div>
+
+                {/* Card 2: Chairperson */}
+                <div className="relative h-full min-h-[300px] rounded-[24px] overflow-hidden bg-white border border-slate-100 shadow-[0_10px_35px_rgba(0,28,69,0.04)] group">
+                  <Image
+                    src="/images/about/chairperson.jpg"
+                    alt="Mrs. Gomathi Radhakrishnan - Chairperson"
+                    fill
+                    sizes="(max-width: 900px) 50vw, 22vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    priority
+                  />
+                  {/* Navy/Gold dynamic banner */}
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#000e23] via-[#000e23]/80 to-transparent pt-8 pb-4 px-4 text-center">
+                    <p className="text-white text-[11px] font-black uppercase tracking-wide leading-snug">
+                      Mrs. Gomathi Radhakrishnan
+                    </p>
+                    <p className="text-gold text-[8px] font-bold uppercase tracking-wider mt-0.5">
+                      Chairperson
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Legacy Badge overlapping the two cards at the bottom */}
+              <div className="absolute -bottom-3 -left-3 bg-gold text-primary font-black uppercase tracking-widest text-[9px] px-4 py-2 rounded-full shadow-lg border border-white/20 z-20">
+                40+ Years of Legacy
+              </div>
             </div>
 
             {/* Right side: Editorial text with collegiate headers (Slide Right) */}
@@ -241,9 +279,7 @@ export default function AboutTrustPage() {
               </h2>
               <div className="h-[2px] w-24 bg-slate-200 hidden sm:block" />
             </div>
-            <Link href="#institutions" className={styles.moreStoriesBtn}>
-              Explore Our Mission &rarr;
-            </Link>
+          
           </div>
 
           {/* Container card (fadeInUp) */}
@@ -413,19 +449,15 @@ export default function AboutTrustPage() {
         </div>
       </section>
 
-      {/* ══ CONCLUSION ══ Styled Quote Block with enter fadeInUp */}
-      <section className="bg-white py-24 text-center border-t border-slate-100">
-        <div className={`max-w-[900px] mx-auto px-6 ${styles.fadeInUp}`}>
-          <div className={styles.quoteWrapper}>
-            <span className={styles.concOpenQuote}>“</span>
-            <p className="text-slate-700 italic text-base md:text-xl leading-relaxed mb-6 font-serif max-w-[760px] mx-auto">
-              <WordReveal text="Sri Muthukumaran Arts and Science College remains dedicated to its mission of providing quality education and fostering the overall development of its students. With a strong foundation and a forward-looking approach, the college is poised to continue its legacy of excellence in education." />
-            </p>
-            <div className="h-[1px] w-20 bg-slate-200 mx-auto mb-6" />
-            <cite className="text-primary text-xs font-bold uppercase tracking-wider not-italic block" style={{ fontFamily: "var(--font-ui)" }}>
-              — MANAGING TRUSTEE &amp; BOARD OF DIRECTORS
-            </cite>
-          </div>
+      {/* ══ CONCLUSION ══ Simple text-based conclusion (matches about-college style) */}
+      <section className="bg-white py-16 text-center border-t border-slate-100">
+        <div className="max-w-[800px] mx-auto px-6">
+          <p className="text-slate-600 italic text-base md:text-lg leading-relaxed mb-6" style={{ fontFamily: "var(--font-serif)" }}>
+            <WordReveal text="&ldquo; Sri Muthukumaran Arts and Science College remains dedicated to its mission of providing quality education and fostering the overall development of its students. With a strong foundation and a forward-looking approach, the college is poised to continue its legacy of excellence in education. &rdquo;" />
+          </p>
+          <cite className="text-primary text-xs font-bold uppercase tracking-wider not-italic block" style={{ fontFamily: "var(--font-ui)" }}>
+            — MANAGING TRUSTEE &amp; BOARD OF DIRECTORS
+          </cite>
         </div>
       </section>
 

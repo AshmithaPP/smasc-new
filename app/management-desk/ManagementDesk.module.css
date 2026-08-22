@@ -65,7 +65,8 @@
   position: relative;
   width: 100%;
   aspect-ratio: 4/4.5;
-  background-color: #f8fafc;
+  background-color: #1f2937;
+  overflow: hidden;
 }
 
 .leaderInfoBand {

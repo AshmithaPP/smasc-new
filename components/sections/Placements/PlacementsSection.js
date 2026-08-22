@@ -30,9 +30,7 @@ export default function PlacementsSection() {
   };
 
   const handleApplyClick = () => {
-    alert(
-      "Sri Muthukumaran Arts & Science College - Placements & Training Admissions will open soon!"
-    );
+    window.location.href = "/admission-form";
   };
 
   const currentRecruiters = page === 1 ? recruitersPage1 : recruitersPage2;

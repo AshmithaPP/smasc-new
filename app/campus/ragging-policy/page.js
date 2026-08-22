@@ -115,23 +115,10 @@ export default function RaggingPolicyPage() {
                   <div className="absolute inset-4 border border-gold/20 rounded-xl pointer-events-none z-20 group-hover:border-gold/40 transition-colors duration-300" />
                 </div>
               </div>
-
-              {/* Bottom Statement Banner */}
-              <div className="p-6 bg-primary text-white rounded-3xl border border-primary/20 flex items-start gap-4 shadow-md">
-                <FaExclamationTriangle className="text-gold text-xl shrink-0 mt-0.5" />
-                <div className="space-y-1">
-                  <h4 className="text-xs font-extrabold tracking-widest text-gold uppercase" style={{ fontFamily: "var(--font-ui)" }}>
-                    Commitment to Safety
-                  </h4>
-                  <p className="text-white/80 text-xs leading-relaxed font-sans">
-                    The college maintains a zero-tolerance policy towards ragging and is committed to ensuring a safe and conducive learning environment for all students.
-                  </p>
-                </div>
-              </div>
             </div>
 
             {/* Right Side: Consequences List */}
-            <div className="w-full lg:w-[55%] space-y-12">
+            <div className="w-full lg:w-[55%] space-y-8">
               <div className="border-b border-slate-100 pb-4 mb-6">
                 <h3 
                   className="text-2xl font-extrabold text-primary uppercase tracking-wide"
@@ -175,6 +162,19 @@ export default function RaggingPolicyPage() {
                     </div>
                   );
                 })}
+              </div>
+
+              {/* Bottom Statement Banner */}
+              <div className="p-6 bg-primary text-white rounded-3xl border border-primary/20 flex items-start gap-4 shadow-md mt-6">
+                <FaExclamationTriangle className="text-gold text-xl shrink-0 mt-0.5" />
+                <div className="space-y-1">
+                  <h4 className="text-xs font-extrabold tracking-widest text-gold uppercase" style={{ fontFamily: "var(--font-ui)" }}>
+                    Commitment to Safety
+                  </h4>
+                  <p className="text-white/80 text-xs leading-relaxed font-sans">
+                    The college maintains a zero-tolerance policy towards ragging and is committed to ensuring a safe and conducive learning environment for all students.
+                  </p>
+                </div>
               </div>
             </div>
 

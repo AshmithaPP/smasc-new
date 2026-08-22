@@ -52,10 +52,10 @@ export default function Hero() {
               UG & PG programmes designed to build knowledge, skills, and successful careers.
             </p>
             <div className="hero-buttons-row">
-              <Button href="#apply" variant="primary" size="lg" id="hero-cta-apply">
+              <Button href="/admission-form" variant="primary" size="lg" id="hero-cta-apply">
                 ADMISSIONS OPEN
               </Button>
-              <Button href="#contact" variant="outline" size="lg">
+              <Button href="/contact-us" variant="outline" size="lg">
                 VISIT CAMPUS
               </Button>
             </div>
